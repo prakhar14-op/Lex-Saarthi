@@ -157,6 +157,2310 @@ export function Header04() {
             )
         },
         {
+            title: "Dying With Dignity in India: Living-Wills, Constitutional Morality and the Future of Passive Euthanasia in India",
+            author: "By Shreya Pal",
+            college: "Department of Law, University of Calcutta / B.A.LL.B",
+            abstract: "Modernization in life-sustaining treatment have complicated the boundary between life and death, challenging the traditional meaning of the Right to Life under Article 21 of the Constitution of India. Over three decades, the Supreme Court of India has moved from Gian Kaur v. State of Punjab to Aruna Shanbaug, Common Cause (2018 & 2023), and Harish Rana v. Union of India (2026), recognizing the Right to Die with Dignity through Passive Euthanasia, validating Advance Medical Directives, streaming medical board procedures, and classifying clinically assisted nutrition and hydration as withdrawable medical treatment while prohibiting Active Euthanasia. Through doctrinal and comparative analysis, this paper examines the conflict among patient autonomy, medical ethics, surrogate decision-making, and risks of misuse of a \"palliative care deficit\". It argues that dedicated legislation, digital health integration, palliative expansion, and clinical training are essential to translate constitutional dignity into everyday medical practice.",
+            fullText: (
+                <div className="space-y-8 text-zinc-300">
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">ABSTRACT</h4>
+                        <p>Modernization in life-sustaining treatment have complicated the boundary between life and death, challenging the traditional meaning of the Right to Life under Article 21 of the Constitution of India. Over three decades, the Supreme Court of India has moved from <em>Gian Kaur v. State of Punjab</em> to <em>Aruna Shanbaug</em>, <em>Common Cause (2018 &amp; 2023)</em>, and <em>Harish Rana v. Union of India (2026)</em>, recognizing the Right to Die with Dignity through Passive Euthanasia, validating Advance Medical Directives, streaming medical board procedures, and classifying clinically assisted nutrition and hydration as withdrawable medical treatment while prohibiting Active Euthanasia. Through doctrinal and comparative analysis, this paper examines the conflict among patient autonomy, medical ethics, surrogate decision-making, and risks of misuse of a &ldquo;palliative care deficit&rdquo;. It argues that dedicated legislation, digital health integration, palliative expansion, and clinical training are essential to translate constitutional dignity into everyday medical practice.</p>
+                        <div className="mt-4 p-4 rounded-xl bg-black/40 border border-[#D4AF37]/20">
+                            <p className="text-sm text-zinc-400"><strong className="text-[#D4AF37]">KEYWORDS:</strong> Article 21, Right to Die with Dignity, Passive Euthanasia, Advance Medical Directives, Active Euthanasia, Patient Autonomy, Palliative Care Deficit.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">INTRODUCTION</h4>
+                        <p>For centuries, the discontinuance of heartbeat and respiration marked an immediate distinction between life and death. Contemporary critical care technology has removed that difference through mechanical ventilators, artificial nutrition and life support mechanism which can maintain physiological functions indefinitely, even when an individual suffers from terminal organ failure or a persistent vegetative state. This technological capacity raises an urgent constitutional question, i.e., does the fundamental right namely Right to Life under Article 21 compel an individual to endure prolonged, unwanted medical intervention when recovery is beyond clinical reach?</p>
+                        <p className="mt-4">Over three decades, the Supreme Court of India has carefully distinguished between actively ending a healthy life and passively withdrawing artificial barriers that merely prolong the process of dying. Through many landmark judgments, Judiciary has recognized that human dignity is not extinguished at the threshold of death and that individual autonomy encompasses the right to refuse medical treatment. Nevertheless, bridging the divide between constitutional doctrine and everyday clinical decision-making remains a legal challenge.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">EUTHANASIA: ORIGIN AND TYPES</h4>
+                        <p>The term &lsquo;Euthanasia&rsquo; is coined in 17th Century by British Theorist Sir Francis Bacon and it is derived from Greek word &lsquo;Eu&rsquo; (good) and &lsquo;Thanatos&rsquo; (death). Thus, it literally means a good or easy death. Euthanasia is of various types, these are:</p>
+                        <div className="grid md:grid-cols-2 gap-4 mt-6">
+                            <div className="bg-black/30 p-4 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] mb-2">(a) Active Euthanasia</h5>
+                                <p className="text-sm">Where a doctor or any third party directly causes death by administering a lethal agent.</p>
+                            </div>
+                            <div className="bg-black/30 p-4 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] mb-2">(b) Passive Euthanasia</h5>
+                                <p className="text-sm">Where death occurs through the withdrawal or withholding of life-sustaining treatment.</p>
+                            </div>
+                            <div className="bg-black/30 p-4 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] mb-2">(c) Voluntary Euthanasia</h5>
+                                <p className="text-sm">Where a competent, informed patient gives consent to die through direct action (Active Voluntary Euthanasia) or by withdrawing life-sustaining treatment (Passive Voluntary Euthanasia).</p>
+                            </div>
+                            <div className="bg-black/30 p-4 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] mb-2">(d) Non-Voluntary Euthanasia</h5>
+                                <p className="text-sm">Where the patient is unable to give consent (such as an infant or someone in deep coma etc.) and consent is given by family, a legal guardian, or a court, through direct action or withdrawal of life support.</p>
+                            </div>
+                            <div className="bg-black/30 p-4 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] mb-2">(e) Involuntary Euthanasia</h5>
+                                <p className="text-sm">Where a patient&apos;s life is taken against their expressed wishes or without their consent (which is legally classified as homicide).</p>
+                            </div>
+                            <div className="bg-black/30 p-4 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] mb-2">(f) Indirect Euthanasia</h5>
+                                <p className="text-sm">Administering high doses of pain relief to ease suffering, where a secondary, unintended side-effect is the acceleration of death (Doctrine of Double Effect).</p>
+                            </div>
+                            <div className="bg-black/30 p-4 rounded-xl border border-white/5 md:col-span-2">
+                                <h5 className="font-bold text-[#D4AF37] mb-2">(g) Physician-Assisted Euthanasia / Assisted Suicide</h5>
+                                <p className="text-sm">Where the physician prescribes a lethal medication, but the patient self-administers it rather than having a doctor perform the affirmative act.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">RELIGIOUS OUTLOOK OF EUTHANASIA</h4>
+                        <div className="space-y-4">
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Hinduism</h5>
+                                <p>The Hindu holy book Bhagavad Gita views death as a stage in the continuous cycle of birth, life, death and rebirth. Hindu Epics like the Mahabharata and Ramayana do not endorse modern clinical Euthanasia, but they deeply explore the concept of Dying with Dignity and the peaceful, voluntary renunciation of life once earthly duties are completed. For example, in the Mahabharata, Bhishma possesses the boon of <em>Iccha Mrityu</em> (the power to choose the time of one&apos;s own death), and in the Ramayana, after fulfilling all duties, Lakshmana and later Lord Rama walk into the Sarayu River to take <em>Jala Samadhi</em>.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Islam</h5>
+                                <p>On the contrary, Dr. Iftekhar Ali Raja, opening discussions on Islam and Medical Ethics, cites the Last Address of Prophet Mohammed, stating that killing is strictly forbidden unless ordered by a court to punish clearly defined crimes, leaving no place for mercy-killing or intentional termination of life.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Christianity</h5>
+                                <p>Christian Jurisprudence opposes Active Euthanasia as violating life&apos;s divine sanctity, though it accepts withdrawing disproportionate, futile medical care and established the legal-ethical &ldquo;Doctrine of Double Effect&rdquo; permitting terminal palliative care even if life is foreseeably foreshortened.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Jainism &amp; Buddhism</h5>
+                                <p>Jainism rejects Active Euthanasia as <em>Himsa</em> (violence), permits passive non-intervention, and distinguishes <em>Sallekhana</em> (voluntary religious fasting unto death) as a protected spiritual practice. Buddhism also opposes Active Euthanasia as intentionally ending life violates the First Precept and disrupts karmic progression, while permitting the passive withdrawal of futile life support to allow natural death in tranquility.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">STATEMENT OF PROBLEM</h4>
+                        <p>India faces prolonged survival of patients in permanent vegetative state or terminal illness due to advancement in life support technologies. Families suffer emotional and financial burden, medical resources are strained and doctors are scared of criminal liability under Section 103 of Bharatiya Nyaya Sanhita 2023 (Sections 302 and 306 of Indian Penal Code 1860) if life support is withdrawn. Prior to 2011, there was no legal framework. The core problem is how to permit withdrawal of life-sustaining treatment, including artificial nutrition and hydration, without legalizing active killing, while upholding dignity, autonomy and protection of vulnerable patients.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">RESEARCH QUESTIONS &amp; OBJECTIVES</h4>
+                        <div className="grid md:grid-cols-2 gap-6">
+                            <div className="bg-black/40 p-5 rounded-2xl border border-[#D4AF37]/20">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-3">Research Questions</h5>
+                                <ol className="list-decimal pl-5 space-y-2 text-sm text-zinc-300">
+                                    <li>Does Article 21 of the Constitution of India include the right namely Right to Die with Dignity?</li>
+                                    <li>How did the Supreme Court of India harmonize the Right to Life under Article 21 with a patient&apos;s right to refuse life-sustaining medical treatment?</li>
+                                    <li>To what extent Advance Medical Directives (&ldquo;living wills&rdquo;) effectively safeguard patient autonomy?</li>
+                                    <li>How should Constitutional morality mediate tensions between a patient&apos;s written directive, family preferences and a doctor&apos;s ethical duty to preserve life?</li>
+                                    <li>What regulatory guidelines can be drawn by the Indian Legal System regarding statutory immunities, palliative care integration, and the boundary between Passive and Active Euthanasia?</li>
+                                </ol>
+                            </div>
+
+                            <div className="bg-black/40 p-5 rounded-2xl border border-[#D4AF37]/20">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-3">Research Objectives</h5>
+                                <ol className="list-decimal pl-5 space-y-2 text-sm text-zinc-300">
+                                    <li>To trace the evolution of the Right to Die with Dignity under Article 21 of the Indian Constitution.</li>
+                                    <li>To examine how Constitutional morality and the Right to Privacy shape the legal validity of Passive Euthanasia and Advance Medical Directives (&ldquo;Living Wills&rdquo;).</li>
+                                    <li>To evaluate the ethical conflict between the patient&apos;s self-determination and traditional medical principles.</li>
+                                    <li>To formulate legislative and clinical reforms to make end-of-life autonomy equitable, accessible, legally secure and enforceable in India.</li>
+                                    <li>To compare India&apos;s regulatory framework on Euthanasia decisions with statutory models in the United Kingdom, the United States, Canada, Netherlands etc.</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">RESEARCH METHODOLOGY &amp; HYPOTHESIS</h4>
+                        <div className="space-y-4">
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Research Methodology</h5>
+                                <p>This paper adopts a doctrinal and comparative research methodology. Primary legal materials include the Constitution of India, landmark judicial pronouncements of the Supreme Court of India regarding this particular matter, Law Commission of India Reports and International statutes etc. Secondary sources include law journals, medical ethics journals, bioethical monographs and critical care consensus statements. Analytical and critical reasoning is applied in this study to assess judicial guidelines against clinical realities across timelines.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Research Hypothesis</h5>
+                                <p>The lack of comprehensive statutory codification, uneven clinical awareness and limited palliative care infrastructure continues to constrain the practical enforcement of Advance Medical Directives necessitating legislative standardization to translate constitutional rights into bedside reality even after the firm establishment of the Right to Die with Dignity as an intrinsic dimension of Article 21 and Constitutional Morality by the Supreme Court of India.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">DETAILED ANALYSIS</h4>
+                        <div className="space-y-6">
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">1. Article 21 and the Right to Die with Dignity</h5>
+                                <p>Beginning with <em>Francis Coralie Mullin v. Administrator, UT of Delhi (1981)</em>, Article 21 expanded beyond biological survival to encompass human dignity. While <em>P. Rathinam v. Union of India (1994)</em> initially recognized a negative right to die, <em>Gian Kaur v. State of Punjab (1996)</em> overruled it on suicide but carved a vital exception: for terminally ill or Persistent Vegetative State (PVS) patients, withdrawing artificial support protects dignity within an already commenced natural dying process. <em>Aruna Ramchandra Shanbaug v. Union of India (2011)</em> subsequently legalized Passive Euthanasia under the procedural guidance and supervisory approval of High Courts.</p>
+                            </div>
+
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">2. Passive Euthanasia, Constitutional Morality and Implementation</h5>
+                                <p>In <em>Common Cause v. Union of India (2018)</em>, relying on decisional privacy in <em>Justice K.S. Puttaswamy (Retd.) v. Union of India (2017)</em>, the Supreme Court elevated the Right to Die with Dignity to a fundamental right, prioritizing constitutional morality over social orthodoxy, while strictly prohibiting Active Euthanasia. Marking India&apos;s first judicial implementation of this framework, <em>Harish Rana v. Union of India (2026)</em> authorized Passive Euthanasia for a patient in PVS for 13 years. The Court classified Clinically Assisted Nutrition and Hydration (CANH) as withdrawable &ldquo;medical treatment&rdquo; and mandated humane withdrawal within a structured palliative care plan rather than abandonment.</p>
+                            </div>
+
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">3. Advance Medical Directives (&ldquo;Living Wills&rdquo;)</h5>
+                                <p><em>Common Cause (2018)</em> legalized Advance Medical Directives or Living Wills, allowing competent patients to refuse future life-sustaining treatment. As mandatory Judicial Magistrate and District Collector approvals proved clinically unworkable and cumbersome, <em>Common Cause v. Union of India (2023)</em> streamlined execution via notarization or gazetted officer attestation, enabled digital health record storage, and instituted simplified two-tier hospital medical boards (Primary and Secondary Boards) targeting rapid 48-hour clinical reviews.</p>
+                            </div>
+
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">4. Conflict Between Patient Autonomy and Medical Ethics</h5>
+                                <p>End-of-life care pits patient autonomy against traditional medical paternalism. Modern bioethics holds that forcing unwanted invasive interventions violates non-maleficence (&ldquo;do no harm&rdquo;) and bodily integrity. Yet, Indian physicians frequently hesitate due to apprehension of criminal liability under homicide or abetment provisions, or civil malpractice litigation, highlighting the urgent need for explicit statutory immunity for medical practitioners acting in good-faith compliance with valid directives.</p>
+                            </div>
+
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">5. Comparative Approaches to Euthanasia</h5>
+                                <p>Euthanasia is regulated differently around the world based on ethics, culture, and constitutional jurisprudence. India only permits Passive Euthanasia under strict procedural safeguards, maintaining that Active Euthanasia and Assisted Suicide remain illegal. In contrast, Active Euthanasia is permitted under strict statutory regulation in countries such as Canada (MAID), the Netherlands, Belgium, Spain, Colombia, New Zealand, and parts of Australia. In Switzerland, Active Euthanasia is prohibited, but Assisted Suicide is permitted under Article 115 of the Swiss Penal Code when not motivated by selfish reasons. Multiple U.S. states (beginning with Oregon&apos;s Death with Dignity Act) permit medical aid in dying for eligible terminally ill adults.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">CRITICAL ANALYSIS</h4>
+                        <div className="space-y-3">
+                            <div className="p-4 rounded-xl bg-black/30 border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37]">1. Constitutional Conflict</h5>
+                                <p className="text-sm mt-1">Legislation risks balancing against Article 21&apos;s positive mandate to protect life and the danger of reducing State investment in terminal and palliative care.</p>
+                            </div>
+                            <div className="p-4 rounded-xl bg-black/30 border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37]">2. Malafide Intent and Elder Vulnerability</h5>
+                                <p className="text-sm mt-1">Misuse of Euthanasia could potentially occur in inheritance disputes or familial economic distress, risking the turning of &ldquo;mercy killing&rdquo; into &ldquo;killing mercy&rdquo; without rigorous safeguards.</p>
+                            </div>
+                            <div className="p-4 rounded-xl bg-black/30 border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37]">3. Judicial Legislation</h5>
+                                <p className="text-sm mt-1">Relying continuously on Article 142 judicial guidelines instead of comprehensive Parliamentary legislation deprives healthcare providers and families of statutory clarity and immunity.</p>
+                            </div>
+                            <div className="p-4 rounded-xl bg-black/30 border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37]">4. Palliative Deficit</h5>
+                                <p className="text-sm mt-1">With under 4% of the Indian population having access to palliative care, the State must prioritize funding &ldquo;care over cure&rdquo; so that refusal of life support is not forced by unbearable, unmanaged pain.</p>
+                            </div>
+                            <div className="p-4 rounded-xl bg-black/30 border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37]">5. Mental Health Considerations</h5>
+                                <p className="text-sm mt-1">Because wishes to hasten death strongly correlate with treatable clinical depression and existential distress, mandatory psychiatric evaluations must accompany all end-of-life assessments.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">SUGGESTIONS &amp; REFORMS</h4>
+                        <div className="space-y-3">
+                            <div className="p-4 rounded-xl bg-black/30 border border-[#D4AF37]/20">
+                                <h5 className="font-bold text-white"><span className="text-[#D4AF37]">1. Comprehensive Parliamentary Legislation:</span> Enact dedicated legislation codifying the 2023 Supreme Court guidelines, Advance Medical Directives, hospital review boards, and clear statutory immunity for medical practitioners acting in good faith, modeled after progressive statutes like the Mental Healthcare Act 2017.</h5>
+                            </div>
+                            <div className="p-4 rounded-xl bg-black/30 border border-[#D4AF37]/20">
+                                <h5 className="font-bold text-white"><span className="text-[#D4AF37]">2. Digital Health Integration (ABDM):</span> Seamlessly link Advance Medical Directives to Ayushman Bharat Digital Mission (ABDM) health accounts and digital registries, enabling instantaneous emergency verification and authenticated access across all healthcare facilities nationwide.</h5>
+                            </div>
+                            <div className="p-4 rounded-xl bg-black/30 border border-[#D4AF37]/20">
+                                <h5 className="font-bold text-white"><span className="text-[#D4AF37]">3. Expansion of Universal Palliative Care:</span> Integrate hospice and palliative medicine into the National Health Mission and public health insurance schemes (PM-JAY), guaranteeing humane, comfortable palliative care alongside any decision to withdraw futile interventions.</h5>
+                            </div>
+                            <div className="p-4 rounded-xl bg-black/30 border border-[#D4AF37]/20">
+                                <h5 className="font-bold text-white"><span className="text-[#D4AF37]">4. Public Legal &amp; Health Literacy:</span> Launch nationwide awareness initiatives educating citizens, legal practitioners, and healthcare providers regarding Advance Medical Directives and patient rights under Article 21.</h5>
+                            </div>
+                            <div className="p-4 rounded-xl bg-black/30 border border-[#D4AF37]/20">
+                                <h5 className="font-bold text-white"><span className="text-[#D4AF37]">5. Clinical Training &amp; Surrogate Decision Hierarchy:</span> Mandate end-of-life bioethics training across medical curricula, and establish a clear statutory hierarchy of surrogate decision-makers for incapacitated patients who have not executed an Advance Directive.</h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">CONCLUSION</h4>
+                        <p>Indian jurisprudence on end-of-life autonomy has evolved remarkably from total criminalization and prohibition in <em>Gian Kaur</em> to calibrated permission in <em>Common Cause</em> and operational implementation in <em>Harish Rana</em>, reflecting a maturing constitutional democracy that recognizes human dignity across the entire arc of human life, including its final chapter.</p>
+                        <p className="mt-4">Passive Euthanasia and Living Wills are now firmly recognized as integral dimensions of the Right to Life with Dignity and personal liberty under Article 21, while Active Euthanasia remains strictly prohibited. <em>Harish Rana</em> effectively transforms the Right to Die with Dignity from parchment promise into practical bedside reality by recognizing clinically assisted artificial nutrition and hydration as withdrawable medical treatment and safeguarding patient dignity in their best interests. Implementing dedicated statutory frameworks, integrating living wills with digital health systems, and strengthening palliative care will ensure that every individual retains the cherished freedom to depart life with dignity, peace, and autonomy.</p>
+                    </div>
+
+                    <div className="bg-black/50 p-6 rounded-2xl border border-[#D4AF37]/20">
+                        <h4 className="font-bold text-white text-xl mb-4 border-b border-[#D4AF37]/30 pb-2">CITATIONS &amp; REFERENCES</h4>
+                        
+                        <div className="space-y-4">
+                            <div>
+                                <h5 className="font-bold text-[#D4AF37] mb-2">Table of Cases</h5>
+                                <ol className="list-decimal pl-5 space-y-1 text-sm text-zinc-400">
+                                    <li><em>Gian Kaur v. State of Punjab</em>, (1996) 2 SCC 648 (India).</li>
+                                    <li><em>Aruna Ramchandra Shanbaug v. Union of India</em>, (2011) 4 SCC 454 (India).</li>
+                                    <li><em>Common Cause (A Regd. Society) v. Union of India</em>, (2018) 5 SCC 1 (India).</li>
+                                    <li><em>Common Cause (A Regd. Society) v. Union of India</em>, (2023) 10 SCC 539 (India).</li>
+                                    <li><em>Harish Rana v. Union of India</em>, (2026) INSC 222 (India).</li>
+                                    <li><em>Francis Coralie Mullin v. Administrator, Union Territory of Delhi</em>, (1981) 1 SCC 608 (India).</li>
+                                    <li><em>P. Rathinam v. Union of India</em>, (1994) 3 SCC 394 (India).</li>
+                                    <li><em>Justice K.S. Puttaswamy (Retd.) v. Union of India</em>, (2017) 10 SCC 1 (India).</li>
+                                </ol>
+                            </div>
+
+                            <div>
+                                <h5 className="font-bold text-[#D4AF37] mb-2">Statutory Provisions</h5>
+                                <ol className="list-decimal pl-5 space-y-1 text-sm text-zinc-400">
+                                    <li>Article 21, Constitution of India.</li>
+                                    <li>The Bharatiya Nyaya Sanhita, 2023, Section 103.</li>
+                                    <li>The Indian Penal Code, 1860, Sections 302, 306, and 309.</li>
+                                    <li>Mental Capacity Act, 2005 (UK).</li>
+                                    <li>Mental Healthcare Act, 2017 (India).</li>
+                                </ol>
+                            </div>
+
+                            <div>
+                                <h5 className="font-bold text-[#D4AF37] mb-2">Books, Journals &amp; Reports</h5>
+                                <ol className="list-decimal pl-5 space-y-1 text-sm text-zinc-400">
+                                    <li>R.K. Mani et al., <em>End-of-Life Care Policy: An Integrated Care Plan for the Dying: A Consensus Position Statement of the Indian Society of Critical Care Medicine</em>, 16 INDIAN J. CRITICAL CARE MED. 181 (2012).</li>
+                                    <li>Aparna Chandra, <em>End-of-Life Decision Making in India: Constitutional Morality and Advance Directives</em>, 14 INDIAN J. CONST. L. 45 (2020).</li>
+                                    <li>Law Commission of India, Report No. 196: <em>Medical Treatment to Terminally Ill Patients (Protection of Patients and Medical Practitioners)</em> (2006).</li>
+                                    <li>Law Commission of India, Report No. 241: <em>Passive Euthanasia - A Relook</em> (2012).</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div className="pt-8 border-t border-white/10 mt-12 text-center">
+                        <p className="text-[#D4AF37] italic text-lg opacity-80">This article is written by Shreya Pal, Department of Law, University of Calcutta / B.A.LL.B.</p>
+                    </div>
+                </div>
+            )
+        },
+        {
+            title: "Marital Rape Exception Under Section 63 of the Bharatiya Nyaya Sanhita, 2023: A Constitutional Challenge to Women's Right to Consent, Dignity and Bodily Autonomy",
+            author: "By Ayanika Mour",
+            college: "Department of Law, University of Calcutta (Hazra Campus) / BA LLB Course",
+            abstract: "Traditionally, marriage is regarded as a relationship based on mutual respect, responsibility, trust and companionship. So, a significant question arises when the issue of consent within marriage is considered: does marriage give a husband an automatic right over his wife's body? This question has become an important subject of constitutional and legal debate due to the retention of the marital rape exception under Section 63 of the Bharatiya Nyaya Sanhita, 2023. Exception 2 provides that sexual intercourse or sexual acts by a man with his own wife, where she is not under 18 years of age, do not constitute rape. This exception poses grave concerns regarding women's dignity, equality, personal liberty and bodily autonomy under Articles 14, 15 and 21 of the Constitution. This article examines the statutory framework, constitutional dimensions, landmark judicial decisions, and international developments, arguing that marriage must not be construed as a permanent waiver of consent.",
+            fullText: (
+                <div className="space-y-8 text-zinc-300">
+                    <div>
+                        <h4 className="font-bold text-white text-xl mb-4 border-b border-white/10 pb-2">INDEX</h4>
+                        <ol className="list-decimal pl-5 space-y-2">
+                            <li>Introduction</li>
+                            <li>Marital Rape: Meaning and Legal Background</li>
+                            <li>Research Questions &amp; Objectives</li>
+                            <li>Research Hypothesis</li>
+                            <li>The Marital Rape Exception Under Section 63 of BNS, 2023 (vs. Section 67)</li>
+                            <li>Constitutional Dimensions of Marital Rape (Articles 14, 15, and 21)</li>
+                            <li>Judicial Approach Towards Marital Rape in India (Independent Thought, RIT Foundation, Hrishikesh Sahoo)</li>
+                            <li>Marital Rape Laws: A Comparative International Perspective (UK R v R)</li>
+                            <li>The Way Forward</li>
+                            <li>Conclusion</li>
+                            <li>References and Bibliography</li>
+                        </ol>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">1. INTRODUCTION</h4>
+                        <p>In Indian society, marriage is considered an important social and legal institution. Generally, it is understood as a relationship in which two individuals share their emotions, responsibilities and personal commitments. However, marriage does not automatically mean that an individual loses the fundamental right to make decisions concerning their own body.</p>
+                        <p className="mt-4">In governing any sexual relationship, consent is one of the most significant legal and moral principles. Consent refers to the voluntary, unequivocal willingness of an individual to participate in a particular sexual act. Just because two individuals are married, such willingness must never be legally assumed or treated as permanent.</p>
+                        <p className="mt-4">The issue of marital rape arises when a husband engages in sexual intercourse or sexual acts with his own adult wife without her consent. When committed against an unmarried woman, such conduct constitutes rape punishable with severe penal consequences. Yet, Indian criminal law provides an exemption when the woman is the accused&apos;s adult wife. Can the institution of marriage justify excluding married women from the basic protection of criminal law against rape? This issue concerns human dignity, equality, bodily autonomy, and recognizing women as independent, rights-bearing individuals within marriage.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">2. MARITAL RAPE: MEANING AND LEGAL BACKGROUND</h4>
+                        <p>Marital rape is the non-consensual sexual intercourse or sexual act committed by a husband against his wife. It fundamentally involves the absence of voluntary consent despite the existence of a legally recognized marital relationship.</p>
+                        <p className="mt-4">Historically, the belief that a wife, upon entering matrimony, surrendered irrevocable sexual consent to her husband gave birth to the marital rape exemption. Rooted in colonial-era common law, this belief treated husbands as possessing continuous sexual rights over their wives&apos; bodies. In the Indian Penal Code, 1860, Exception 2 to Section 375 codified this immunity, which has now been retained verbatim under Exception 2 to Section 63 of the Bharatiya Nyaya Sanhita, 2023.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">3. RESEARCH QUESTIONS &amp; OBJECTIVES</h4>
+                        <div className="bg-black/40 p-6 rounded-2xl border border-white/5 space-y-4">
+                            <div>
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Research Questions</h5>
+                                <ul className="space-y-2 text-sm text-zinc-300">
+                                    <li>&bull; <strong className="text-white">RQ1:</strong> What is the legal position of marital rape under Section 63 of the Bharatiya Nyaya Sanhita, 2023?</li>
+                                    <li>&bull; <strong className="text-white">RQ2:</strong> Does the marital rape exception violate Articles 14, 15 and 21 of the Constitution of India?</li>
+                                    <li>&bull; <strong className="text-white">RQ3:</strong> What have Indian courts observed regarding marital rape through landmark judicial pronouncements?</li>
+                                    <li>&bull; <strong className="text-white">RQ4:</strong> How can women&apos;s rights be protected while maintaining the social and legal institution of marriage?</li>
+                                </ul>
+                            </div>
+                            <hr className="border-white/10" />
+                            <div>
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Research Objectives</h5>
+                                <ul className="space-y-2 text-sm text-zinc-300">
+                                    <li>&bull; To legally examine the meaning and scope of Exception 2 to Section 63 of the BNS, 2023.</li>
+                                    <li>&bull; To analyze its constitutional validity in relation to equality, dignity, and bodily autonomy.</li>
+                                    <li>&bull; To observe important judicial decisions concerning marital rape in India.</li>
+                                    <li>&bull; To study comparative international approaches and propose balanced legislative reforms.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">4. RESEARCH HYPOTHESIS</h4>
+                        <div className="bg-[#D4AF37]/10 p-5 rounded-xl border border-[#D4AF37]/20">
+                            <p className="italic text-white/90">The exception of marital rape under Section 63 of the BNS, 2023 forms an unequal, discriminatory legal status between unmarried and married women by denying the latter equal protection against rape. This article proceeds on the hypothesis that marriage should not be construed as permanent or automatic consent to sexual intercourse. To uphold equality, dignity, and gender justice, Parliament must recognize marital rape as an independent criminal offence backed by appropriate investigative safeguards.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">5. THE MARITAL RAPE EXCEPTION UNDER SECTION 63 OF THE BNS, 2023</h4>
+                        <p>Section 63 of the Bharatiya Nyaya Sanhita, 2023 defines the offence of rape and specifies circumstances in which sexual acts constitute the offence. Explanation 2 explicitly defines &ldquo;consent&rdquo; as an unequivocal voluntary agreement communicated through words, gestures, or non-verbal communication showing willingness to participate in a specific sexual act.</p>
+                        <div className="bg-black/30 p-5 rounded-xl border border-white/5 my-4">
+                            <strong className="text-[#D4AF37] block mb-1">Exception 2 to Section 63, BNS, 2023:</strong>
+                            <p className="italic text-white/90">&ldquo;Sexual intercourse or sexual acts by a man with his own wife, the wife not being under 18 years of age, is not rape.&rdquo;</p>
+                        </div>
+                        <p>The total absence of the word &ldquo;consent&rdquo; within Exception 2 effectively provides husbands with immunity from prosecution for rape. Crucially, Section 67 of the BNS criminalizes non-consensual sexual intercourse by a husband with his wife while she is living separately under a decree of separation or otherwise. This proves that criminal law already acknowledges non-consensual sexual violations within marriage; yet it arbitrarily withholds this protection from cohabiting adult wives.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">6. CONSTITUTIONAL DIMENSIONS OF MARITAL RAPE</h4>
+                        <div className="space-y-4">
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-[#D4AF37] block text-lg mb-1">1. Article 14 &ndash; Right to Equality</strong>
+                                <p>Article 14 guarantees equality before the law and equal protection of the laws. Exception 2 creates an irrational classification between married and unmarried women experiencing identical acts of non-consensual sexual violence. A marriage certificate does not diminish the gravity of sexual assault, and marital status cannot justify unequal criminal law protection.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-[#D4AF37] block text-lg mb-1">2. Article 15 &ndash; Prohibition of Discrimination</strong>
+                                <p>Article 15 prohibits discrimination on grounds including sex. The exception creates institutionalized inequality by providing special legal immunity for husbands while subordinating wives. Women&apos;s dignity and rights must be recognized unconditionally, regardless of marital status.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-[#D4AF37] block text-lg mb-1">3. Article 21 &ndash; Right to Life, Dignity and Bodily Autonomy</strong>
+                                <p>Article 21 protects life, dignity, personal liberty, and bodily sovereignty. In <em>Justice K.S. Puttaswamy (Retd.) v. Union of India (2017)</em>, the Supreme Court held that privacy and bodily integrity are fundamental rights. An individual retains absolute dominion over their own body, and entering into marriage cannot operate as a surrender of bodily autonomy.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">7. JUDICIAL APPROACH TOWARDS MARITAL RAPE IN INDIA</h4>
+                        <div className="space-y-6">
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-1">A. Independent Thought v. Union of India (2017) 10 SCC 800</strong>
+                                <p>The Supreme Court struck down the exception protecting husbands who force intercourse on wives aged 15&ndash;18. The Court affirmed that marriage cannot strip a girl child of protection against sexual violation, emphasizing the primacy of bodily integrity.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-1">B. RIT Foundation v. Union of India (2022 SCC OnLine Del 1404)</strong>
+                                <p>The Delhi High Court delivered a historic split verdict. Justice Rajiv Shakdher held the exception unconstitutional for violating Articles 14, 15, and 21, while Justice C. Hari Shankar upheld it. The split decision underscored the constitutional necessity of Supreme Court determination.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-1">C. Hrishikesh Sahoo v. State of Karnataka (2022 LiveLaw (Kar) 89)</strong>
+                                <p>The Karnataka High Court rejected a husband&apos;s plea for immunity under the marital rape exception where severe sexual cruelty was alleged, observing that marriage is not an unrestricted license to violate a woman&apos;s bodily autonomy.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">8. COMPARATIVE INTERNATIONAL PERSPECTIVE</h4>
+                        <p>Across progressive democracies, the archaic notion that marriage confers irrevocable sexual consent has been completely repudiated. In the landmark decision <em>R v. R [1992] 1 AC 599</em>, the UK House of Lords abolished the common-law marital rape exemption, holding that a modern marriage is a partnership of equals and that a husband can be prosecuted for raping his wife. Similar reforms have been enacted across Australia, Canada, South Africa, and the United States.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">9. THE WAY FORWARD</h4>
+                        <div className="bg-black/40 p-6 rounded-2xl border border-white/5 space-y-3">
+                            <p>&bull; <strong className="text-[#D4AF37]">Parliamentary Repeal:</strong> Reconsideration and deletion of Exception 2 to Section 63 of the BNS, 2023.</p>
+                            <p>&bull; <strong className="text-[#D4AF37]">Recognition of Continuous Consent:</strong> Express statutory affirmation that marriage does not create permanent or automatic consent to sexual intimacy.</p>
+                            <p>&bull; <strong className="text-[#D4AF37]">Fair Investigation &amp; Safeguards:</strong> Robust procedural guidelines to prevent malicious allegations while ensuring genuine victims receive immediate protection.</p>
+                            <p>&bull; <strong className="text-[#D4AF37]">Institutional Sensitization:</strong> Public awareness campaigns and judicial education regarding consent, dignity, and gender equality within marriage.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">10. CONCLUSION</h4>
+                        <div className="bg-[#D4AF37]/10 p-6 rounded-2xl border border-[#D4AF37]/30 text-center my-4">
+                            <p className="italic text-xl font-semibold text-white">&ldquo;A marriage certificate should never be treated as a permanent certificate of consent.&rdquo;</p>
+                        </div>
+                        <p className="mt-4">The marital rape exception under Section 63 of the Bharatiya Nyaya Sanhita, 2023 remains one of the most pressing constitutional challenges in Indian criminal law. Marriage is a vital social institution, but it cannot override the fundamental guarantees of equality, dignity, and bodily autonomy enshrined in the Constitution. India&apos;s legal framework must evolve to protect women from sexual violence irrespective of their marital status.</p>
+                    </div>
+
+                    <div className="bg-black/50 p-6 rounded-2xl border border-[#D4AF37]/20">
+                        <h4 className="font-bold text-white text-xl mb-4 text-[#D4AF37]">REFERENCES AND BIBLIOGRAPHY</h4>
+                        <div className="space-y-4 text-sm">
+                            <div>
+                                <h5 className="font-semibold text-white mb-1">I. Statutory Provisions</h5>
+                                <ul className="list-disc pl-5 text-zinc-400 space-y-1">
+                                    <li>The Constitution of India, 1950 &ndash; Articles 14, 15, and 21.</li>
+                                    <li>The Bharatiya Nyaya Sanhita, 2023 &ndash; Sections 63 and 67.</li>
+                                    <li>The Protection of Women from Domestic Violence Act, 2005.</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h5 className="font-semibold text-white mb-1">II. Judicial Decisions</h5>
+                                <ul className="list-disc pl-5 text-zinc-400 space-y-1">
+                                    <li><em>Independent Thought v. Union of India</em>, (2017) 10 SCC 800.</li>
+                                    <li><em>RIT Foundation v. Union of India</em>, 2022 SCC OnLine Del 1404.</li>
+                                    <li><em>Hrishikesh Sahoo v. State of Karnataka</em>, 2022 LiveLaw (Kar) 89.</li>
+                                    <li><em>Justice K.S. Puttaswamy (Retd.) v. Union of India</em>, (2017) 10 SCC 1.</li>
+                                    <li><em>R v. R</em>, [1992] 1 AC 599 (House of Lords).</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h5 className="font-semibold text-white mb-1">III. Institutional Materials &amp; Resources</h5>
+                                <ul className="list-disc pl-5 text-zinc-400 space-y-1">
+                                    <li>Justice J.S. Verma Committee Report (2013).</li>
+                                    <li>Ministry of Home Affairs, Government of India &ndash; Parliamentary Reply, 11 December 2024.</li>
+                                    <li>India Code, Supreme Court of India, Indian Kanoon, and LiveLaw Databases.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div className="pt-8 border-t border-white/10 mt-12 text-center">
+                        <p className="text-[#D4AF37] italic text-lg opacity-80">This article is written by Ayanika Mour, Department of Law, University of Calcutta (Hazra Campus), West Bengal.</p>
+                    </div>
+                </div>
+            )
+        },
+        {
+            title: "Marriage is Not a Permission to Violate Consent: Constitutional Backbone of the Marital Rape Exception Under the Bharatiya Nyaya Sanhita, 2023",
+            author: "By Anushree Gayen",
+            college: "Department of Law, University of Calcutta (Hazra Campus) / B.A. LLB",
+            abstract: "Marriage is generally esteemed as a relationship made upon love, faith, companionship and mutual decisions. Consequently, the foundation of marriage cannot be used for mitigating sexual violence or rejecting any individual's fundamental right to bodily autonomy. Section 63 of The Bharatiya Nyaya Sanhita, 2023 excludes non-consensual sexual intercourse by a man with his spouse from the definition of rape, provided she is not under eighteen years of age. This provision raises major constitutional apprehensions regarding equality, dignity, personal liberty, and gender justice. This article scrutinizes the constitutional legitimacy of the marital rape exception in light of Articles 14, 15 and 21 of the Indian Constitution, landmark judicial decisions, and the evolving understanding of consent.",
+            fullText: (
+                <div className="space-y-8 text-zinc-300">
+                    <div>
+                        <h4 className="font-bold text-white text-xl mb-4 border-b border-white/10 pb-2">INDEX</h4>
+                        <ol className="list-decimal pl-5 space-y-2">
+                            <li>Introduction</li>
+                            <li>Objectives of this Article</li>
+                            <li>Legal Context: Marital Rape Exception Under Section 63 of BNS, 2023</li>
+                            <li>Research Questions</li>
+                            <li>Research Methodology</li>
+                            <li>Constitutional Validity of Marital Rape Exception (Articles 14, 15, and 21)</li>
+                            <li>Judicial Decisions (RIT Foundation, Puttaswamy, Independent Thought)</li>
+                            <li>Arguments Supporting Criminalization of Marital Rape</li>
+                            <li>Addressing Common Criticisms &amp; Misuse Concerns</li>
+                            <li>The Position Under the BNS and the Need for Legal Reform</li>
+                            <li>Suggestions &amp; Policy Recommendations</li>
+                            <li>Conclusion</li>
+                            <li>References</li>
+                        </ol>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">1. INTRODUCTION</h4>
+                        <p>Marriage is a tradition based on mutual decision, equality, trust and companionship. It forms a relationship between two individual persons, but it does not strip them of their separate freedoms or fundamental rights. Every individual person has the inviolable right to decide what happens to their own body.</p>
+                        <p className="mt-4">The term marital rape refers to sexual intercourse forced upon a wife by her husband without her free will and consent. This challenges the former old-fashioned belief that marriage mechanically gives perpetual permission to sexual intimacy and that a husband holds an unrestricted and automated entitlement over his wife&apos;s body.</p>
+                        <p className="mt-4">In India, the problem has gained significant constitutional and social importance because the criminal law continues to shield husbands from prosecution for rape against their wives. Although the Bharatiya Nyaya Sanhita, 2023 has replaced the colonial Indian Penal Code, 1860, this statute continued this provocative exception under Section 63.</p>
+                        <p className="mt-4">The fundamental question is whether a marital relationship can defend withholding the protection of criminal law from a married woman when the exact same non-consensual sexual act constitutes rape if committed outside marriage. This problem is not merely about penal classification; it concerns constitutional morality, gender equality, and the self-esteem of women.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">2. OBJECTIVES OF THIS ARTICLE</h4>
+                        <div className="bg-black/40 p-6 rounded-2xl border border-white/5 space-y-3">
+                            <p>&bull; <strong className="text-[#D4AF37]">Examine Impact on Fundamental Rights:</strong> To examine the effect of the marital rape exception on the core rights of women including bodily autonomy, personal liberty, privacy, and dignity.</p>
+                            <p>&bull; <strong className="text-[#D4AF37]">Assess Need for Legal Revolution:</strong> To assess the necessity for criminal law reform that maintains the protection of women&apos;s sexual autonomy alongside procedural safety measures.</p>
+                            <p>&bull; <strong className="text-[#D4AF37]">Analyze Judicial Precedent:</strong> To study the evolving judicial approach through landmark decisions such as <em>Justice K.S. Puttaswamy v. Union of India (2017)</em> and <em>Independent Thought v. Union of India (2017)</em>.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">3. LEGAL CONTEXT: MARITAL RAPE EXCEPTION UNDER SECTION 63, BNS 2023</h4>
+                        <p>Section 63 of The Bharatiya Nyaya Sanhita, 2023 defines the offence of rape, recognizing non-consensual acts committed against the will of a woman or without her free consent. Explanation 2 of Section 63 defines consent as an unequivocal voluntary agreement communicated through words, gestures, or verbal/non-verbal communication indicating willingness to engage in a specific sexual act.</p>
+                        <div className="bg-black/30 p-5 rounded-xl border border-white/5 my-4">
+                            <strong className="text-[#D4AF37] block mb-1">Exception 2 to Section 63, BNS, 2023:</strong>
+                            <p className="italic text-white/90">&ldquo;Sexual intercourse or sexual acts by a man with his own wife, the wife not being under eighteen years of age, is not rape.&rdquo;</p>
+                        </div>
+                        <p>This provision confers immunity upon a husband from rape prosecution when he forces non-consensual sexual intercourse upon his adult wife. It creates a discriminatory dichotomy between married and unmarried women: non-consensual intercourse against an unmarried woman constitutes aggravated rape, whereas the identical violation against an adult married woman by her husband is exempted.</p>
+                        <p className="mt-4">Furthermore, while Section 67 of the BNS criminalizes non-consensual sexual intercourse by a husband with his wife during separation, this limited remedy completely fails to protect women living within a subsisting, cohabiting marriage.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">4. RESEARCH QUESTIONS &amp; METHODOLOGY</h4>
+                        <div className="space-y-4">
+                            <div className="bg-black/40 p-5 rounded-xl border border-white/5 space-y-2">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Research Questions</h5>
+                                <p><strong className="text-white">Q1:</strong> Does the marital rape exception under Section 63 of the BNS disrupt fundamental rights guaranteed under Articles 14, 15 and 21 of the Indian Constitution?</p>
+                                <p><strong className="text-white">Q2:</strong> Can marriage be legally considered a valid justification for assuming permanent consent to sexual intercourse?</p>
+                                <p><strong className="text-white">Q3:</strong> Does the exception create an unreasonable, arbitrary distinction between married and unmarried women?</p>
+                            </div>
+                            <p className="text-sm text-zinc-400">This doctrinal and analytical research examines statutory requirements, constitutional guarantees under Part III, landmark judgments, committee reports, and contemporary comparative scholarship to evaluate arguments surrounding the criminalisation of marital rape.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">5. CONSTITUTIONAL VALIDITY OF MARITAL RAPE EXCEPTION</h4>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-4">5.1 Violation of Article 14: Right to Equality</h5>
+                        <p>Article 14 guarantees equality before the law and equal protection of the laws. The marital rape exception draws an irrational line between married and unmarried women, despite both classes possessing the exact same fundamental entitlement to physical integrity. This distinction fails the test of reasonable classification because marriage bears no substantial or rational nexus to the objective of shielding women from sexual violence.</p>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-6">5.2 Violation of Article 15: Prohibition of Discrimination</h5>
+                        <p>Article 15 prohibits discrimination on grounds of sex. The exception institutionalizes discrimination against women by withholding criminal protection based on marital status, perpetuating the patriarchal stereotype that a wife is unconditionally subservient to her husband. Article 15(3) empowers the State to make special protective provisions for women, not leave them defenseless within the domestic sphere.</p>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-6">5.3 Violation of Article 21: Right to Life, Dignity and Personal Liberty</h5>
+                        <p>Article 21 guarantees that no person shall be deprived of life or personal liberty except according to procedure established by law. The Supreme Court has repeatedly affirmed that Article 21 encompasses human dignity, bodily integrity, and privacy. Marriage cannot diminish a woman&apos;s constitutional right to say &ldquo;no&rdquo; to unwanted sexual intrusion.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">6. LANDMARK JUDICIAL DECISIONS</h4>
+                        <div className="space-y-4">
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-1">RIT Foundation v. Union of India (2022 DHC 1825)</strong>
+                                <p>The Delhi High Court delivered a split verdict regarding the constitutionality of Exception 2. Justice Rajiv Shakdher held the exception unconstitutional for violating Articles 14, 15, and 21, while Justice C. Hari Shankar upheld it, noting that the resolution requires determination by the Supreme Court of India.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-1">Justice K.S. Puttaswamy (Retd.) v. Union of India (AIR 2017 SC 4161)</strong>
+                                <p>A 9-judge bench ruled that the right to privacy is a fundamental right under Article 21, explicitly affirming that bodily autonomy and decisional freedom are inviolable rights that do not vanish in private spaces or within marital relationships.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-1">Independent Thought v. Union of India (AIR 2017 SC 4904)</strong>
+                                <p>The Supreme Court struck down the exception shielding husbands who force intercourse upon wives aged 15&ndash;18, rejecting artificial distinctions between married and unmarried minor girls and emphasizing that marriage is not an automated license for sexual violation.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">7. ARGUMENTS SUPPORTING CRIMINALIZATION &amp; COUNTERING CRITICISMS</h4>
+                        <div className="grid md:grid-cols-2 gap-6">
+                            <div className="bg-black/40 p-5 rounded-xl border border-white/10">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-3">Arguments for Criminalization</h5>
+                                <ul className="space-y-2 text-sm text-zinc-300">
+                                    <li>&bull; <strong className="text-white">Consent is Continuous:</strong> Must be free, voluntary, and specific to each act; marriage is never automated consent.</li>
+                                    <li>&bull; <strong className="text-white">Individual Identity:</strong> A woman does not lose her independent constitutional personhood or fundamental rights upon matrimony.</li>
+                                    <li>&bull; <strong className="text-white">Effective Deterrence:</strong> Criminalizing forced intercourse within marriage fortifies protection against domestic sexual brutality.</li>
+                                </ul>
+                            </div>
+                            <div className="bg-black/40 p-5 rounded-xl border border-white/10">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-3">Addressing Criticisms &amp; Misuse</h5>
+                                <ul className="space-y-2 text-sm text-zinc-300">
+                                    <li>&bull; <strong className="text-white">Not an Attack on Marriage:</strong> Penalizing non-consensual violence does not disrupt genuine, loving, consensual unions.</li>
+                                    <li>&bull; <strong className="text-white">Misuse is Not Grounds for Denial:</strong> The risk of false allegations exists in all criminal law and must be tackled via fair trial procedures.</li>
+                                    <li>&bull; <strong className="text-white">Standard of Proof:</strong> Criminal courts possess robust rules for testing evidence, credibility, and proving guilt beyond reasonable doubt.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">8. SUGGESTIONS &amp; THE NEED FOR REFORM</h4>
+                        <ol className="list-decimal pl-5 space-y-3 text-zinc-300">
+                            <li><strong className="text-white">Abolish Exception 2:</strong> Parliament must repeal Exception 2 to Section 63 of the Bharatiya Nyaya Sanhita, 2023, stripping husbands of immunity from prosecution.</li>
+                            <li><strong className="text-white">Recognize Voluntary Consent:</strong> Statutory provisions must state that marriage does not imply automatic or irrevocable consent to sexual intimacy.</li>
+                            <li><strong className="text-white">Constitutional Alignment:</strong> Harmonize criminal legislation with the egalitarian guarantees of Articles 14, 15, and 21.</li>
+                            <li><strong className="text-white">Survivor Support Infrastructure:</strong> Expand access to free legal aid, specialized trauma counselling, emergency shelter, and comprehensive rehabilitation for domestic sexual assault survivors.</li>
+                        </ol>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">9. CONCLUSION</h4>
+                        <p>Marriage is a partnership built upon companionship, equality, and mutual respect. It is not a contract in which one human being surrenders their body and soul to another. Consent is fundamental: if a husband forces intimacy over his wife&apos;s clear denial, it is rape.</p>
+                        <p className="mt-4">The marital rape exception under Section 63 BNS remains a grievous constitutional anomaly. The law must affirm a simple, non-negotiable truth: <strong>Marriage is not consent, silence is not consent, and a woman does not lose her fundamental right to say &ldquo;no&rdquo; upon marriage.</strong></p>
+                    </div>
+
+                    <div className="bg-black/50 p-6 rounded-2xl border border-[#D4AF37]/20">
+                        <h4 className="font-bold text-white text-xl mb-4 text-[#D4AF37]">REFERENCES</h4>
+                        <ul className="list-disc pl-5 space-y-2 text-zinc-400 text-sm">
+                            <li>Indian Kanoon Legal Database &ndash; <a href="https://indiankanoon.org" target="_blank" rel="noopener noreferrer" className="text-[#D4AF37] hover:underline">indiankanoon.org</a></li>
+                            <li>Supreme Court Observer Landmark Case Analyses &ndash; <a href="https://www.scobserver.in" target="_blank" rel="noopener noreferrer" className="text-[#D4AF37] hover:underline">scobserver.in</a></li>
+                            <li>SCC Online Legal Commentary &ndash; <a href="https://www.scconline.com" target="_blank" rel="noopener noreferrer" className="text-[#D4AF37] hover:underline">scconline.com</a></li>
+                            <li>CaseMine Judicial Research Repository &ndash; <a href="https://www.casemine.com" target="_blank" rel="noopener noreferrer" className="text-[#D4AF37] hover:underline">casemine.com</a></li>
+                            <li>The Indian Express Legal &amp; Constitutional News Analysis &ndash; <a href="https://www.indianexpress.com" target="_blank" rel="noopener noreferrer" className="text-[#D4AF37] hover:underline">indianexpress.com</a></li>
+                        </ul>
+                    </div>
+
+                    <div className="pt-8 border-t border-white/10 mt-12 text-center">
+                        <p className="text-[#D4AF37] italic text-lg opacity-80">This article is written by Anushree Gayen, Department of Law, University of Calcutta (Hazra Campus), West Bengal.</p>
+                    </div>
+                </div>
+            )
+        },
+        {
+            title: "Beyond Marriage: Live-in Relationships in India – The Legal Perspective",
+            author: "By Urmila Biswas",
+            college: "Department of Law, University of Calcutta (Hazra Campus) / BA LLB (Honours)",
+            abstract: "Live-in relationships have emerged as a significant aspect of changing family structures in Indian society. This article examines the socio-legal dimensions of live-in relationships, focusing on historical developments, concepts of marriage across Hindu, Mohammedan, and Christian personal laws, and judicial recognition grounded in personal autonomy and the right to choose under Article 21. It critically analyzes protections available to women under the PWDVA 2005, issues of legitimacy and inheritance rights of children, and state regulatory challenges under the Uttarakhand Uniform Civil Code 2024. The study evaluates the gap between constitutional freedom and statutory protection, arguing for a balanced, rights-based legal framework that safeguards vulnerable partners without imposing intrusive state surveillance.",
+            fullText: (
+                <div className="space-y-8 text-zinc-300">
+                    <div>
+                        <h4 className="font-bold text-white text-xl mb-4 border-b border-white/10 pb-2">INDEX</h4>
+                        <ol className="list-decimal pl-5 space-y-2">
+                            <li>Introduction</li>
+                            <li>Statement of Problem</li>
+                            <li>Research Questions &amp; Objectives</li>
+                            <li>Research Methodology &amp; Hypothesis</li>
+                            <li>Historical Perspectives of Cohabitation</li>
+                            <li>Concept of Marriage Under Different Personal Laws (Hindu, Muslim &amp; Christian Law)</li>
+                            <li>Judicial Recognition: Personal Autonomy &amp; The Right to Choose (Articles 14, 15 &amp; 21)</li>
+                            <li>Statutory Protection &amp; The Rights of Women (PWDVA 2005)</li>
+                            <li>Children, Legitimacy &amp; Inheritance Rights</li>
+                            <li>State Regulation, Privacy and the Uttarakhand Uniform Civil Code</li>
+                            <li>Critical Analysis</li>
+                            <li>Conclusion</li>
+                            <li>List of References</li>
+                        </ol>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">1. INTRODUCTION</h4>
+                        <p>Family law in India is traditionally built upon the sacred institution of marriage. Marriage is essentially regarded as the essential pillar of family stability, social recognition, and legal responsibility. However, contemporary Indian society has undergone a massive change in family dynamics, which has upheld individual freedom, women&apos;s financial independence, and the shifting perception of companionship, challenging the institution of marriage as the only legitimate form of intimate partnership.</p>
+                        <p className="mt-4">Live-in relationships have gained wide acceptance worldwide and are essentially characterized by unmarried cohabiting couples. This refers to a family arrangement where individuals voluntarily cohabit without formally solemnizing marriage. Such relationships are increasingly discussed in the context of Constitutional provisions and changing social values. Live-in relationships offer greater flexibility, autonomy, and freedom, allowing couples to test their compatibility and commitment before formalizing their union. However, unmarried status continues to carry social stigmas and acute legal disadvantages.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">2. STATEMENT OF PROBLEM</h4>
+                        <p>The primary problem is the gap between the Constitutional recognition of personal freedom and the restricted statutory protection available to individuals in ordinary live-in arrangements. Although consenting adults are free to cohabit without criminal sanction, severe disputes arise concerning finance, residence, property, and child welfare upon separation.</p>
+                        <p className="mt-4">Women frequently undertake unpaid domestic responsibilities and face considerable economic vulnerabilities when sacrificing employment opportunities. Furthermore, there is a significant legal distinction between solemnized marriage and informal cohabitation. The absence of a comprehensive and uniform rights-based legal framework creates profound ambiguity concerning equality, dignity, and access to justice.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">3. RESEARCH QUESTIONS &amp; OBJECTIVES</h4>
+                        <div className="bg-black/40 p-6 rounded-2xl border border-white/5 space-y-4">
+                            <div>
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Research Questions</h5>
+                                <ul className="space-y-2 text-sm text-zinc-300">
+                                    <li><strong className="text-white">RQ1:</strong> Whether the right to enter into a live-in relationship comes under the ambit of constitutional protection under Article 21?</li>
+                                    <li><strong className="text-white">RQ2:</strong> Whether the existing statutory framework provides adequate protection to women and children born from a live-in relationship regarding legitimacy, maintenance, and inheritance?</li>
+                                    <li><strong className="text-white">RQ3:</strong> Whether state regulations and compulsory registration of live-in relationships reconcile with privacy and personal autonomy?</li>
+                                    <li><strong className="text-white">RQ4:</strong> Whether India requires a comprehensive rights-based legislative framework governing such relationships?</li>
+                                </ul>
+                            </div>
+                            <hr className="border-white/10" />
+                            <div>
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Research Objectives</h5>
+                                <ul className="space-y-2 text-sm text-zinc-300">
+                                    <li>&bull; To examine the legal recognition of live-in relationships in India.</li>
+                                    <li>&bull; To examine the statutory framework and protections available to women and children.</li>
+                                    <li>&bull; To critically analyze constitutional principles of privacy, dignity, and personal liberty.</li>
+                                    <li>&bull; To evaluate judicial decisions and propose reforms ensuring legal certainty and gender justice.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">4. RESEARCH METHODOLOGY &amp; HYPOTHESIS</h4>
+                        <p>This research adopts a doctrinal and analytical methodology, relying heavily on constitutional provisions, statutory enactments, judicial decisions, legal commentaries, and secondary literature. The existing legal framework provides partial recognition to live-in relationships but remains inadequate in protecting the economic and social interests of vulnerable partners.</p>
+                        <div className="bg-[#D4AF37]/10 p-5 rounded-xl border border-[#D4AF37]/20 mt-4">
+                            <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Research Hypothesis</h5>
+                            <p className="italic text-white/90">The research hypothesises that Indian law must recognize and protect qualifying live-in relationships by extending appropriate safeguards to partners and children irrespective of marital status. While the judiciary has recognized cohabitation as an exercise of personal autonomy under Article 21, the legislative vacuum creates dangerous uncertainty regarding maintenance, domestic violence, property, and child rights. A balanced rights-based framework can strengthen gender justice and individual autonomy without undermining the social institution of marriage.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">5. HISTORICAL PERSPECTIVES OF COHABITATION</h4>
+                        <p>The concept of cohabitation is not novel; it has existed across diverse historical eras and civilizations. In ancient Egypt, Rome, and Mesopotamia, cohabitation was practiced without formal marriage contracts, often devised to manage family property, lineage, and social status. In Medieval Europe, non-ceremonial cohabitation was prevalent among peasants and commoners who lacked the financial resources to conduct formal ecclesiastical ceremonies.</p>
+                        <p className="mt-4">With the advent of the Industrial Revolution and rapid urbanization, traditional family structures altered dramatically. As agrarian workers migrated to industrial cities, cohabitation became increasingly normalized among working-class communities, laying the groundwork for modern informal partnerships.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">6. CONCEPT OF MARRIAGE UNDER DIFFERENT PERSONAL LAWS</h4>
+                        <div className="space-y-4">
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-1">A. Marriage Under Hindu Law</strong>
+                                <p>Traditionally regarded as an indissoluble sacrament (<em>samskara</em>) and a holy union rooted in the Vedas. Even after the codification of the Hindu Marriage Act, 1955 introduced divorce, ceremonial solemnization (such as <em>Saptapadi</em>) remains fundamental to validity.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-1">B. Marriage Under Mohammedan Law</strong>
+                                <p>Regarded as a civil contract (<em>Nikah</em>) non-ceremonial in nature, requiring mutual proposal (<em>Ijab</em>) and acceptance (<em>Qubul</em>), free consent, capacity of parties, and presence of competent witnesses.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-1">C. Marriage Under Christian Law</strong>
+                                <p>Historically viewed as a lifelong sacrament under canon law, influenced by Protestant reforms into a dissoluble civil contract governed by the Indian Christian Marriage Act, 1872 and Divorce Act, 1869.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">7. JUDICIAL RECOGNITION: PERSONAL AUTONOMY &amp; THE RIGHT TO CHOOSE</h4>
+                        <p>The constitutional protection of live-in relationships stems from the fundamental guarantees of liberty, dignity, and privacy under Part III of the Constitution:</p>
+                        <ul className="space-y-4 mt-3">
+                            <li className="bg-black/30 p-4 rounded-xl border border-white/5">
+                                <strong className="text-[#D4AF37] block mb-1">Lata Singh v. State of Uttar Pradesh (2006) 5 SCC 475:</strong>
+                                <span>The Supreme Court held that when two consenting adults of legal age decide to live together or marry, their choice is an exercise of personal liberty under Article 21. Society or relatives have no lawful right to commit acts of violence or harassment against them.</span>
+                            </li>
+                            <li className="bg-black/30 p-4 rounded-xl border border-white/5">
+                                <strong className="text-[#D4AF37] block mb-1">S. Khushboo v. Kanniammal (2010) 5 SCC 600:</strong>
+                                <span>The Supreme Court affirmed that consensual cohabitation between unmarried adults does not constitute an offence under any criminal law, observing that living together falls squarely within the protection of life and personal liberty under Article 21.</span>
+                            </li>
+                            <li className="bg-black/30 p-4 rounded-xl border border-white/5">
+                                <strong className="text-[#D4AF37] block mb-1">Justice K.S. Puttaswamy (Retd.) v. Union of India (2017) 10 SCC 1:</strong>
+                                <span>A 9-judge bench recognized privacy as a fundamental right encompassing spatial, bodily, and decisional autonomy. An individual&apos;s choice of intimate companionship is an inviolable facet of personal liberty.</span>
+                            </li>
+                            <li className="bg-black/30 p-4 rounded-xl border border-white/5">
+                                <strong className="text-[#D4AF37] block mb-1">Shafin Jahan v. Asokan K.M. (2018) 16 SCC 368:</strong>
+                                <span>The Court affirmed that the freedom to choose a life partner is protected under Articles 19 and 21, and neither the state nor patriarchal family structures can override an adult&apos;s voluntary choices.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">8. STATUTORY PROTECTION &amp; THE RIGHTS OF WOMEN</h4>
+                        <p>The principal statutory relief available to women in non-marital cohabitation is provided under the Protection of Women from Domestic Violence Act, 2005 (PWDVA). Section 2(f) encompasses &ldquo;relationships in the nature of marriage&rdquo; within domestic relationships.</p>
+                        <p className="mt-4">In <em>Indra Sarma v. V.K.V. Sarma (2013)</em>, the Supreme Court laid down exhaustive guidelines to determine whether a live-in arrangement qualifies for protection under the PWDVA, evaluating duration, shared household, domestic arrangements, pooling of financial resources, sexual relationship, and public socialization. Crucially, the court held that a woman knowingly cohabiting with a married man cannot claim relief as a domestic partner at the expense of the legally wedded wife.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">9. CHILDREN, LEGITIMACY &amp; INHERITANCE RIGHTS</h4>
+                        <p>Children must not be penalized or stigmatized due to their parents&apos; decision to forego marital solemnization. Indian courts have consistently extended legal protection to children born of prolonged cohabitation through the judicial presumption of marriage under Section 114 of the Evidence Act (now Section 119 BSA).</p>
+                        <p className="mt-4">Under Section 16 of the Hindu Marriage Act, children born of void or voidable unions are recognized as legitimate and entitled to inherit their parents&apos; self-acquired property. Recent landmark rulings have confirmed that such children are also entitled to a notional coparcenary share in ancestral property, securing their financial rights and dignity.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">10. STATE REGULATION &amp; THE UTTARAKHAND UNIFORM CIVIL CODE</h4>
+                        <p>State intervention in informal cohabitation reached a turning point with the enactment of the Uniform Civil Code of Uttarakhand, 2024. Part III mandates that all residents in a live-in relationship must submit a registration statement to the Registrar within one month of entering the relationship, backed by penal sanctions including up to six months imprisonment.</p>
+                        <p className="mt-4">While the stated objective is to protect women from desertion and ensure child legitimacy, mandatory registration and penal sanctions raise severe constitutional concerns under <em>Puttaswamy</em>, threatening to transform voluntary private intimacy into an arena of administrative surveillance, moral policing, and harassment by state officials.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">11. CRITICAL ANALYSIS &amp; CONCLUSION</h4>
+                        <p>Live-in relationships represent a structural transformation in India&apos;s social fabric. While Article 21 protects individual autonomy, the legal framework remains fragmented. In the absence of a dedicated statute, financially dependent women and children face steep evidentiary hurdles when seeking maintenance, shared residence, and property rights upon abandonment.</p>
+                        <p className="mt-4">However, the solution does not lie in criminalizing non-registration as seen in Uttarakhand. Instead, India requires a progressive, rights-based civil framework that recognizes voluntary cohabitation agreements, establishes objective maintenance standards, and secures inheritance protections for children, balancing individual liberty with social security.</p>
+                    </div>
+
+                    <div className="bg-black/50 p-6 rounded-2xl border border-[#D4AF37]/20">
+                        <h4 className="font-bold text-white text-xl mb-4 text-[#D4AF37]">LIST OF REFERENCES</h4>
+                        <ol className="list-decimal pl-5 space-y-2 text-zinc-400 text-sm">
+                            <li>Constitution of India, Articles 14, 15, 19, and 21.</li>
+                            <li>The Protection of Women from Domestic Violence Act, 2005 (Act No. 43 of 2005).</li>
+                            <li>Uniform Civil Code of Uttarakhand Act, 2024, Part III.</li>
+                            <li><em>Lata Singh v. State of Uttar Pradesh</em>, (2006) 5 SCC 475.</li>
+                            <li><em>S. Khushboo v. Kanniammal</em>, (2010) 5 SCC 600.</li>
+                            <li><em>Indra Sarma v. V.K.V. Sarma</em>, (2013) 15 SCC 755.</li>
+                            <li><em>Justice K.S. Puttaswamy (Retd.) v. Union of India</em>, (2017) 10 SCC 1.</li>
+                            <li><em>Shafin Jahan v. Asokan K.M.</em>, (2018) 16 SCC 368.</li>
+                            <li>Archana N. Parmar, &lsquo;Legal Status and Rights of Partners in Live-in Relationships in India&rsquo; (2026) 11 IJRTI c319.</li>
+                            <li>G. K. Rhoades, S. M. Stanley, &amp; H. J. Markman, &lsquo;The Impact of the Transition to Cohabitation on Relationship Functioning&rsquo; (2012) Journal of Family Psychology.</li>
+                        </ol>
+                    </div>
+
+                    <div className="pt-8 border-t border-white/10 mt-12 text-center">
+                        <p className="text-[#D4AF37] italic text-lg opacity-80">This article is written by Urmila Biswas, Department of Law, University of Calcutta (Hazra Campus).</p>
+                    </div>
+                </div>
+            )
+        },
+        {
+            title: "Globalisation in Transition: Can India Reduce Strategic Dependence on China Without Losing the Benefits of Global Trade?",
+            author: "By Pranat Srivastava",
+            college: "School of Law, UPES, Dehradun",
+            abstract: "Globalisation connects factories, technology providers, workers and consumers across borders, but disruptions expose severe supply chain vulnerabilities. Following the COVID-19 pandemic and the 2020 Galwan Valley clash, reducing India's concentrated dependence on Chinese imports has become a critical strategic dilemma. This paper analyses key sectors including active pharmaceutical ingredients (APIs), electronics and semiconductors, solar photovoltaic components, and critical minerals. Evaluating domestic industrial initiatives like Atmanirbhar Bharat, Production Linked Incentive (PLI) schemes, Semicon India, and Press Note 3 FDI screening, the study warns against reflexive decoupling. Instead, it proposes a structured three-tier import classification framework (Strategic-Critical, Strategic-Moderate, Ordinary-Commercial) paired with 'China Plus One' diversification, multilateral frameworks (Quad, SCRI), and compliance with GATT Article XI disciplines.",
+            fullText: (
+                <div className="space-y-8 text-zinc-300">
+                    <div>
+                        <h4 className="font-bold text-white text-xl mb-4 border-b border-white/10 pb-2">INDEX</h4>
+                        <ol className="list-decimal pl-5 space-y-2">
+                            <li>Introduction: Global Supply Chains and the Cost-Efficiency Trap</li>
+                            <li>Assessing Sectoral Vulnerabilities &amp; Strategic Risk
+                                <ul className="list-disc pl-5 mt-1 space-y-1 text-zinc-400">
+                                    <li>Active Pharmaceutical Ingredients (APIs) &amp; Healthcare</li>
+                                    <li>Electronics, Telecommunications &amp; Semiconductor Ecosystems</li>
+                                    <li>Solar Manufacturing, Rare Earths &amp; Critical Minerals</li>
+                                </ul>
+                            </li>
+                            <li>The Fallacy of Sudden Decoupling: Economic and Export Consequences</li>
+                            <li>Evaluating Policy Interventions: PLI, Semicon India &amp; Press Note 3</li>
+                            <li>The &lsquo;China Plus One&rsquo; Approach &amp; Multilateral Supply Resilience</li>
+                            <li>Proposed Strategic Import Classification Framework (Tiers I, II &amp; III)</li>
+                            <li>Legal and Multilateral Disciplines (GATT Article XI &amp; Predictable Trade Rules)</li>
+                            <li>Conclusion: The Strategy of Selective Resilience</li>
+                            <li>References</li>
+                        </ol>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">1. INTRODUCTION: GLOBAL SUPPLY CHAINS AND THE COST-EFFICIENCY TRAP</h4>
+                        <p>Globalisation connects factories, technology providers, workers and consumers across borders. A product assembled in India may depend on components made in China, machinery from another country and raw materials sourced elsewhere. This can lower costs and improve efficiency, but a disruption in one place can affect businesses thousands of kilometres away.</p>
+                        <p className="mt-4">The COVID-19 pandemic exposed the structural weakness of supply chains designed solely around lowest unit costs. Shortages, transport bottlenecks and factory shutdowns disrupted production worldwide. For India, economic security concerns were compounded following the 2020 Galwan Valley border clash. Since then, managing and mitigating concentrated import dependence on China has become a paramount policy priority.</p>
+                        <p className="mt-4">Chinese imports remain integral to Indian industry, but not every import presents an identical national security risk. Some products are generic commodities easily sourced from alternative global suppliers. Others are highly specialized inputs for which immediate alternatives do not exist and where domestic capacity requires years of capital investment and technical learning. Treating every import as a security threat would be exorbitantly expensive; ignoring extreme concentration in essential sectors would be strategic negligence. The central question is not whether India should abruptly cut off trade with China, but how India can insulate itself against severe supply disruptions while remaining integrated into the global trading system.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">2. ASSESSING SECTORAL VULNERABILITIES &amp; STRATEGIC RISK</h4>
+                        <p className="mb-4">Strategic risk cannot be measured by bilateral trade deficits alone; it depends on the nature of the input, its substitutability, lead time for replacement, and the systemic consequences of interruption. Three sectors demonstrate critical vulnerabilities:</p>
+
+                        <div className="space-y-6">
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-2">1. Pharmaceuticals, APIs &amp; Chemical Intermediates</strong>
+                                <p>India is renowned as the &ldquo;pharmacy of the world,&rdquo; supplying generic formulations globally. However, Indian bulk drug manufacturers remain heavily reliant on imported Active Pharmaceutical Ingredients (APIs) and Key Starting Materials (KSMs). Official data indicates that China accounted for approximately 74.1% of India&apos;s API and bulk drug imports by value in 2024&ndash;25. An unexpected supply disruption poses an immediate existential threat to domestic drug security and global export obligations.</p>
+                            </div>
+
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-2">2. Electronics, Telecommunications &amp; Semiconductors</strong>
+                                <p>While India has significantly scaled domestic mobile handset assembly, assembling finished consumer hardware is fundamentally distinct from manufacturing the underlying high-tech component ecosystem. Printed circuit boards (PCBs), display modules, sensors, integrated circuits, and precision machinery are largely sourced from China. The lack of a single advanced semiconductor or microcontroller can shut down an entire multi-million dollar assembly line.</p>
+                            </div>
+
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-2">3. Solar Manufacturing, Rare Earths &amp; Clean Energy</strong>
+                                <p>India&apos;s ambitious renewable energy transition requires massive expansion in solar power and electric vehicles. While domestic module manufacturing capacity has surged, India remains acutely dependent on China for upstream inputs&mdash;including polysilicon, silicon wafers, solar cells, and manufacturing equipment. Furthermore, China controls over 70% of global rare-earth extraction and 90% of magnet processing, which are critical for electric motors, aerospace, and advanced defence electronics.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">3. THE FALLACY OF SUDDEN DECOUPLING</h4>
+                        <p>Total economic separation or blanket import substitution may sound decisive, but it would inflict severe harm on Indian enterprise and consumers. Indian manufacturers import Chinese inputs primarily because they are available at unmatched commercial scale, satisfy exact technical tolerances, and are competitively priced. Abrupt import bans or excessive tariff walls would trigger sharp inflationary spikes, delayed project executions, and widespread factory idling.</p>
+                        <p className="mt-4">Import restrictions do not automatically generate domestic manufacturing capability. Complex industrial processes require dedicated industrial zones, reliable baseload power, wastewater treatment facilities, specialized metallurgical and chemical engineering talent, stringent quality certifications, and long qualification cycles. Restricting intermediate inputs prematurely undermines the competitiveness of India&apos;s own export industries, threatening employment and foreign exchange reserves.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">4. EVALUATING DOMESTIC POLICY INTERVENTIONS</h4>
+                        <p className="mb-4">To foster domestic capacity, the Government of India launched the Atmanirbhar Bharat initiative alongside sector-specific Production Linked Incentive (PLI) schemes covering electronics, bulk drugs, medical devices, telecom equipment, and solar modules.</p>
+
+                        <div className="bg-black/40 p-6 rounded-2xl border border-white/5 space-y-4">
+                            <div>
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-1">PLI Schemes &amp; Value Addition Metrics</h5>
+                                <p className="text-sm">By December 2025, cumulative investments under PLI schemes surpassed &dollar;25 billion (over ₹2.16 lakh crore), generating incremental output exceeding ₹20.41 lakh crore. However, high production turnover does not automatically prove reduced strategic vulnerability. Assembling imported knock-down kits adds only 10&ndash;15% local value. The true metric of policy success must be measured by depth of domestic value addition and supplier diversification.</p>
+                            </div>
+                            <hr className="border-white/10" />
+                            <div>
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-1">Semicon India &amp; Press Note 3 FDI Screening</h5>
+                                <p className="text-sm">The &dollar;10 billion Semicon India Programme represents a vital long-term effort to establish commercial silicon fabrication, assembly, and testing (OSAT/ATMP). Concurrently, Press Note No. 3 (2020) mandated prior government security approval for foreign direct investments originating from countries sharing land borders with India. While essential for preventing opportunistic asset acquisitions in sensitive sectors, investment screening alone cannot create alternative supply chains; it must be coupled with active industrial expansion.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">5. THE &lsquo;CHINA PLUS ONE&rsquo; APPROACH &amp; MULTILATERAL RESILIENCE</h4>
+                        <p>India does not need to manufacture every input autarkically within its borders. Genuine resilience lies in establishing distributed multi-country supply networks so that no single geopolitical choke-point can disrupt Indian industry. The &ldquo;China Plus One&rdquo; model allows commercial enterprises to maintain cost-effective ties with China while proactively cultivating secondary and tertiary supplier networks.</p>
+                        <p className="mt-4">India has deepened bilateral trade pacts (such as the Comprehensive Economic Partnership Agreement with the UAE and the ECTA with Australia) while actively participating in the Quad Critical Minerals Initiative and the Supply Chain Resilience Initiative (SCRI) alongside Japan and Australia. These multilateral partnerships must translate into tangible industrial outcomes: secured shipping routes, mineral refining joint ventures, reciprocal technology licensing, and mutual buffer stocks.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">6. PROPOSED STRATEGIC IMPORT CLASSIFICATION FRAMEWORK</h4>
+                        <p className="mb-4">Rather than applying broad, blunt tariffs, India should establish an objective three-tiered strategic import classification framework:</p>
+
+                        <div className="space-y-4">
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-[#D4AF37] block text-lg mb-1">Tier I &ndash; Strategic-Critical Inputs</strong>
+                                <p><strong className="text-white">Definition:</strong> Specialized inputs whose sudden stoppage paralyzes public health, defense production, telecommunications, or the power grid, where alternatives are scarce or non-existent (e.g., specific fermentation APIs, rare-earth magnets, microcontrollers).</p>
+                                <p className="mt-2 text-zinc-400 text-sm"><strong className="text-white">Policy Remedy:</strong> Subsidized domestic fabrication, mandatory national emergency stockpiles, state-backed R&amp;D consortia, and government-to-government bilateral sourcing pacts.</p>
+                            </div>
+
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-[#D4AF37] block text-lg mb-1">Tier II &ndash; Strategic-Moderate Inputs</strong>
+                                <p><strong className="text-white">Definition:</strong> Industrial inputs with high concentration risks, but where alternative global suppliers exist even if they require higher costs or longer qualification cycles (e.g., auto components, chemical reagents, solar cells).</p>
+                                <p className="mt-2 text-zinc-400 text-sm"><strong className="text-white">Policy Remedy:</strong> Continuous supply-chain monitoring, targeted PLI incentives, low-interest capital for factory re-tooling, and fast-track quality testing.</p>
+                            </div>
+
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-[#D4AF37] block text-lg mb-1">Tier III &ndash; Ordinary-Commercial Goods</strong>
+                                <p><strong className="text-white">Definition:</strong> Consumer goods, generic intermediate products, and standard materials widely produced across multiple global economies without monopolistic concentration.</p>
+                                <p className="mt-2 text-zinc-400 text-sm"><strong className="text-white">Policy Remedy:</strong> Open market competition, predictable tariff lines, and zero discretionary restrictions to preserve consumer welfare and export price competitiveness.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">7. LEGAL AND MULTILATERAL DISCIPLINES</h4>
+                        <p>National security measures must remain legally robust and compliant with international commitments. Article XI of the General Agreement on Tariffs and Trade (GATT 1994) generally prohibits quantitative export and import restrictions, subject to defined exceptions (such as Article XXI security exceptions). Arbitrary or non-transparent import bans risk retaliatory trade disputes at the World Trade Organization (WTO) and disrupt business predictability.</p>
+                        <p className="mt-4">Furthermore, all industrial subsidies and PLI allocations must be periodically audited against performance benchmarks to prevent perpetual corporate rent-seeking and ensure public capital genuinely creates cost-competitive domestic champions.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">8. CONCLUSION: THE STRATEGY OF SELECTIVE RESILIENCE</h4>
+                        <p>India can effectively navigate geopolitical uncertainties and reduce strategic vulnerability to China without succumbing to the self-defeating pitfalls of autarky or protectionism. Neither uncritical dependence on a single geopolitical adversary nor indiscriminate decoupling is viable.</p>
+                        <p className="mt-4">The path forward lies in <strong>selective resilience</strong>: surgically identifying strategic-critical bottlenecks, building viable domestic capabilities where feasible, diversifying international sourcing through resilient plurilateral frameworks, and allowing open market trade to flourish across ordinary commercial sectors. Economic security should not isolate India from global trade&mdash;it should make India&apos;s participation in global value chains stronger, more resilient, and sovereign.</p>
+                    </div>
+
+                    <div className="bg-black/50 p-6 rounded-2xl border border-[#D4AF37]/20">
+                        <h4 className="font-bold text-white text-xl mb-4 text-[#D4AF37]">REFERENCES</h4>
+                        <ol className="list-decimal pl-5 space-y-2 text-zinc-400 text-sm">
+                            <li>DPIIT, Ministry of Commerce and Industry, Government of India, <em>Press Note No. 3 (2020 Series)</em>, 17 April 2020.</li>
+                            <li>Department of Pharmaceuticals, Ministry of Chemicals and Fertilizers, <em>Annual Report 2023&ndash;24</em>.</li>
+                            <li>Ministry of Chemicals and Fertilizers, &lsquo;Import of Active Pharmaceutical Ingredients&rsquo;, Rajya Sabha Starred Question No. 183 (10 March 2026).</li>
+                            <li>Ministry of Commerce and Industry, Export Import Data Bank, Government of India.</li>
+                            <li>Government of India, <em>Atmanirbhar Bharat Abhiyaan</em> (2020).</li>
+                            <li>Press Information Bureau, Government of India, <em>Production Linked Incentive Schemes: Progress and Achievements</em> (2026).</li>
+                            <li>NITI Aayog, <em>Report on India&apos;s Solar Photovoltaic Manufacturing Value Chain</em> (2025).</li>
+                            <li>Organisation for Economic Co-operation and Development (OECD), <em>Global Value Chains: Efficiency and Risks in the Context of COVID-19</em> (2020).</li>
+                            <li>General Agreement on Tariffs and Trade (GATT 1994), Articles XI &amp; XXI.</li>
+                            <li>Ministry of Foreign Affairs of Japan, <em>Quad Critical Minerals Initiative Framework</em> (2026).</li>
+                        </ol>
+                    </div>
+
+                    <div className="pt-8 border-t border-white/10 mt-12 text-center">
+                        <p className="text-[#D4AF37] italic text-lg opacity-80">This article is written by Pranat Srivastava, School of Law, UPES, Dehradun.</p>
+                    </div>
+                </div>
+            )
+        },
+        {
+            title: "Marriage is Not Consent: Rethinking Marital Rape Laws in India",
+            author: "By Safa Hamza Paicaden",
+            college: "BALLB, Bangalore University, Bangalore",
+            abstract: "Marriage is traditionally regarded as a relationship based on companionship, trust, and mutual responsibility. However, the existence of marriage does not necessarily establish consent to every act of intimacy. In India, criminal law continues to recognize an exception that excludes certain non-consensual sexual acts by a husband against his adult wife from the legal definition of rape. This raises important questions concerning gender equality, bodily autonomy, and the constitutional protection of personal liberty. This article examines the marital rape exception under Section 63 of the Bharatiya Nyaya Sanhita, 2023, with particular attention to its constitutional implications under Articles 14, 15 and 21. It also analyzes significant judicial developments, including the Delhi High Court's split verdict in RIT Foundation v. Union of India and the Supreme Court's pending consideration, arguing that marriage should not operate as a permanent or unconditional waiver of consent.",
+            fullText: (
+                <div className="space-y-8 text-zinc-300">
+                    <div>
+                        <h4 className="font-bold text-white text-xl mb-4 border-b border-white/10 pb-2">INDEX</h4>
+                        <ol className="list-decimal pl-5 space-y-2">
+                            <li>Introduction</li>
+                            <li>Statement of Problem</li>
+                            <li>Research Questions &amp; Objectives</li>
+                            <li>Research Methodology &amp; Hypothesis</li>
+                            <li>Literature Review &amp; Public Health Insights</li>
+                            <li>Analysis
+                                <ul className="list-disc pl-5 mt-1 space-y-1 text-zinc-400">
+                                    <li>6.1 Statutory Position under Bharatiya Nyaya Sanhita, 2023 (Section 63 vs. Section 67)</li>
+                                    <li>6.2 Article 14: Equality Before the Law &amp; Rational Nexus</li>
+                                    <li>6.3 Article 15: Substantive Equality &amp; Non-Discrimination</li>
+                                    <li>6.4 Article 21: Right to Life, Dignity and Bodily Autonomy</li>
+                                    <li>6.5 Judicial Developments in India (Independent Thought, RIT Foundation, Hrishikesh Sahoo)</li>
+                                    <li>6.6 International Perspective on Marital Rape (UK R v R, CEDAW Rec No. 35)</li>
+                                    <li>6.7 Present Legal Position and Pending Constitutional Challenge</li>
+                                </ul>
+                            </li>
+                            <li>Critical Analysis and Original Contribution</li>
+                            <li>Findings, Suggestions and Conclusion</li>
+                            <li>List of References</li>
+                        </ol>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">1. INTRODUCTION</h4>
+                        <p>Marriage is a legally and socially recognized institution which, irrespective of religion, has traditionally been regarded as one of the foundations of family and companionship. Marriage vows often speak of promises such as &ldquo;till death do us part&rdquo; and describe two individuals as becoming &ldquo;one body and one soul&rdquo;&mdash;but do these promises give one person, simply because they are married to another, the authority to control or exercise power over their spouse&apos;s body without consent? Does being someone&apos;s life partner mean having unrestricted access to their body? And is such an assumption acceptable?</p>
+                        <p className="mt-4">Beyond the legal debate, what about the psychological and physiological consequences experienced by a person subjected to non-consensual sexual acts within marriage? Marriage is inherently understood as a relationship entered into in good faith, trust and mutual respect. However, it does not remove an individual&apos;s right to personal dignity and bodily autonomy. Consent is an essential element of a voluntary sexual relationship. The absence of consent transforms an intimate act into an act of violation, regardless of the relationship between the individuals involved. Yet, Indian criminal law continues to distinguish between non-consensual sexual intercourse within marriage and similar conduct outside marriage.</p>
+                        <p className="mt-4">Section 63 of the Bharatiya Nyaya Sanhita, 2023 (BNS), defines rape and identifies the circumstances in which specified sexual acts constitute the offence. Explanation 2 to the provision defines consent as an unequivocal voluntary agreement to participate in a specific sexual act. However, Exception 2 to Section 63 provides that sexual intercourse or sexual acts by a man with his own wife, where the wife is not under eighteen years of age, do not amount to rape.</p>
+                        <p className="mt-4">This exception raises a significant constitutional question: can marriage justify excluding a woman from the protection of criminal law against non-consensual sexual intercourse? The debate extends beyond criminal punishment. It concerns equality before the law, individual freedom, bodily autonomy and the constitutional recognition of women as independent rights-bearing persons. This article examines the constitutional validity of the marital rape exception in India and argues that marriage cannot operate as a substitute for consent.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">2. STATEMENT OF PROBLEM</h4>
+                        <p>The central problem addressed in this article is the continued existence of the marital rape exception under Section 63 of the BNS. While Indian criminal law recognizes non-consensual sexual intercourse as rape in ordinary circumstances, it excludes certain sexual acts committed by a husband against his adult wife from the same offence. This distinction creates a legal gap in the protection available to married women. It raises concerns about whether marriage can justify different treatments of otherwise similar acts of sexual violence. It also creates questions concerning the constitutional principles of equality, dignity and personal liberty.</p>
+                        <p className="mt-4">The problem is further complicated by the social understanding of marriage, in which traditional expectations concerning marital duties may be used to undermine the importance of individual consent. The article therefore examines whether the existing statutory exception can be reconciled with constitutional guarantees and whether legislative reform is necessary to ensure equal protection.</p>
+                        <p className="mt-4">A further difficulty arises from the difference between the protection available to married women living together and those living separately. While Section 67 of the BNS provides a specific criminal remedy in cases involving spouses living separately, Exception 2 to Section 63 continues to exclude specified sexual acts within the marriage from the general offence of rape where the wife is an adult and the exception applies. This raises the question of whether access to criminal-law protection should depend upon the living arrangements or marital circumstances of the individuals involved.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">3. RESEARCH QUESTIONS &amp; OBJECTIVES</h4>
+                        <div className="bg-black/40 p-6 rounded-2xl border border-white/5 space-y-4">
+                            <div>
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Research Questions</h5>
+                                <ul className="space-y-2 text-sm text-zinc-300">
+                                    <li><strong className="text-white">RQ1:</strong> What is the legal position concerning the marital rape exception under Section 63 of the Bharatiya Nyaya Sanhita, 2023?</li>
+                                    <li><strong className="text-white">RQ2:</strong> Does the marital rape exception create an unreasonable distinction under Article 14 and raise concerns under Articles 15 and 21 of the Constitution?</li>
+                                    <li><strong className="text-white">RQ3:</strong> How have Indian courts interpreted the relationship between marriage, consent, bodily autonomy and sexual violence?</li>
+                                    <li><strong className="text-white">RQ4:</strong> What legal and institutional reforms are necessary to ensure meaningful protection against non-consensual sexual acts within marriage?</li>
+                                </ul>
+                            </div>
+                            <hr className="border-white/10" />
+                            <div>
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Research Objectives</h5>
+                                <ul className="space-y-2 text-sm text-zinc-300">
+                                    <li>&bull; To examine the statutory framework governing rape and the marital rape exception under the BNS.</li>
+                                    <li>&bull; To analyze the constitutional implications of the exception with reference to equality, non-discrimination, dignity and personal liberty.</li>
+                                    <li>&bull; To study significant judicial decisions concerning marital rape and consent within marriage.</li>
+                                    <li>&bull; To evaluate the need for legislative reform and suggest measures that balance survivor protection with fair criminal proceedings.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">4. RESEARCH METHODOLOGY &amp; HYPOTHESIS</h4>
+                        <p>This article adopts a doctrinal method of legal research based primarily on secondary sources and existing legal materials. It examines statutory provisions, constitutional principles and judicial decisions relevant to the marital rape exception. The research relies on primary legal sources, including the Constitution of India, the Bharatiya Nyaya Sanhita, 2023, relevant provisions of the Indian Penal Code, 1860, and judicial decisions of the Supreme Court and High Courts. Secondary sources include scholarly journal articles, research publications and institutional materials concerning sexual violence, consent and gender justice.</p>
+                        <div className="bg-[#D4AF37]/10 p-5 rounded-xl border border-[#D4AF37]/20 mt-4">
+                            <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Research Hypothesis</h5>
+                            <p className="italic text-white/90">The research proceeds on the hypothesis that the marital rape exception under Section 63 of the BNS creates a distinction in criminal-law protection based solely on marital status. Marriage does not eliminate an individual&apos;s fundamental right to bodily autonomy, dignity or personal liberty. The continued exclusion of non-consensual sexual acts within marriage from the general definition of rape is constitutionally untenable and demands legislative abolition alongside robust procedural safeguards.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">5. LITERATURE REVIEW &amp; PUBLIC HEALTH INSIGHTS</h4>
+                        <p>Legal scholars and feminist researchers have extensively critiqued the exception:</p>
+                        <ul className="space-y-4 mt-3">
+                            <li className="bg-black/30 p-4 rounded-xl border border-white/5">
+                                <strong className="text-white block mb-1">Agnidipto Tarafder &amp; Adrija Ghosh (2020):</strong>
+                                <span>In <em>The Unconstitutionality of the Marital Rape Exemption in India</em>, the authors demonstrate that the exemption is inconsistent with fundamental rights and explore the limitations of relying purely on privacy doctrines to achieve structural gender justice.</span>
+                            </li>
+                            <li className="bg-black/30 p-4 rounded-xl border border-white/5">
+                                <strong className="text-white block mb-1">Harleen Kaur &amp; Aayush Tripathi (2022):</strong>
+                                <span>Examining the exception through Articles 14 and 21, the authors analyze the common-law doctrine of implied irrevocable consent and argue that the exemption violates constitutional morality.</span>
+                            </li>
+                            <li className="bg-black/30 p-4 rounded-xl border border-white/5">
+                                <strong className="text-white block mb-1">Shivika Choudhary (2014) &amp; Vijay P. Singh (2022):</strong>
+                                <span>Examine patriarchal injustice and discrepancies in criminal law amendments, questioning the legal assumption that marriage automatically establishes sexual consent.</span>
+                            </li>
+                            <li className="bg-black/30 p-4 rounded-xl border border-white/5">
+                                <strong className="text-white block mb-1">Public Health Dimensions (Rao et al., 2022; Deosthali, Rege &amp; Arora, 2021):</strong>
+                                <span>Drawing on hospital and crisis service records, studies document the profound physical, psychological, and reproductive trauma of marital sexual violence, highlighting the vast disparity between clinical disclosures and formal legal reporting.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">6. ANALYSIS</h4>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-4">6.1 Statutory Position under the Bharatiya Nyaya Sanhita, 2023</h5>
+                        <p>Section 63 BNS defines rape and includes an explicit statutory explanation defining consent as an unequivocal voluntary agreement. However, Exception 2 excludes sexual intercourse by a man with his adult wife from the offence. Concurrently, Section 67 penalizes non-consensual intercourse during physical or legal separation.</p>
+                        <p className="mt-3">This statutory design creates an irrational paradox: why should a woman&apos;s criminal protection against violent non-consensual sexual invasion depend solely on whether she is physically cohabiting with her spouse or living under a separate roof?</p>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-6">6.2 Article 14: Equality Before the Law &amp; Rational Nexus</h5>
+                        <p>Under the landmark test in <em>State of West Bengal v. Anwar Ali Sarkar</em>, legislative classification must possess an intelligible differentia with a rational nexus to the statutory objective. The core objective of rape law is to protect bodily integrity from non-consensual violation. Classifying women into married and unmarried categories bears zero rational nexus to preventing sexual violence; a wedding ring does not alter the physical or psychological trauma of non-consensual intercourse.</p>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-6">6.3 Article 15: Substantive Equality &amp; Non-Discrimination</h5>
+                        <p>Article 15 prohibits discrimination on grounds of sex. While framed in terms of marital status, Exception 2 overwhelmingly subjugates women to patriarchal notions of marital duty and sexual obligation. Substantive equality demands that legal rules do not institutionalize unequal power balances within intimate relationships.</p>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-6">6.4 Article 21: Right to Life, Dignity and Bodily Autonomy</h5>
+                        <p>In <em>Justice K.S. Puttaswamy (Retd.) v. Union of India (2017)</em>, the Supreme Court ruled that privacy, bodily integrity, and decisional autonomy are core fundamental rights under Article 21. Sexual autonomy is an essential facet of human dignity. Marriage cannot reasonably be construed as an irrevocable contract where one spouse surrenders bodily sovereignty to another.</p>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-6">6.5 Judicial Developments in India</h5>
+                        <div className="space-y-4 mt-2">
+                            <div className="bg-black/30 p-4 rounded-xl border border-white/5">
+                                <strong className="text-white block mb-1">Independent Thought v. Union of India (2017):</strong>
+                                <p>The Supreme Court eliminated the marital exception for wives aged 15&ndash;18, recognizing that marriage cannot strip a girl of child protection standards. The Court demonstrated that bodily integrity cannot be negated by marital status.</p>
+                            </div>
+                            <div className="bg-black/30 p-4 rounded-xl border border-white/5">
+                                <strong className="text-white block mb-1">RIT Foundation v. Union of India (2022):</strong>
+                                <p>The Delhi High Court delivered a split verdict: Justice Rajiv Shakdher held the exception unconstitutional under Articles 14, 15, and 21, whereas Justice C. Hari Shankar upheld it. This left the constitutional question open for determination by the Supreme Court.</p>
+                            </div>
+                            <div className="bg-black/30 p-4 rounded-xl border border-white/5">
+                                <strong className="text-white block mb-1">Hrishikesh Sahoo v. State of Karnataka (2022):</strong>
+                                <p>The Karnataka High Court held that the marital rape exception is not an unrestricted license for brutal sexual assault, demonstrating judicial resistance to blanket marital immunity.</p>
+                            </div>
+                        </div>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-6">6.6 International Perspective on Marital Rape</h5>
+                        <p>In the landmark UK decision <em>R v. R [1991]</em>, the House of Lords dismantled the common-law fiction of implied consent, affirming that a modern marriage is a partnership of equals. Furthermore, the UN CEDAW Committee (General Recommendation No. 35) explicitly recognizes intimate partner sexual violence as a serious human rights violation that State Parties must criminalize and address.</p>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-6">6.7 Present Legal Position and Pending Constitutional Challenge</h5>
+                        <p>Despite public outcry and law commission recommendations, Exception 2 was re-enacted under Section 63 BNS 2023. Petitions challenging the exception are pending before the Supreme Court of India, scheduled for final hearings in December 2026, offering a historic opportunity to align Indian criminal law with constitutional morality.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">7. CRITICAL ANALYSIS AND ORIGINAL CONTRIBUTION</h4>
+                        <p>The original contribution of this research lies in evaluating the marital rape exception within the newly enacted statutory framework of the Bharatiya Nyaya Sanhita, 2023, specifically juxtaposing Section 63 Exception 2 against Section 67 and the constitutional principles of Articles 14, 15, and 21.</p>
+                        <p className="mt-4">The research demonstrates that consent is inherently act-specific, voluntary, and revocable. Marital vows cannot serve as an automatic, perpetual proxy for sexual consent. While procedural concerns regarding evidence and false allegations are legitimate, they exist across all criminal offences and must be resolved through rigorous investigation and fair trial procedures, rather than an absolute statutory immunity based on marital status.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">8. FINDINGS, SUGGESTIONS AND CONCLUSION</h4>
+
+                        <div className="bg-black/40 p-6 rounded-2xl border border-white/5 space-y-4">
+                            <h5 className="font-bold text-[#D4AF37] text-lg">Key Findings</h5>
+                            <ol className="list-decimal pl-5 space-y-1 text-sm text-zinc-300">
+                                <li>Exception 2 to Section 63 BNS continues to deny married women equal criminal protection against non-consensual sexual acts.</li>
+                                <li>Section 67 creates an arbitrary distinction by protecting separated wives while leaving cohabiting wives legally vulnerable.</li>
+                                <li>The exception violates fundamental rights to equality (Art. 14), non-discrimination (Art. 15), and bodily autonomy (Art. 21).</li>
+                            </ol>
+
+                            <hr className="border-white/10" />
+
+                            <h5 className="font-bold text-[#D4AF37] text-lg">Key Suggestions</h5>
+                            <ol className="list-decimal pl-5 space-y-1 text-sm text-zinc-300">
+                                <li><strong>Legislative Deletion:</strong> Parliament should repeal Exception 2 to Section 63 BNS, ensuring universal legal protection against rape regardless of marital status.</li>
+                                <li><strong>Act-Specific Consent:</strong> Codify that marital consent does not imply unconditional or future consent to sexual acts.</li>
+                                <li><strong>Institutional Training:</strong> Mandate gender-sensitive training for law enforcement, medical personnel, and judicial officers.</li>
+                                <li><strong>Fair Trial Safeguards:</strong> Implement clear procedural guidelines to ensure fair investigation and protect due process.</li>
+                            </ol>
+                        </div>
+
+                        <div className="mt-6">
+                            <h5 className="font-bold text-white text-xl mb-2">Conclusion</h5>
+                            <p>Marriage is a partnership based on mutual trust, companionship, and shared dignity; it is not a deed of physical ownership. A woman does not surrender her bodily autonomy or constitutional protections when she enters matrimony. The law must unequivocally recognize that <strong>marriage is not consent</strong>.</p>
+                        </div>
+                    </div>
+
+                    <div className="bg-black/50 p-6 rounded-2xl border border-[#D4AF37]/20">
+                        <h4 className="font-bold text-white text-xl mb-4 text-[#D4AF37]">LIST OF REFERENCES</h4>
+
+                        <div className="space-y-4 text-sm">
+                            <div>
+                                <h5 className="font-semibold text-white mb-1">I. Table of Legislation</h5>
+                                <ul className="list-disc pl-5 text-zinc-400 space-y-1">
+                                    <li>Bharatiya Nyaya Sanhita, 2023, Sections 63 and 67.</li>
+                                    <li>Constitution of India, 1950, Articles 14, 15, and 21.</li>
+                                    <li>Indian Penal Code, 1860, Sections 375 and 376A.</li>
+                                </ul>
+                            </div>
+
+                            <div>
+                                <h5 className="font-semibold text-white mb-1">II. Table of Cases</h5>
+                                <ul className="list-disc pl-5 text-zinc-400 space-y-1">
+                                    <li><em>State of West Bengal v. Anwar Ali Sarkar</em>, AIR 1952 SC 75.</li>
+                                    <li><em>Independent Thought v. Union of India</em>, (2017) 10 SCC 800.</li>
+                                    <li><em>Justice K.S. Puttaswamy (Retd.) v. Union of India</em>, (2017) 10 SCC 1.</li>
+                                    <li><em>R v. R</em>, [1992] 1 AC 599 (House of Lords).</li>
+                                    <li><em>RIT Foundation v. Union of India</em>, 2022 SCC OnLine Del 1404.</li>
+                                    <li><em>Hrishikesh Sahoo v. State of Karnataka</em>, 2022 LiveLaw (Kar) 89.</li>
+                                </ul>
+                            </div>
+
+                            <div>
+                                <h5 className="font-semibold text-white mb-1">III. International Instruments &amp; Scholarship</h5>
+                                <ul className="list-disc pl-5 text-zinc-400 space-y-1">
+                                    <li>Convention on the Elimination of All Forms of Discrimination against Women (CEDAW, 1979).</li>
+                                    <li>CEDAW Committee, General Recommendation No. 35 on Gender-Based Violence (2017).</li>
+                                    <li>World Health Organization, <em>Understanding and Addressing Violence Against Women</em> (2012).</li>
+                                    <li>Agnidipto Tarafder &amp; Adrija Ghosh, &lsquo;The Unconstitutionality of the Marital Rape Exemption in India&rsquo; (2020) Oxford Human Rights Hub Journal.</li>
+                                    <li>Harleen Kaur &amp; Aayush Tripathi, &lsquo;Exception to Marital Rape in India&rsquo; (2022) ILI Law Review.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div className="pt-8 border-t border-white/10 mt-12 text-center">
+                        <p className="text-[#D4AF37] italic text-lg opacity-80">This article is written by Safa Hamza Paicaden, BALLB, Bangalore University, Bangalore.</p>
+                    </div>
+                </div>
+            )
+        },
+        {
+            title: "Constitutional Review of the Marital Rape Exception in India",
+            author: "By Anesu Blessing Lydia Chaurura",
+            college: "MVN University, School of Law / B.A. LL.B",
+            abstract: "This article examines the constitutional validity of the 'Marital Rape Exception' (MRE) in India. Historically embedded in colonial criminal law under Exception 2 to Section 375 of the Indian Penal Code (IPC)—and now retained under Exception 2 to Section 63 of the Bharatiya Nyaya Sanhita (BNS), 2023—the exception creates a legal immunity for husbands who force non-consensual sexual acts upon their adult wives. This paper analyzes the exception through fundamental rights guaranteed under the Constitution of India, specifically Articles 14, 15, 19(1)(a), and 21. By examining landmark judgments such as Independent Thought, Puttaswamy, and Joseph Shine, alongside recommendations from the Justice J.S. Verma Committee, this study argues that the marital rape exception violates bodily autonomy, gender equality, and dignity, making its continued existence constitutionally unsustainable.",
+            fullText: (
+                <div className="space-y-8 text-zinc-300">
+                    <div>
+                        <h4 className="font-bold text-white text-xl mb-4 border-b border-white/10 pb-2">INDEX</h4>
+                        <ol className="list-decimal pl-5 space-y-2">
+                            <li>Introduction</li>
+                            <li>What is the Marital Rape Exception? (IPC vs. BNS)</li>
+                            <li>Historical Origins: Doctrine of Coverture &amp; Implied Irrevocable Consent</li>
+                            <li>Constitutional Analysis: Articles 14, 15, 19(1)(a), and 21</li>
+                            <li>Important Case Law and Reports (Verma Committee, Independent Thought, Puttaswamy, Joseph Shine)</li>
+                            <li>Arguments For and Against Abolishing the Exception</li>
+                            <li>Conclusion</li>
+                        </ol>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">1. INTRODUCTION</h4>
+                        <p>This article considers the constitutionality of the &lsquo;Marital Rape Exception&rsquo; (MRE) in India. The exception has historically been part of the Indian Penal Code (IPC) and is now included in the Bharatiya Nyaya Sanhita (BNS), 2023 (Exception 2 to Section 63).</p>
+                        <p className="mt-4">It grants men immunity from prosecution for rape if they engage in non-consensual sex with a married adult woman. Whereas an unmarried woman has complete legal remedy available to her if she experiences non-consensual sexual activity, married women do not have this defence available in relation to their husbands. This article analyses the legal and historical background to, as well as reviewing the constitutionality of, the &lsquo;marital rape exception&rsquo;. Complex legal terminology is broken down so that students and legal scholars can understand how to assess the constitutionality of this area of law in accordance with Part III of India&apos;s Constitution.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">2. WHAT IS THE MARITAL RAPE EXCEPTION?</h4>
+                        <p>For many years, India&apos;s criminal law was governed by the Indian Penal Code (IPC), dating back to 1860. Section 375 of this code recognised the offence of rape and defined what amounted to rape (including where a woman did not consent or consented under duress). However, there was an important exception to this definition:</p>
+
+                        <div className="bg-black/40 p-5 rounded-xl border border-white/10 my-4 space-y-3">
+                            <strong className="text-[#D4AF37] block">Previously Exception 2 to Section 375, IPC:</strong>
+                            <p className="italic text-white/90">&ldquo;Sexual intercourse or other sexual activity of a man with his wife, who is not below fifteen years of age (now increased to eighteen via judicial interpretation), is not rape.&rdquo;</p>
+                            <hr className="border-white/10" />
+                            <strong className="text-[#D4AF37] block">Currently Exception 2 to Section 63, BNS, 2023:</strong>
+                            <p className="italic text-white/90">&ldquo;Sexual intercourse or other sexual activity of a man with his wife, who is not below eighteen years of age, is not rape.&rdquo;</p>
+                        </div>
+
+                        <div className="bg-[#D4AF37]/10 p-5 rounded-xl border border-[#D4AF37]/20">
+                            <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Important Point for Law Students</h5>
+                            <p>Despite a married woman clearly declining sexual activity, the law considers that a husband has not committed rape simply because the couple are lawfully married. Even though other legal provisions (for example, cruelty under Section 85 of BNS / Section 498A of IPC, or sexual assault under Section 74 of BNS / Section 354 of IPC) may be applicable, the grave nature of and particular punishments for the offence of rape are denied to married women in these situations.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">3. HISTORICAL ORIGINS: DOCTRINE OF COVERTURE &amp; IMPLIED IRREVOCABLE CONSENT</h4>
+                        <p>India&apos;s criminal law was greatly influenced by English Common Law at the time of the IPC&apos;s drafting in the 19th century&mdash;both Sir Matthew Hale and Lord Macaulay were heavily impacted by this. In 1736, English Chief Justice Sir Matthew Hale formulated the notorious &lsquo;Hale Doctrine&rsquo;, which stated:</p>
+                        <blockquote className="border-l-2 border-[#D4AF37] pl-4 py-2 italic my-4 text-white/90 bg-black/30 rounded-r-lg">
+                            &ldquo;The husband cannot be guilty of a rape committed by himself upon his lawful wife: for by the very contract of marriage the wife gives up herself in this respect unto her husband and therefore cannot recoup herself.&rdquo;
+                        </blockquote>
+                        <p>This doctrine was based on two antiquated legal principles:</p>
+                        <ul className="space-y-4 mt-3">
+                            <li className="bg-black/30 p-4 rounded-xl border border-white/5">
+                                <strong className="text-white block mb-1">1. Doctrine of Coverture</strong>
+                                <span>Upon marriage, a woman&apos;s legal personality was subsumed by that of her husband. Consequently, she could no longer be recognised as a distinct legal entity and was unable to independently own property or exercise control over her body.</span>
+                            </li>
+                            <li className="bg-black/30 p-4 rounded-xl border border-white/5">
+                                <strong className="text-white block mb-1">2. Implied Irrevocable Consent</strong>
+                                <span>Marriage was seen as a contract in which the wife implicitly and irrevocably consented to sexual relations with her husband during the course of the marriage.</span>
+                            </li>
+                        </ul>
+                        <p className="mt-4 text-zinc-400">Whilst the UK abolished this archaic defence in 1991 (<em>R v R</em>), Indian criminal jurisprudence continued to uphold the colonial exemption right into the 21st century.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">4. CONSTITUTIONAL ANALYSIS</h4>
+                        <p>Under Article 13 of the Constitution of India, any law that contravenes or abridges fundamental rights is void. The marital rape exception directly violates several core guarantees under Part III:</p>
+
+                        <div className="overflow-x-auto my-6">
+                            <table className="w-full text-left border-collapse border border-white/10 rounded-xl overflow-hidden">
+                                <thead>
+                                    <tr className="bg-black/60 text-[#D4AF37] border-b border-white/10">
+                                        <th className="p-4 font-bold border-r border-white/10 w-1/4">Constitutional Article</th>
+                                        <th className="p-4 font-bold border-r border-white/10 w-1/4">Fundamental Right</th>
+                                        <th className="p-4 font-bold w-1/2">How the Exception (MRE) Contravenes It</th>
+                                    </tr>
+                                </thead>
+                                <tbody className="divide-y divide-white/5 text-sm">
+                                    <tr className="bg-black/20">
+                                        <td className="p-4 font-semibold text-white border-r border-white/10">Article 14</td>
+                                        <td className="p-4 border-r border-white/10">Equality before the law &amp; equal protection of laws</td>
+                                        <td className="p-4">Constructs an arbitrary, irrational distinction between unmarried and married women. Non-consensual sexual activity is sexual violence regardless of marital status.</td>
+                                    </tr>
+                                    <tr className="bg-black/40">
+                                        <td className="p-4 font-semibold text-white border-r border-white/10">Article 15</td>
+                                        <td className="p-4 border-r border-white/10">Prohibition of discrimination on grounds of sex</td>
+                                        <td className="p-4">Perpetuates patriarchal stereotypes and denies married women bodily autonomy based on sex and marital status, treating them as marital chattels.</td>
+                                    </tr>
+                                    <tr className="bg-black/20">
+                                        <td className="p-4 font-semibold text-white border-r border-white/10">Article 19(1)(a)</td>
+                                        <td className="p-4 border-r border-white/10">Freedom of speech and expression</td>
+                                        <td className="p-4">Suppresses a woman&apos;s fundamental right to express non-consent and bodily refusal within marriage.</td>
+                                    </tr>
+                                    <tr className="bg-black/40">
+                                        <td className="p-4 font-semibold text-white border-r border-white/10">Article 21</td>
+                                        <td className="p-4 border-r border-white/10">Right to life, dignity, personal liberty &amp; privacy</td>
+                                        <td className="p-4">Deprives married women of physical integrity, reproductive autonomy, and personal dignity by sanctioning state-protected non-consensual intrusion.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div className="space-y-4">
+                            <h5 className="font-bold text-[#D4AF37] text-xl">Detailed Doctrinal Critique</h5>
+                            <p><strong className="text-white">Article 14 (Arbitrary Classification):</strong> Article 14 requires that any legislative classification must exhibit an intelligible differentia with a rational nexus to the object sought to be achieved. The object of rape law is to protect bodily integrity and punish non-consensual sexual violence. Exempting a rapist solely because he holds a marriage certificate completely defeats this legislative object.</p>
+                            <p><strong className="text-white">Article 21 (Dignity and Bodily Sovereignty):</strong> The right to life guarantees human dignity and self-determination. An individual does not surrender bodily sovereignty or privacy rights upon crossing the threshold of matrimony.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">5. IMPORTANT CASE LAW AND REPORTS</h4>
+                        <div className="space-y-6">
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-1">Justice J.S. Verma Committee Report (2013)</strong>
+                                <p>Following the 2012 Delhi gang-rape, the Committee constituted by the Central Government explicitly recommended the deletion of the marital rape exception, affirming that marriage does not imply a lower degree of consent and that a wife does not irrevocably consent to sexual violence.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-1">Independent Thought v. Union of India (2017) 10 SCC 800</strong>
+                                <p>The Supreme Court struck down the exception protecting husbands from raping wives aged 15&ndash;18. The Court established that marriage cannot override a person&apos;s bodily integrity and right against non-consensual sexual relations&mdash;a principle that applies with equal logical force to adult married women.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-1">Justice K.S. Puttaswamy (Retd.) v. Union of India (2017) 10 SCC 1</strong>
+                                <p>A 9-judge Constitution Bench held that privacy is a fundamental right encompassing bodily integrity and decisional autonomy. The Court affirmed that an individual&apos;s constitutional rights do not evaporate inside intimate spaces or marital institutions.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-1">Joseph Shine v. Union of India (2018) 11 SCC 19</strong>
+                                <p>The Supreme Court struck down Section 497 IPC (adultery), repudiating the notion that a wife is the property of her husband. The Court held that laws subjugating female dignity to preserve the &lsquo;sanctity of marriage&rsquo; violate the constitutional core of equality.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">6. ARGUMENTS FOR AND AGAINST ABOLISHING THE EXCEPTION</h4>
+                        <div className="grid md:grid-cols-2 gap-6">
+                            <div className="bg-black/40 p-5 rounded-xl border border-white/10">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-3">Arguments for Retaining the Exception</h5>
+                                <ol className="list-decimal pl-5 space-y-2 text-sm text-zinc-300">
+                                    <li><strong className="text-white">Preserving Marriage:</strong> Fear that criminal accusations could irreparably rupture matrimonial bonds and eliminate chances of reconciliation.</li>
+                                    <li><strong className="text-white">Evidentiary Challenges:</strong> Proving lack of consent in private marital quarters presents investigative and proof difficulties.</li>
+                                    <li><strong className="text-white">Potential for Misuse:</strong> Apprehensions that allegations could be weaponized during acrimonious divorce or property battles.</li>
+                                </ol>
+                            </div>
+                            <div className="bg-black/40 p-5 rounded-xl border border-white/10">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-3">Arguments for Abolishing the Exception</h5>
+                                <ol className="list-decimal pl-5 space-y-2 text-sm text-zinc-300">
+                                    <li><strong className="text-white">Dignity Outweighs Matrimonial Form:</strong> The institution of marriage cannot be preserved at the cost of physical violation and human degradation.</li>
+                                    <li><strong className="text-white">Consent is Continuous &amp; Revocable:</strong> Consent must be freely given for every individual act; marriage cannot confer permanent irrevocable consent.</li>
+                                    <li><strong className="text-white">Possibility of Misuse is No Ground to Deny Protection:</strong> Every criminal statute can be abused; the remedy lies in fair trial procedures, not denying protection to victims.</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">7. CONCLUSION</h4>
+                        <p>The Marital Rape Exception is an archaic colonial relic rooted in the discarded doctrine of coverture and patriarchal female subordination. It directly infringes upon the core fundamental rights guaranteed by Articles 14, 15, 19(1)(a), and 21 of the Indian Constitution.</p>
+                        <p className="mt-4">As established in <em>Puttaswamy</em> and <em>Joseph Shine</em>, respect for individual dignity, bodily autonomy, and gender equality must prevail over outdated societal notions of marital entitlement. The marital rape exception must be struck down to ensure that all individuals, irrespective of marital status, receive equal protection under the rule of law.</p>
+                    </div>
+
+                    <div className="bg-black/50 p-6 rounded-2xl border border-[#D4AF37]/20">
+                        <h4 className="font-bold text-white text-xl mb-4 text-[#D4AF37]">REFERENCES &amp; KEY AUTHORITIES</h4>
+                        <ol className="list-decimal pl-5 space-y-2 text-zinc-400">
+                            <li>The Constitution of India, 1950, Articles 13, 14, 15, 19(1)(a), and 21.</li>
+                            <li>Bharatiya Nyaya Sanhita, 2023, Exception 2 to Section 63, Section 74, and Section 85.</li>
+                            <li>Indian Penal Code, 1860, Exception 2 to Section 375, Section 354, and Section 498A.</li>
+                            <li>Justice J.S. Verma Committee, <em>Report of the Committee on Amendments to Criminal Law</em> (2013).</li>
+                            <li><em>Independent Thought v. Union of India</em>, (2017) 10 SCC 800.</li>
+                            <li><em>Justice K.S. Puttaswamy (Retd.) v. Union of India</em>, (2017) 10 SCC 1.</li>
+                            <li><em>Joseph Shine v. Union of India</em>, (2018) 11 SCC 19.</li>
+                            <li><em>R v. R</em>, [1992] 1 AC 599 (House of Lords, UK).</li>
+                        </ol>
+                    </div>
+
+                    <div className="pt-8 border-t border-white/10 mt-12 text-center">
+                        <p className="text-[#D4AF37] italic text-lg opacity-80">This article is written by Anesu Blessing Lydia Chaurura, MVN University, School of Law (anesuchaurura1@gmail.com).</p>
+                    </div>
+                </div>
+            )
+        },
+        {
+            title: "Life, Dignity and Death: A Comparative Legal Analysis of Right to Die and End-of-Life Autonomy Across Six Jurisdictions",
+            author: "By Naile Tatli",
+            college: "International, European and Comparative Legal Studies BA, Università di Macerata, Italy",
+            abstract: "The right to die and end-of-life autonomy remain among the most contested issues in contemporary legal systems. This article examines how different jurisdictions regulate end-of-life decisions through a comparative analysis of the United Kingdom, the Netherlands, South Africa, Australia, India and the United States. It explores the relationship between individual autonomy, human dignity, the right to life and the state's obligation to protect vulnerable individuals. Particular attention is given to the legal distinction between euthanasia, assisted suicide and the withdrawal of life-sustaining treatment. By analysing constitutional provisions, legislative frameworks and judicial decisions, the article evaluates the extent to which different legal systems recognise end-of-life autonomy and whether existing safeguards provide an appropriate balance between personal freedom and the protection of human life.",
+            fullText: (
+                <div className="space-y-8 text-zinc-300">
+                    <div>
+                        <h4 className="font-bold text-white text-xl mb-4 border-b border-white/10 pb-2">INDEX</h4>
+                        <ol className="list-decimal pl-5 space-y-2">
+                            <li>Introduction</li>
+                            <li>Comparative Legal Frameworks
+                                <ul className="list-disc pl-5 mt-1 space-y-1 text-zinc-400">
+                                    <li>2.1 United Kingdom: Autonomy and the Protection of Life</li>
+                                    <li>2.2 The Netherlands: Regulated Euthanasia</li>
+                                    <li>2.3 South Africa: Human Dignity and Constitutional Rights</li>
+                                    <li>2.4 Australia: Legislative Recognition of Voluntary Assisted Dying</li>
+                                    <li>2.5 India: Dignity and the Right to Refuse Treatment</li>
+                                    <li>2.6 United States: State-Level Regulation</li>
+                                </ul>
+                            </li>
+                            <li>Comparative Jurisdictional Matrix</li>
+                            <li>Research Question and Answer: Legal Distinctions</li>
+                            <li>Findings and Critical Assessment</li>
+                            <li>Conclusion</li>
+                            <li>Bibliography &amp; Authorities</li>
+                        </ol>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">1. INTRODUCTION</h4>
+                        <p>The relationship between the right to life and an individual&apos;s freedom to make decisions concerning death presents a fundamental legal and ethical dilemma. Advances in medical technology have increased the ability to prolong human life, raising difficult questions about whether individuals should have greater control over the circumstances and timing of their deaths. Although autonomy, dignity and bodily integrity are widely recognised legal principles, their application to assisted dying remains controversial.</p>
+                        <p className="mt-4">This article examines across six jurisdictions to explore how different legal systems balance individual autonomy against the state&apos;s obligation to protect human life. It argues that end-of-life autonomy should be understood more broadly than the legalisation of assisted dying, encompassing informed consent, bodily integrity and the right to refuse unwanted medical treatment.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">2. COMPARATIVE LEGAL FRAMEWORKS</h4>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-6">2.1 United Kingdom: Autonomy and the Protection of Life</h5>
+                        <p>The United Kingdom maintains a restrictive legal framework concerning assisted suicide. In England and Wales, Section 2 of the Suicide Act 1961 criminalises encouraging or assisting another person&apos;s suicide. Fundamentally, the law distinguishes assisted suicide from a competent patient&apos;s refusal of medical treatment.</p>
+                        <p className="mt-3">In <em>Pretty v. United Kingdom</em>, the European Court of Human Rights held that Article 2 of the ECHR could not be interpreted as creating a right to die. However, the Court recognised the relevance of personal autonomy under Article 8, while accepting that restrictions on assisted suicide could be justified to protect vulnerable individuals.</p>
+                        <p className="mt-3">The Supreme Court further examined this tension in <em>R (Nicklinson) v. Ministry of Justice</em>. Although the judges recognised the human rights implications of the prohibition, the Court did not establish a general legal right to assisted dying. The decision also highlighted the constitutional relationship between judicial review and Parliament&apos;s responsibility to determine sensitive questions of social policy. Accordingly, English and Welsh law demonstrates a preference for protecting life while recognising autonomy primarily through consent and treatment refusal.</p>
+                        <p className="mt-3 text-zinc-400 italic">The Terminally Ill Adults (End of Life) Bill 2026 was rejected at its second reading on 11 September 2026. Therefore, the existing legal position concerning assisted suicide in England and Wales remained unchanged.</p>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-8">2.2 The Netherlands: Regulated Euthanasia</h5>
+                        <p>The Netherlands represents a substantially different approach. The Termination of Life on Request and Assisted Suicide (Review Procedures) Act 2002 provides a statutory framework under which euthanasia and physician-assisted suicide may be exempt from criminal liability when specific due-care requirements are satisfied.</p>
+                        <p className="mt-3">These statutory requirements include a voluntary and well-considered request, unbearable suffering without any prospect of improvement, adequate information concerning the patient&apos;s condition and prognosis, the absence of a reasonable alternative, consultation with at least one independent physician, and the exercise of due medical care.</p>
+                        <p className="mt-3">The system also requires attending physicians to report completed procedures to municipal coroners and Regional Euthanasia Review Committees (RTE) to assess compliance with statutory criteria. Crucially, patients do not possess an enforceable absolute right to demand euthanasia, and medical practitioners are never under a legal obligation to perform it. The Dutch model demonstrates that legal recognition of end-of-life autonomy can coexist with strict regulatory supervision and professional accountability.</p>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-8">2.3 South Africa: Human Dignity and Constitutional Rights</h5>
+                        <p>South Africa provides an important example of the relationship between constitutional rights and assisted dying. Sections 10, 11 and 12 of the 1996 Constitution protect human dignity, the right to life, and bodily and psychological integrity.</p>
+                        <p className="mt-3">In <em>Stransham-Ford v. Minister of Justice and Correctional Services</em>, the High Court initially granted relief allowing medical assistance in dying under the specific circumstances of the applicant&apos;s terminal illness. However, the Supreme Court of Appeal subsequently overturned that decision in <em>Minister of Justice and Correctional Services v. Estate Stransham-Ford (2016)</em>. The appellate court emphasized that the applicant had died hours before the High Court issued its order, rendering the matter moot, and held that the proceedings did not provide an appropriate factual or procedural basis for altering the common-law offences of murder and culpable homicide.</p>
+                        <p className="mt-3">Consequently, South African law did not establish a general constitutional right to assisted dying, maintaining a firm legal boundary between assisting death and permitting a competent patient to refuse or discontinue medical treatment.</p>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-8">2.4 Australia: Legislative Recognition of Voluntary Assisted Dying</h5>
+                        <p>Australia has adopted a distinctive state-based legislative approach. Voluntary assisted dying (VAD) legislation has been enacted across its states, including Victoria (2017), Western Australia (2019), Tasmania (2021), Queensland (2021), South Australia (2021), and New South Wales (2022). The Australian Capital Territory also introduced the Voluntary Assisted Dying Act 2024, which commenced on 3 November 2025, transitioning the ACT into an active operational jurisdiction.</p>
+                        <p className="mt-3">These legislative frameworks establish stringent eligibility criteria (terminal illness, specified prognosis, decision-making capacity, residency), two-tier medical practitioner assessments, strict safeguards against coercion, and statutory oversight boards. Furthermore, on 27 August 2026, the Northern Territory enacted its voluntary assisted dying legislation, with operational commencement scheduled for early 2028. Australia demonstrates how parliamentary institutions can structure a regulated, safeguard-rich model for voluntary end-of-life choices within a federal system.</p>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-8">2.5 India: Dignity and the Right to Refuse Treatment</h5>
+                        <p>India&apos;s constitutional framework recognises the right to life under Article 21 of the Constitution. The Supreme Court has interpreted this provision expansively as encompassing the right to live with human dignity, extending to the final stages of existence and dying with dignity.</p>
+                        <p className="mt-3">In <em>Common Cause v. Union of India (2018)</em>, a Constitution Bench affirmed the legal permissibility of withholding or withdrawing life-sustaining treatment (passive euthanasia) for patients in a permanent vegetative state or terminal condition, and sanctioned advance medical directives (living wills), subsequently streamlined in 2023.</p>
+                        <p className="mt-3">More recently, in <em>Harish Rana v. Union of India (2026 INSC 222)</em>, the Supreme Court addressed prolonged suffering where a patient had remained in a permanent vegetative state for over a decade. The Court clarified that clinically assisted nutrition and hydration delivered through a feeding tube constitutes artificial medical treatment rather than fundamental sustenance, permitting its withdrawal under the established Common Cause guidelines.</p>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-8">2.6 United States: State-Level Regulation</h5>
+                        <p>The United States illustrates the regulation of assisted dying within a dual-sovereignty federal system. In <em>Washington v. Glucksberg (1997)</em>, the US Supreme Court held that physician-assisted suicide was not a fundamental liberty interest protected by the Due Process Clause of the Fourteenth Amendment. Concurrently, in <em>Vacco v. Quill (1997)</em>, the Court affirmed the legal distinction between refusing life-sustaining treatment and actively assisting suicide, finding that state laws treating them differently did not violate the Equal Protection Clause.</p>
+                        <p className="mt-3">Notwithstanding the lack of a federal constitutional entitlement, individual states possess the authority to authorize medical aid-in-dying. Beginning with Oregon&apos;s landmark Death with Dignity Act (1997), followed by Washington, Vermont, California, Colorado, Hawaii, New Jersey, Maine, New Mexico, and Montana (via judicial ruling), qualifying terminally ill adults can obtain self-administered lethal medications subject to comprehensive procedural hurdles.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">3. COMPARATIVE JURISDICTIONAL MATRIX</h4>
+                        <div className="overflow-x-auto">
+                            <table className="w-full text-left border-collapse border border-white/10 rounded-xl overflow-hidden">
+                                <thead>
+                                    <tr className="bg-black/60 text-[#D4AF37] border-b border-white/10">
+                                        <th className="p-4 font-bold border-r border-white/10">Jurisdiction</th>
+                                        <th className="p-4 font-bold border-r border-white/10">Active Voluntary Euthanasia</th>
+                                        <th className="p-4 font-bold border-r border-white/10">Physician-Assisted Suicide</th>
+                                        <th className="p-4 font-bold">Treatment Withdrawal / Living Wills</th>
+                                    </tr>
+                                </thead>
+                                <tbody className="divide-y divide-white/5 text-sm">
+                                    <tr className="bg-black/20">
+                                        <td className="p-4 font-semibold text-white border-r border-white/10">United Kingdom</td>
+                                        <td className="p-4 border-r border-white/10 text-red-400">Prohibited (Murder)</td>
+                                        <td className="p-4 border-r border-white/10 text-red-400">Prohibited (Suicide Act 1961 s.2)</td>
+                                        <td className="p-4 text-emerald-400">Legally Permitted (Common Law &amp; MCA 2005)</td>
+                                    </tr>
+                                    <tr className="bg-black/40">
+                                        <td className="p-4 font-semibold text-white border-r border-white/10">The Netherlands</td>
+                                        <td className="p-4 border-r border-white/10 text-emerald-400">Statutorily Exempt (Act of 2002)</td>
+                                        <td className="p-4 border-r border-white/10 text-emerald-400">Statutorily Exempt (Act of 2002)</td>
+                                        <td className="p-4 text-emerald-400">Legally Permitted &amp; Regulated</td>
+                                    </tr>
+                                    <tr className="bg-black/20">
+                                        <td className="p-4 font-semibold text-white border-r border-white/10">South Africa</td>
+                                        <td className="p-4 border-r border-white/10 text-red-400">Prohibited (Common Law Murder)</td>
+                                        <td className="p-4 border-r border-white/10 text-red-400">Prohibited (Estate Stransham-Ford)</td>
+                                        <td className="p-4 text-emerald-400">Legally Permitted (Treatment Refusal)</td>
+                                    </tr>
+                                    <tr className="bg-black/40">
+                                        <td className="p-4 font-semibold text-white border-r border-white/10">Australia</td>
+                                        <td className="p-4 border-r border-white/10 text-amber-300">Regulated (Practitioner administration in specific states)</td>
+                                        <td className="p-4 border-r border-white/10 text-emerald-400">Authorised across States &amp; ACT (NT from 2028)</td>
+                                        <td className="p-4 text-emerald-400">Legally Permitted (Advance Care Directives)</td>
+                                    </tr>
+                                    <tr className="bg-black/20">
+                                        <td className="p-4 font-semibold text-white border-r border-white/10">India</td>
+                                        <td className="p-4 border-r border-white/10 text-red-400">Prohibited (Culpable Homicide)</td>
+                                        <td className="p-4 border-r border-white/10 text-red-400">Prohibited (Abetment of Suicide)</td>
+                                        <td className="p-4 text-emerald-400">Passive Euthanasia Permitted (<em>Common Cause</em>; <em>Harish Rana</em>)</td>
+                                    </tr>
+                                    <tr className="bg-black/40">
+                                        <td className="p-4 font-semibold text-white border-r border-white/10">United States</td>
+                                        <td className="p-4 border-r border-white/10 text-red-400">Prohibited in all 50 states</td>
+                                        <td className="p-4 border-r border-white/10 text-amber-300">Statutorily Authorized in 10+ States &amp; DC</td>
+                                        <td className="p-4 text-emerald-400">Protected Constitutional Right (<em>Cruzan</em>)</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">4. RESEARCH QUESTION AND ANSWER</h4>
+                        <div className="bg-black/40 p-6 rounded-2xl border border-white/5 space-y-4">
+                            <strong className="text-[#D4AF37] block text-lg">Central Research Question:</strong>
+                            <p className="italic text-white">How do different jurisdictions distinguish between euthanasia, assisted suicide, and the withdrawal of life-sustaining treatment?</p>
+                            <hr className="border-white/10" />
+                            <p>The surveyed legal systems universally distinguish between three distinct medical and legal situations:</p>
+                            <ol className="list-decimal pl-5 space-y-3 mt-2">
+                                <li><strong className="text-white">Active Euthanasia:</strong> Direct, intentional medical intervention to terminate life upon request (e.g., lethal injection administered by a clinician), permitted under specific statutory safeguards in the Netherlands and limited Australian circumstances, but classified as homicide in the UK, US, South Africa, and India.</li>
+                                <li><strong className="text-white">Assisted Suicide / Medical Aid in Dying:</strong> Supplying the lethal means for a competent individual to self-administer, authorized by statute in the Netherlands, Australia, and numerous US states, but criminalized in the UK, South Africa, and India.</li>
+                                <li><strong className="text-white">Withdrawal / Withholding of Treatment (Passive Euthanasia):</strong> Allowing the underlying natural illness to take its course by ceasing artificial interventions (ventilators, dialysis, or clinically assisted nutrition/hydration). This is widely protected across all six jurisdictions as an expression of bodily integrity and informed consent.</li>
+                            </ol>
+                            <p className="mt-2 text-zinc-400 text-sm">As affirmed in <em>Glucksberg</em>, <em>Vacco</em>, and <em>Common Cause</em>, the right to refuse medical intervention does not equate to a constitutional entitlement to demand state-sanctioned lethal assistance.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">5. FINDINGS AND CRITICAL ASSESSMENT</h4>
+                        <p>The comparative analysis demonstrates that there is no universally recognised legal right to assisted dying across modern constitutional systems. However, personal autonomy and the negative right to refuse unwanted medical treatment receive far broader international consensus than active euthanasia or physician-assisted suicide.</p>
+                        <p className="mt-4">The Netherlands and Australia demonstrate that assisted dying can function through detailed statutory safeguards and administrative reporting, whereas India and South Africa illustrate the decisive role of constitutional adjudication in defining the limits of human dignity under Article 21 and Section 10 respectively. Meanwhile, the UK and US demonstrate that the constitutional guarantee of life does not imply an affirmative right to assistance in death.</p>
+                        <p className="mt-4">These findings prove that end-of-life autonomy cannot be evaluated solely through binary legalisation debates. Instead, it must be balanced through a tripartite equilibrium: respecting patient dignity and self-determination, enforcing robust clinical safeguards to shield vulnerable persons from subtle coercion, and defining legitimate state protective interests.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">6. CONCLUSION</h4>
+                        <p>The comparative experiences of the United Kingdom, the Netherlands, South Africa, Australia, India, and the United States reflect distinct constitutional traditions, ethical principles, and parliamentary choices. While no universal right to assisted suicide exists, legal systems worldwide increasingly protect personal autonomy and human dignity through the right to treatment refusal and advance medical planning.</p>
+                        <p className="mt-4">Ultimately, the central challenge for 21st-century jurisprudence is not merely deciding whether an affirmative right to die exists, but constructing comprehensive, compassionate legal frameworks that honor human dignity at the end of life while rigorously safeguarding the vulnerable.</p>
+                    </div>
+
+                    <div className="bg-black/50 p-6 rounded-2xl border border-[#D4AF37]/20">
+                        <h4 className="font-bold text-white text-xl mb-4 text-[#D4AF37]">BIBLIOGRAPHY &amp; AUTHORITIES</h4>
+
+                        <div className="space-y-4">
+                            <div>
+                                <h5 className="font-semibold text-white mb-2">A. Table of Cases</h5>
+                                <ul className="list-disc pl-5 space-y-1 text-zinc-400 text-sm">
+                                    <li><em>Pretty v. United Kingdom</em> (2002) 35 EHRR 1 (ECtHR).</li>
+                                    <li><em>R (Nicklinson) v. Ministry of Justice</em> [2014] UKSC 38, [2015] AC 657 (UK).</li>
+                                    <li><em>Minister of Justice and Correctional Services v. Estate Stransham-Ford</em> [2016] ZASCA 197, 2017 (3) SA 152 (SCA) (South Africa).</li>
+                                    <li><em>Common Cause v. Union of India</em> (2018) 5 SCC 1 (India).</li>
+                                    <li><em>Harish Rana v. Union of India</em>, 2026 INSC 222 (11 March 2026) (India).</li>
+                                    <li><em>Washington v. Glucksberg</em>, 521 US 702 (1997) (United States).</li>
+                                    <li><em>Vacco v. Quill</em>, 521 US 793 (1997) (United States).</li>
+                                </ul>
+                            </div>
+
+                            <div>
+                                <h5 className="font-semibold text-white mb-2">B. Table of Legislation &amp; Statutes</h5>
+                                <ul className="list-disc pl-5 space-y-1 text-zinc-400 text-sm">
+                                    <li><strong>United Kingdom:</strong> Suicide Act 1961, Section 2; Mental Capacity Act 2005.</li>
+                                    <li><strong>The Netherlands:</strong> Termination of Life on Request and Assisted Suicide (Review Procedures) Act 2002.</li>
+                                    <li><strong>South Africa:</strong> Constitution of the Republic of South Africa, 1996, Sections 10, 11 &amp; 12; National Health Act 2003.</li>
+                                    <li><strong>Australia:</strong> Voluntary Assisted Dying Acts of Victoria (2017), WA (2019), Tas (2021), Qld (2021), SA (2021), NSW (2022), ACT (2024), and NT (2026).</li>
+                                    <li><strong>India:</strong> Constitution of India 1950, Article 21.</li>
+                                    <li><strong>United States:</strong> US Constitution, 14th Amendment; Oregon Death with Dignity Act, Or. Rev. Stat. &sect;&sect; 127.800&ndash;127.995.</li>
+                                </ul>
+                            </div>
+
+                            <div>
+                                <h5 className="font-semibold text-white mb-2">C. Secondary Sources</h5>
+                                <ul className="list-disc pl-5 space-y-1 text-zinc-400 text-sm">
+                                    <li>Margaret P. Battin, <em>Ending Life: Ethics and the Way We Die</em> (Oxford University Press 2005).</li>
+                                    <li>John Keown, <em>Euthanasia, Ethics and Public Policy: An Argument Against Legalisation</em> (2nd edn, Cambridge University Press 2018).</li>
+                                    <li>Penney Lewis, <em>Assisted Dying and Legal Change</em> (Oxford University Press 2007).</li>
+                                    <li>Ben White, Lindy Willmott and Penny Neller, &lsquo;Voluntary Assisted Dying&rsquo; (End of Life Law in Australia, QUT).</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div className="pt-8 border-t border-white/10 mt-12 text-center">
+                        <p className="text-[#D4AF37] italic text-lg opacity-80">This article is written by Naile Tatli, Università di Macerata, Italy. &copy; 2026 Naile Tatli. All rights reserved.</p>
+                    </div>
+                </div>
+            )
+        },
+        {
+            title: "Marital Rape and Consent Laws in India: A Constitutional, Comparative and Gender Justice Analysis",
+            author: "By Flora Mukamba",
+            college: "MVN University / BA LLB 5th",
+            abstract: "Marital rape is a serious issue involving sexual intercourse or sexual acts between spouses without the free and voluntary consent of one of them. In India, the issue remains controversial because Exception 2 to Section 63 of the Bharatiya Nyaya Sanhita, 2023 excludes certain sexual acts by a husband with his wife, where she is 18 years or older, from the offence of rape. This research examines the present legal position, the limits of the marital rape exception, and the remedies available to women under other laws. It also discusses the meaning of consent within marriage, constitutional questions under Articles 14, 15, 19(1)(a) and 21, and landmark judicial decisions including Independent Thought v. Union of India and RIT Foundation v. Union of India. A comparative discussion of the United Kingdom, Canada, and South Africa is included, evaluating the physical, psychological, social, and economic consequences on gender justice.",
+            fullText: (
+                <div className="space-y-8 text-zinc-300">
+                    <div>
+                        <h4 className="font-bold text-white text-xl mb-4 border-b border-white/10 pb-2">INDEX</h4>
+                        <ol className="list-decimal pl-5 space-y-2">
+                            <li>Introduction and Meaning of Marital Rape</li>
+                            <li>Research Methodology &amp; Hypothesis</li>
+                            <li>Current Legal Framework in India (Section 63, Section 67 &amp; Auxiliary Remedies)</li>
+                            <li>Exceptions to Marital Rape &amp; Legal Boundaries</li>
+                            <li>Consent Within Marriage: Legal and Social Understanding</li>
+                            <li>Constitutional Validity of the Marital Rape Exception</li>
+                            <li>Important Judicial Decisions</li>
+                            <li>Comparative Global Laws on Marital Rape (UK, Canada, South Africa)</li>
+                            <li>Impact of Marital Rape on Gender Justice</li>
+                            <li>Arguments in Favour of &amp; Against Criminalisation</li>
+                            <li>Recent Developments and Present Position in India</li>
+                            <li>Suggestions and Recommendations</li>
+                            <li>Conclusion</li>
+                            <li>Bibliography and References</li>
+                        </ol>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">1. INTRODUCTION AND MEANING OF MARITAL RAPE</h4>
+                        <p>Marital rape refers to sexual intercourse or other sexual activity forced upon a spouse without that person&apos;s free and voluntary consent. It may involve physical force, threats, intimidation, emotional pressure or the use of power within a marital relationship. The absence of consent is central to the concept. A marriage certificate cannot, by itself, establish that a person has agreed to every sexual act throughout the marriage.</p>
+                        <p className="mt-4">Historically, several legal systems treated marriage as creating an implied and continuing agreement to sexual relations. This belief was connected with older ideas about a husband&apos;s authority and a wife&apos;s marital duties. Modern human-rights thinking has increasingly challenged that approach. Marriage is a personal and legal relationship, but it does not mean that one spouse owns the body of the other.</p>
+                        <p className="mt-4">Consent should be freely given, specific to the activity in question and capable of being withdrawn. Previous consent, silence, lack of physical resistance or the existence of a marital relationship should not automatically be treated as consent. The legal controversy in India arises because the general law recognises consent as important, while the marital exception excludes a defined category of conduct from the offence of rape.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">2. RESEARCH METHODOLOGY &amp; HYPOTHESIS</h4>
+                        <div className="bg-black/40 p-6 rounded-2xl border border-white/5 space-y-4">
+                            <div>
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Research Methodology</h5>
+                                <p>This research adopts a doctrinal method of research, which is mainly based on the study of existing laws, legal provisions, judicial decisions and legal literature. It examines the provisions of the Bharatiya Nyaya Sanhita, 2023, the Constitution of India and other relevant laws relating to marital rape and consent. The study also analyses court judgments and compares the legal position in India with that of the United Kingdom, Canada, and South Africa. Secondary sources such as books, research articles, and journals have also been utilized to evaluate challenges and formulate gender-just reforms.</p>
+                            </div>
+                            <hr className="border-white/10" />
+                            <div>
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Research Hypothesis</h5>
+                                <p className="italic text-white/90">This research hypothesises that the marital rape exception under Section 63 of the Bharatiya Nyaya Sanhita, 2023 creates inequality between married and unmarried women, infringing upon fundamental rights to equality, dignity, and bodily autonomy under Articles 14, 15, and 21. It further posits that recognizing consent within marriage and reforming penal provisions will protect human dignity and advance gender justice in India.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">3. CURRENT LEGAL FRAMEWORK IN INDIA</h4>
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-4">3.1 Section 63 of the Bharatiya Nyaya Sanhita, 2023</h5>
+                        <p>Section 63 of the Bharatiya Nyaya Sanhita (BNS), 2023 defines rape and identifies circumstances in which specified sexual acts amount to rape. These include acts against a woman&apos;s will or without her consent, and situations where consent is vitiated through fear, misconception of fact, or incapacity. The section treats sexual acts involving a girl below 18 years as rape irrespective of consent.</p>
+                        <p className="mt-3">The BNS explains consent as an unequivocal and voluntary agreement communicated through words, gestures or non-verbal communication. However, Exception 2 to Section 63 states that sexual intercourse or sexual acts by a man with his own wife, where the wife is not under 18 years of age, do not constitute rape. This statutory exemption remains at the center of intense constitutional challenge.</p>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-6">3.2 Sexual Intercourse with a Wife Below 18 Years</h5>
+                        <p>The marital exception does not apply where the wife is below 18 years of age. In <em>Independent Thought v. Union of India (2017)</em>, the Supreme Court read down the erstwhile exception in Section 375 of the IPC so that a husband could not rely on it where his wife was below 18. The BNS has expressly incorporated this 18-year statutory threshold.</p>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-6">3.3 Section 67: Cohabitation During Separation</h5>
+                        <p>Section 67 of the BNS penalizes sexual intercourse by a husband with his wife without her consent while she is living separately, whether under a decree of separation or otherwise, prescribing imprisonment between two and seven years plus a fine. While vital, it does not criminalize non-consensual acts within an intact, cohabiting marriage.</p>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-6">3.4 Auxiliary Legal Remedies</h5>
+                        <p>Although forced sexual acts with an adult cohabiting wife are excluded from rape, alternative legal remedies exist. The Protection of Women from Domestic Violence Act, 2005 (PWDVA) explicitly recognizes sexual abuse, enabling protection orders, residence rights, monetary relief, and compensation. Section 85 of the BNS penalizes cruelty by a husband or relatives, while general penal provisions for battery, grievous hurt, and criminal intimidation may apply. Furthermore, in <em>X v. Principal Secretary (2022)</em>, the Supreme Court held that marital rape survivors can access medical termination of pregnancy under rape-related categories up to 24 weeks.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">4. EXCEPTIONS TO MARITAL RAPE &amp; LEGAL BOUNDARIES</h4>
+                        <p className="mb-4">The statutory exemption prevents specific non-consensual acts between spouses from being prosecuted under Section 63. Understanding the precise boundaries of this exception is crucial:</p>
+                        <ul className="space-y-4">
+                            <li className="bg-black/30 p-4 rounded-xl border border-white/5"><strong className="text-white block mb-1">Adult Wife Living with Husband:</strong> Non-consensual sexual intercourse by a husband with his adult wife (aged 18+) while living together is excluded from rape. This creates a contentious legal divide where identical acts committed by a non-spouse constitute aggravated rape.</li>
+                            <li className="bg-black/30 p-4 rounded-xl border border-white/5"><strong className="text-white block mb-1">Wife Below 18 Years:</strong> The exception offers zero immunity; general rape provisions and POCSO Act standards apply universally to protect minor girls.</li>
+                            <li className="bg-black/30 p-4 rounded-xl border border-white/5"><strong className="text-white block mb-1">Separated Spouses:</strong> Under Section 67 BNS, non-consensual intercourse during physical or judicial separation is an independent criminal offence.</li>
+                            <li className="bg-black/30 p-4 rounded-xl border border-white/5"><strong className="text-white block mb-1">No Blanket Criminal Immunity:</strong> The exception does not shield independent offences like physical violence, grievous hurt, criminal intimidation, or unnatural offences.</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">5. CONSENT WITHIN MARRIAGE: LEGAL AND SOCIAL UNDERSTANDING</h4>
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-4">5.1 Legal Understanding of Consent</h5>
+                        <p>Legally, consent implies active, unequivocal, and voluntary willingness. It must be freely given for each specific act, cannot be presumed from silence or absence of physical struggle, and can be withdrawn at any stage. The anomaly in India is that while general penal law treats non-consent as the core of sexual violence, Exception 2 insulates marital non-consent from being classified as rape.</p>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-6">5.2 Social Understanding of Consent</h5>
+                        <p>In traditional patriarchal settings, marriage is often erroneously perceived as conferring an irrevocable license for sexual intimacy, viewing a wife&apos;s refusal as disobedience. Financial dependency, fear of familial abandonment, social stigma, and concern for children frequently compel women into silence, preventing them from recognizing or reporting coercive domestic violations.</p>
+                        <p className="mt-4">This distinction is critical: genuine equality and legal protection cannot be realized so long as societal norms treat a woman&apos;s bodily integrity as subordinate to marital expectations. A healthy union demands mutual respect and bodily sovereignty.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">6. CONSTITUTIONAL VALIDITY OF THE MARITAL RAPE EXCEPTION</h4>
+                        <p className="mb-4">The constitutional challenge against Exception 2 rests upon the fundamental guarantees enshrined in Part III of the Constitution:</p>
+                        <div className="space-y-4">
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-[#D4AF37] block mb-1">Article 14: Right to Equality</strong>
+                                <p>Creates an arbitrary classification between married and unmarried women. While an unmarried woman is protected against non-consensual intercourse, a married woman is denied equal legal protection against the exact same physical and psychological trauma based solely on marital status.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-[#D4AF37] block mb-1">Article 15: Prohibition of Discrimination</strong>
+                                <p>Withholds essential criminal protection on grounds of sex and marital status, perpetuating obsolete stereotypes of female subjugation and conjugal entitlement.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-[#D4AF37] block mb-1">Article 21: Right to Life, Dignity &amp; Bodily Autonomy</strong>
+                                <p>Forced sexual penetration violates bodily integrity, human dignity, and sexual privacy. Entering into marriage cannot be interpreted as surrendering one&apos;s constitutional right over one&apos;s own body.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-[#D4AF37] block mb-1">Article 19(1)(a): Freedom of Speech &amp; Expression</strong>
+                                <p>The ability to express sexual choices&mdash;including the fundamental right to say &ldquo;no&rdquo;&mdash;is intrinsic to personal expression and individual autonomy.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">7. IMPORTANT JUDICIAL DECISIONS</h4>
+                        <div className="space-y-6">
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-1">Independent Thought v. Union of India (2017) 10 SCC 800</strong>
+                                <p>The Supreme Court struck down the exception shielding husbands from raping wives aged 15&ndash;18, holding that marriage cannot deprive a girl child of bodily integrity and statutory protection under POCSO and IPC.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-1">RIT Foundation v. Union of India (2022:DHC:1825)</strong>
+                                <p>The Delhi High Court delivered a landmark split verdict. Justice Rajiv Shakdher struck down the exception as violative of Articles 14, 15, 19(1)(a), and 21, while Justice C. Hari Shankar upheld it, citing differences between marital and extra-marital relationships.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-1">Justice K.S. Puttaswamy (Retd.) v. Union of India (2017) 10 SCC 1</strong>
+                                <p>A 9-judge Constitution Bench recognized informational and bodily privacy as fundamental rights, emphasizing that individual autonomy cannot be overridden by marital or state constructs.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-1">X v. Principal Secretary, Health &amp; Family Welfare (2022) 10 SCC 1</strong>
+                                <p>The Supreme Court ruled that married women subjected to non-consensual sexual intercourse by their husbands fall within the category of rape survivors under MTP Rule 3B for accessing abortion care up to 24 weeks.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">8. COMPARATIVE GLOBAL LAWS ON MARITAL RAPE</h4>
+                        <div className="overflow-x-auto">
+                            <table className="w-full text-left border-collapse border border-white/10 rounded-xl overflow-hidden">
+                                <thead>
+                                    <tr className="bg-black/60 text-[#D4AF37] border-b border-white/10">
+                                        <th className="p-4 font-bold border-r border-white/10">Country</th>
+                                        <th className="p-4 font-bold border-r border-white/10">Legal Position</th>
+                                        <th className="p-4 font-bold">Key Precedent / Statute</th>
+                                    </tr>
+                                </thead>
+                                <tbody className="divide-y divide-white/5 text-sm">
+                                    <tr className="bg-black/20">
+                                        <td className="p-4 font-semibold text-white border-r border-white/10">India</td>
+                                        <td className="p-4 border-r border-white/10">Marital rape exception retained for adult wives under Exception 2 to Section 63 BNS.</td>
+                                        <td className="p-4">Bharatiya Nyaya Sanhita, 2023; pending Constitution Bench challenge.</td>
+                                    </tr>
+                                    <tr className="bg-black/40">
+                                        <td className="p-4 font-semibold text-white border-r border-white/10">United Kingdom</td>
+                                        <td className="p-4 border-r border-white/10">Abolished implied consent doctrine; husband can be convicted of raping his wife.</td>
+                                        <td className="p-4"><em>R v. R</em> [1991] UKHL 12; Sexual Offences Act 2003.</td>
+                                    </tr>
+                                    <tr className="bg-black/20">
+                                        <td className="p-4 font-semibold text-white border-r border-white/10">Canada</td>
+                                        <td className="p-4 border-r border-white/10">Removed marital immunity in 1983; sexual assault laws apply equally regardless of marriage.</td>
+                                        <td className="p-4">Criminal Code of Canada (Bill C-127, 1983).</td>
+                                    </tr>
+                                    <tr className="bg-black/40">
+                                        <td className="p-4 font-semibold text-white border-r border-white/10">South Africa</td>
+                                        <td className="p-4 border-r border-white/10">Replaced common-law exceptions; penalizes non-consensual penetration irrespective of marital status.</td>
+                                        <td className="p-4">Criminal Law (Sexual Offences and Related Matters) Amendment Act, 2007.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">9. IMPACT OF MARITAL RAPE ON GENDER JUSTICE</h4>
+                        <div className="space-y-4">
+                            <p>Gender justice cannot be achieved when a woman&apos;s legal protection against sexual violation ceases at the marital threshold. Non-consensual sexual acts within marriage produce grave physical, reproductive, and psychological harms&mdash;including traumatic injuries, sexually transmitted infections, unwanted pregnancies, depression, and severe anxiety.</p>
+                            <p>Furthermore, financial dependence, domestic childcare responsibilities, and pervasive social stigma erect steep structural barriers preventing survivors from escaping abusive environments. Excluding marital rape from the criminal code reinforces patriarchal notions of ownership and denies women the full exercise of citizenship and bodily autonomy.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">10. BALANCING THE COMPETING ARGUMENTS</h4>
+                        <div className="grid md:grid-cols-2 gap-6">
+                            <div className="bg-black/40 p-5 rounded-xl border border-white/10">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-3">Arguments for Criminalisation</h5>
+                                <ul className="space-y-2 text-sm">
+                                    <li>&bull; Restores constitutional equality (Art. 14) and dignity (Art. 21).</li>
+                                    <li>&bull; Dismantles the doctrine of irrevocable marital consent.</li>
+                                    <li>&bull; Acts as a powerful deterrent against domestic sexual violence.</li>
+                                    <li>&bull; Aligns Indian criminal jurisprudence with global human rights standards.</li>
+                                </ul>
+                            </div>
+                            <div className="bg-black/40 p-5 rounded-xl border border-white/10">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-3">Counter-Arguments &amp; Concerns</h5>
+                                <ul className="space-y-2 text-sm">
+                                    <li>&bull; Apprehensions of misuse in acrimonious divorce battles.</li>
+                                    <li>&bull; Evidentiary difficulties in proving non-consent in private intimacy.</li>
+                                    <li>&bull; Fear of destabilizing the traditional family institution.</li>
+                                    <li>&bull; Arguments that comprehensive reform requires parliamentary enactment.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">11. RECENT DEVELOPMENTS &amp; RECOMMENDATIONS</h4>
+                        <p>With the enactment of the BNS 2023, Exception 2 to Section 63 preserved the marital rape exemption intact. Petitions challenging this constitutional validity are pending before the Supreme Court of India. Moving forward, legal reform must embrace comprehensive institutional changes:</p>
+                        <ol className="list-decimal pl-5 space-y-2 mt-4">
+                            <li><strong className="text-white">Abolish Exception 2 to Section 63:</strong> Provide equal criminal protection to all women regardless of marital status.</li>
+                            <li><strong className="text-white">Codify Clear Consent Norms:</strong> Affirm statutorily that marriage does not imply permanent sexual consent.</li>
+                            <li><strong className="text-white">Procedural Safeguards:</strong> Implement fair, specialized investigative guidelines to guard against malicious prosecution while protecting genuine victims.</li>
+                            <li><strong className="text-white">Support Infrastructure:</strong> Expand access to confidential legal aid, specialized trauma counselling, and state compensation funds.</li>
+                            <li><strong className="text-white">Institutional Training:</strong> Sensitize police officers, forensic doctors, and judicial magistrates to domestic sexual violence dynamics.</li>
+                        </ol>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">12. CONCLUSION</h4>
+                        <p>Marriage is a foundational social and legal institution, but it cannot be treated as an enclave where personal liberty and bodily autonomy cease to exist. A woman does not surrender her constitutional sovereignty upon entering matrimony.</p>
+                        <p className="mt-4">The ultimate realization of gender justice demands that the law protect every woman from sexual violence, whether committed by a stranger on the street or by a spouse within the home. True marital harmony can only flourish when founded upon mutual respect, dignity, and voluntary consent.</p>
+                    </div>
+
+                    <div className="bg-black/50 p-6 rounded-2xl border border-[#D4AF37]/20">
+                        <h4 className="font-bold text-white text-xl mb-4 text-[#D4AF37]">BIBLIOGRAPHY &amp; REFERENCES</h4>
+                        <ol className="list-decimal pl-5 space-y-2 text-zinc-400">
+                            <li>The Constitution of India, 1950, Articles 14, 15, 19(1)(a), and 21.</li>
+                            <li>Bharatiya Nyaya Sanhita, 2023, Sections 63 (Exception 2), 67, and 85.</li>
+                            <li>Protection of Women from Domestic Violence Act, 2005 (PWDVA).</li>
+                            <li><em>Independent Thought v. Union of India</em>, (2017) 10 SCC 800.</li>
+                            <li><em>RIT Foundation v. Union of India</em>, 2022:DHC:1825.</li>
+                            <li><em>Justice K.S. Puttaswamy (Retd.) v. Union of India</em>, (2017) 10 SCC 1.</li>
+                            <li><em>X v. Principal Secretary, Health &amp; Family Welfare Department</em>, (2022) 10 SCC 1.</li>
+                            <li><em>R v. R</em>, [1992] 1 AC 599 (House of Lords).</li>
+                            <li>Sexual Offences Act 2003 (United Kingdom); Criminal Code of Canada (1983).</li>
+                            <li>Criminal Law (Sexual Offences and Related Matters) Amendment Act, 2007 (South Africa).</li>
+                        </ol>
+                    </div>
+
+                    <div className="pt-8 border-t border-white/10 mt-12 text-center">
+                        <p className="text-[#D4AF37] italic text-lg opacity-80">This article is written by Flora Mukamba, BA LLB 5th, MVN University.</p>
+                    </div>
+                </div>
+            )
+        },
+        {
+            title: "Between Freedom and Legal Vacuum: The Evolving Jurisprudence of Live-in Relationships in India",
+            author: "By Nokuthaba Mitchelle Mp",
+            college: "BA LLB",
+            abstract: "For a long time, marriage was treated as the sole legal and social anchor of family life in India. Yet economic mobility, changing social expectations, and individual autonomy have led an increasing number of consenting adults to cohabit outside matrimony. Because India lacks a single dedicated central statute governing live-in relationships, their legal status has evolved almost entirely through judicial interpretation. This paper critically examines the constitutional foundation under Article 21, women's statutory protections under the PWDVA 2005 and Section 144 BNSS (formerly Section 125 CrPC), inheritance barriers under personal laws, and the legitimacy of children. It also evaluates recent legislative developments, prominently the Uniform Civil Code of Uttarakhand 2024 with its controversial mandatory registration regime, advocating for an opt-in civil framework and legally recognized cohabitation agreements.",
+            fullText: (
+                <div className="space-y-8 text-zinc-300">
+                    <div>
+                        <h4 className="font-bold text-white text-xl mb-4 border-b border-white/10 pb-2">INDEX</h4>
+                        <ol className="list-decimal pl-5 space-y-2">
+                            <li>Introduction: The Shifting Landscape of Indian Families</li>
+                            <li>Constitutional Foundations and Judicial Recognition</li>
+                            <li>Rights of Women in Live-in Setups: Domestic Violence and Maintenance</li>
+                            <li>Maintenance, Property, and Inheritance Issues</li>
+                            <li>Comparative Legal Matrix: Married Spouses vs. Live-in Partners</li>
+                            <li>Social Acceptance vs. Legal Protection: The Judicial Dilemma</li>
+                            <li>Recent Developments: Mandatory Registration and Legislative Debates</li>
+                            <li>Legal Analysis and Opinion: The Way Forward</li>
+                            <li>Conclusion</li>
+                        </ol>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">1. INTRODUCTION: THE SHIFTING LANDSCAPE OF INDIAN FAMILIES</h4>
+                        <p>For a long time, marriage was treated as the sole legal and social anchor of family life in India. Rules around marriage, divorce, maintenance, succession, and guardianship assumed a valid ceremonial or registered marriage from the start. Yet everyday life has moved on. Urban jobs, financial independence for women, changing family expectations, and a stronger sense of personal autonomy have led more consenting adults to live together without getting married. Today, live-in relationships are no longer rare exceptions confined to big metros; they appear in mid-sized towns and everyday disputes across the country.</p>
+                        <p className="mt-4">Even so, live-in couples still sit in an awkward legal middle ground. India does not have a single central statute that defines live-in relationships or sets out clear rights and duties for partners. Much of the law in this area has been shaped case by case by the Supreme Court and various High Courts. Judges have made it clear that living together as consenting adults is neither a crime nor unlawful. At the same time, without clear statutory rules, partners&mdash;especially women and children&mdash;can face real hardship when a relationship breaks down or one partner passes away.</p>
+                        <p className="mt-4">Recent state-level laws have added a fresh layer to this debate. In particular, the Uniform Civil Code enacted in Uttarakhand in 2024 requires live-in relationships to be registered, drawing sharp pushback over privacy, state oversight, and moral policing. Looking closely at how courts have handled live-in disputes, and where legislation is heading, shows both how far the law has stretched and where important gaps remain.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">2. CONSTITUTIONAL FOUNDATIONS AND JUDICIAL RECOGNITION</h4>
+                        <p>A basic rule of Indian law is that what is not forbidden by statute is allowed. No law in India makes consensual cohabitation between unmarried adults of legal age a criminal offence. Over the years, courts have tied the freedom to choose a partner and a living arrangement to Article 21 of the Constitution, covering life and personal liberty, as well as Article 19(1)(a) on free expression.</p>
+                        <p className="mt-4">In <em>Payal Sharma v. Superintendent, Nari Niketan (2001)</em>, the Allahabad High Court pointed out the divide between moral opinion and legal rules. The court observed that a man and a woman can choose to live together without marrying, and that social disapproval does not turn a lawful choice into a crime. Five years later, in <em>Lata Singh v. State of Uttar Pradesh (2006)</em>, the Supreme Court affirmed that an adult citizen has the right to marry or live with a chosen partner, and instructed police authorities across India to protect consenting couples facing threats or violence from relatives.</p>
+                        <p className="mt-4">The Supreme Court took a firm stand again in <em>S. Khushboo v. Kanniammal (2010)</em>, throwing out criminal cases brought over public remarks supporting pre-marital intimacy and live-in arrangements. The bench held that living together falls under Article 21 and is not an offence under penal law. Later rulings&mdash;including <em>Justice K.S. Puttaswamy (Retd.) v. Union of India (2017)</em> on privacy and <em>Shafin Jahan v. Asokan K.M. (2018)</em> on personal choice&mdash;reinforced the idea that intimate decisions about companionship and family belong primarily to the individuals involved, not the state or self-appointed guardians.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">3. RIGHTS OF WOMEN IN LIVE-IN SETUPS: DOMESTIC VIOLENCE AND MAINTENANCE</h4>
+                        <p>While courts protected the freedom to live together, practical problems surfaced once relationships ended. A woman who spent years in a live-in arrangement&mdash;perhaps stepping back from paid work or sharing household duties&mdash;could not simply rely on marriage statutes like Sections 24 and 25 of the Hindu Marriage Act, 1955 for interim or permanent maintenance, because those provisions apply only to spouses.</p>
+                        <p className="mt-4">Parliament created a partial bridge in the Protection of Women from Domestic Violence Act, 2005 (PWDVA). Section 2(f) defines a &ldquo;domestic relationship&rdquo; to cover not just marriage, but also a &ldquo;relationship in the nature of marriage.&rdquo; Because of that phrase, a woman in an eligible live-in setup can seek protection orders, the right to stay in a shared home, monetary relief, and compensation under the Act.</p>
+                        <p className="mt-4">Since the statute did not spell out what counts as a &ldquo;relationship in the nature of marriage,&rdquo; courts had to draw lines so brief or casual affairs were not treated like long-term domestic partnerships. In <em>D. Velusamy v. D. Patchaiammal (2010)</em>, the Supreme Court set out four basic requirements for a live-in relationship to fall within that phrase under the PWDVA:</p>
+                        <ul className="space-y-3 mt-3">
+                            <li className="bg-black/30 p-4 rounded-xl border border-white/5"><strong className="text-[#D4AF37]">1. Public Representation:</strong> The partners present themselves to society much like spouses would.</li>
+                            <li className="bg-black/30 p-4 rounded-xl border border-white/5"><strong className="text-[#D4AF37]">2. Legal Age:</strong> Both individuals meet the legal age requirement to marry.</li>
+                            <li className="bg-black/30 p-4 rounded-xl border border-white/5"><strong className="text-[#D4AF37]">3. Eligibility to Marry:</strong> Neither partner is legally barred from marrying&mdash;most notably, neither has a living spouse from an existing subsisting marriage.</li>
+                            <li className="bg-black/30 p-4 rounded-xl border border-white/5"><strong className="text-[#D4AF37]">4. Voluntary Cohabitation:</strong> Both cohabit voluntarily and hold themselves out as akin to spouses for a meaningful and substantial stretch of time.</li>
+                        </ul>
+                        <p className="mt-4">In <em>Indra Sarma v. V.K.V. Sarma (2013)</em>, the Supreme Court added further detail through eight practical indicators such as duration of the relationship, shared household, financial arrangements, domestic roles, sexual intimacy, children, and social socialization. Importantly, the Court ruled that a woman who knowingly enters into a live-in relationship with a man who is already married cannot claim protection as a &ldquo;relationship in the nature of marriage,&rdquo; since doing so would undercut the legal rights of the lawfully wedded wife.</p>
+                        <p className="mt-4">Courts have also read maintenance provisions under Section 125 of the Code of Criminal Procedure, 1973 (now Section 144 of the Bharatiya Nagarik Suraksha Sanhita, 2023) flexibly to prevent dependent partners from destitution. In cases like <em>Chanmuniya v. Virendra Kumar Singh Kushwaha (2011)</em> and <em>Badshah v. Urmila Badshah Godse (2014)</em>, the Supreme Court held that where two adults lived together like husband and wife over a substantial period&mdash;especially if the man concealed his existing marriage&mdash;courts should not let technical proof of marriage defeat a genuine claim for maintenance.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">4. MAINTENANCE, PROPERTY, AND INHERITANCE ISSUES</h4>
+                        <p>Despite significant progress in domestic violence and maintenance jurisprudence, succession and inheritance remain the sharpest legal hurdles for live-in partners and their children. Under Indian personal laws such as the Hindu Succession Act, 1956, the Indian Succession Act, 1925, and Muslim personal law, intestate succession (inheritance where a person dies without leaving a valid will) is restricted strictly to legally recognized spouses and blood relatives. Consequently, if a live-in partner dies intestate, the surviving partner has no automatic statutory right to inherit self-acquired or ancestral property, regardless of how many decades they lived together.</p>
+                        <p className="mt-4">Courts have, however, invoked the legal presumption of marriage under Section 114 of the Indian Evidence Act, 1872 (now Section 119 of the Bharatiya Sakshya Adhiniyam, 2023) in exceptional cases. In <em>Tulsa v. Durghatiya (2008)</em> and <em>Kattukandi Edathil Krishnan v. Kattukandi Edathil Valsan (2022)</em>, the Supreme Court ruled that continuous cohabitation as husband and wife over a long span of years raises a strong rebuttable presumption in favour of a valid marriage, entitling the woman and children to property rights unless the opposing party proves otherwise. Yet, where partners explicitly choose not to marry and declare themselves as unmarried cohabitants, this presumption cannot easily apply, making a formal Will or joint ownership agreements indispensable for financial security.</p>
+                        <p className="mt-4">The legal position of children born out of live-in relationships is considerably stronger, though still nuanced. In <em>SPS Balasubramanyam v. Suruttayan (1994)</em> and <em>Bharatha Matha v. R. Vijaya Renganathan (2010)</em>, the Supreme Court affirmed that children born to parents who have lived together for a long time are legitimate and cannot be stigmatized as illegitimate. Under Section 16 of the Hindu Marriage Act, 1955, children of void or voidable marriages are granted statutory legitimacy and are entitled to inherit the self-acquired property of their parents. In <em>Revanasiddappa v. Mallikarjun (2023)</em>, a three-judge bench of the Supreme Court further clarified that such children are also entitled to a share in their parents&apos; notional share of ancestral coparcenary property upon partition, marking a major step forward in protecting children&apos;s inheritance rights regardless of their parents&apos; marital formalities.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">5. COMPARATIVE LEGAL MATRIX</h4>
+                        <div className="overflow-x-auto">
+                            <table className="w-full text-left border-collapse border border-white/10 rounded-xl overflow-hidden">
+                                <thead>
+                                    <tr className="bg-black/60 text-[#D4AF37] border-b border-white/10">
+                                        <th className="p-4 font-bold border-r border-white/10">Legal Dimension</th>
+                                        <th className="p-4 font-bold border-r border-white/10">Legally Married Spouses</th>
+                                        <th className="p-4 font-bold">Live-in Partners (Qualifying Setups)</th>
+                                    </tr>
+                                </thead>
+                                <tbody className="divide-y divide-white/5 text-sm">
+                                    <tr className="bg-black/20">
+                                        <td className="p-4 font-semibold text-white border-r border-white/10">Domestic Violence Protection</td>
+                                        <td className="p-4 border-r border-white/10">Full protection under PWDVA, 2005 and criminal cruelty provisions (Section 85, BNS).</td>
+                                        <td className="p-4">Protected under PWDVA, 2005 if the setup qualifies as a &ldquo;relationship in the nature of marriage.&rdquo;</td>
+                                    </tr>
+                                    <tr className="bg-black/40">
+                                        <td className="p-4 font-semibold text-white border-r border-white/10">Maintenance Rights</td>
+                                        <td className="p-4 border-r border-white/10">Available under personal laws (e.g. HMA Sec 24/25) and Section 144, BNSS (formerly Sec 125, CrPC).</td>
+                                        <td className="p-4">Available under PWDVA and Section 144, BNSS after prolonged cohabitation; not under personal laws.</td>
+                                    </tr>
+                                    <tr className="bg-black/20">
+                                        <td className="p-4 font-semibold text-white border-r border-white/10">Intestate Inheritance</td>
+                                        <td className="p-4 border-r border-white/10">Automatic Class-I legal heir or statutory sharer under applicable succession laws.</td>
+                                        <td className="p-4">No automatic right unless long cohabitation raises a legal presumption of marriage; a Will is strictly required.</td>
+                                    </tr>
+                                    <tr className="bg-black/40">
+                                        <td className="p-4 font-semibold text-white border-r border-white/10">Rights of Children</td>
+                                        <td className="p-4 border-r border-white/10">Full legitimacy and inheritance rights in self-acquired and ancestral property.</td>
+                                        <td className="p-4">Recognized as legitimate by courts; entitled to parents&apos; self-acquired and notional ancestral coparcenary share (<em>Revanasiddappa</em>).</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">6. SOCIAL ACCEPTANCE VS. LEGAL PROTECTION: THE JUDICIAL DILEMMA</h4>
+                        <p>One of the clearest fault lines in recent cases is the gap between constitutional liberty and local social norms, especially across High Court orders. Even when the Supreme Court stands firm on adult autonomy, different High Court benches have sometimes reached opposite conclusions when young couples seek police protection from angry families.</p>
+                        <p className="mt-4">In 2021, for instance, single-judge orders in the Punjab and Haryana High Court declined protection to live-in couples, warning that routine protection could unsettle social norms around marriage. Soon after, division benches of the same court took the opposite view, stressing that judges must enforce constitutional rights and protect life and liberty under Article 21 rather than enforce social conventions. Orders from the Allahabad High Court have shown a similar split, with some benches questioning the seriousness of live-in arrangements while others grant protection readily on the ground that constitutional rights override social disapproval.</p>
+                        <div className="bg-[#D4AF37]/10 p-6 rounded-2xl border border-[#D4AF37]/30 text-white my-6 text-center">
+                            <p className="italic text-lg">&ldquo;When two consenting adults choose to live together, the law&apos;s first duty is to protect their safety and liberty&mdash;not to measure their private choices against popular moral opinion.&rdquo;</p>
+                        </div>
+                        <p>That back-and-forth shows what happens when statutes leave too much room for guesswork: judges end up weighing relationship sincerity and social expectations on a case-by-case basis. Outside the courtroom, social stigma still keeps many people silent. Reluctance to approach law enforcement, pushback from landlords, and intense familial pressure often make everyday life harder than the law books suggest.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">7. RECENT DEVELOPMENTS: MANDATORY REGISTRATION AND LEGISLATIVE DEBATES</h4>
+                        <p>The biggest statutory shift on this issue came with the Uniform Civil Code (UCC) of Uttarakhand, 2024, which took effect in early 2025. It is the first Indian law to create a dedicated statutory regime directly regulating live-in relationships. Under Part III of the Act, Uttarakhand residents (including residents living outside the state) in a live-in relationship must submit a statement to a Registrar within one month of starting the arrangement, and must also file a statement when it ends.</p>
+                        <p className="mt-4">Registration under the Uttarakhand law is barred if either partner is under 21, already married, within prohibited degrees of relationship, or not acting freely. Not registering carries penalties, including imprisonment of up to three to six months, a fine, or both. At the same time, the law states that children born from a registered live-in relationship are legitimate and allows a woman who is deserted by her live-in partner to seek maintenance from a court.</p>
+                        <p className="mt-4">Even so, the law has run into strong legal challenges in the Uttarakhand High Court and the Supreme Court. Critics and civil liberties groups point to three main problems with mandatory registration:</p>
+                        <div className="space-y-4 mt-3">
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-[#D4AF37] block mb-1">1. Severe Privacy Invasions</strong>
+                                <p>Compelling couples to place an intimate, unmarried relationship on a state record&mdash;with inquiries by local officials and mandatory notice to parents if someone is under 21&mdash;raises severe constitutional questions under the right to privacy affirmed in <em>Puttaswamy (2017)</em>.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-[#D4AF37] block mb-1">2. Conflating Cohabitation with Marriage</strong>
+                                <p>Individuals often choose live-in relationships specifically to avoid formal marital structures. Requiring registration backed by penal sanctions forcibly subsumes informal cohabitation into state-monitored institutional bureaucracy.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-[#D4AF37] block mb-1">3. Heightened Risk of Harassment</strong>
+                                <p>Criminalizing non-registration invites administrative scrutiny, moral policing, police harassment, and family coercion against consenting adult citizens.</p>
+                            </div>
+                        </div>
+                        <p className="mt-4">Meanwhile, the new criminal statutes&mdash;the Bharatiya Nyaya Sanhita (BNS), Bharatiya Nagarik Suraksha Sanhita (BNSS), and Bharatiya Sakshya Adhiniyam (BSA)&mdash;kept maintenance remedies intact while introducing Section 69 of the BNS, which penalizes sexual intercourse obtained through deceitful promises of marriage. Courts must apply Section 69 with precision so that genuine relationships that simply drift apart are not wrongfully criminalized.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">8. LEGAL ANALYSIS AND OPINION: THE WAY FORWARD</h4>
+                        <p>Indian family law must navigate a delicate equilibrium. Treating every live-in relationship like a formal marriage disregards the deliberate choice of individuals who opted against matrimony. Yet leaving cohabitants in a statutory void leaves the financially vulnerable partner&mdash;frequently a woman&mdash;exposed to acute destitution upon separation.</p>
+                        <p className="mt-4">In my view, criminalizing non-registration, as enacted in Uttarakhand, is an ill-conceived approach. Penal sanctions for failing to disclose private companionship run directly counter to constitutional liberties. A superior paradigm is an opt-in civil framework that preserves autonomy while providing concrete remedies.</p>
+                        <div className="space-y-4 mt-4">
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-[#D4AF37] block mb-1">1. Legal Recognition of Cohabitation Agreements</strong>
+                                <p>Parliament should expressly validate written cohabitation contracts that settle shared expenses, property distribution, and interim financial support, prohibiting courts from invalidating them under vague &ldquo;public policy&rdquo; doctrines.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-[#D4AF37] block mb-1">2. Statutory Codification of Support and Residence Standards</strong>
+                                <p>The judicial benchmarks from <em>D. Velusamy</em> and <em>Indra Sarma</em> should be codified into statute with objective thresholds (e.g., minimum cohabitation duration or birth of a child), eliminating preliminary evidentiary barriers for vulnerable claimants.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-[#D4AF37] block mb-1">3. Reform of Nominee and Financial Account Frameworks</strong>
+                                <p>Without overhauling general intestate succession, statutory rules governing provident funds, life insurance policies, bank accounts, and pensions should permit individuals to formally nominate a live-in partner as a designated beneficiary.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">9. CONCLUSION</h4>
+                        <p>Family law rarely remains static; it adapts as social reality transforms. Over the past two decades, Indian courts have performed commendable work by shielding live-in couples from harassment and opening avenues for domestic violence and maintenance relief. Nevertheless, case-by-case adjudication cannot replace a coherent legislative framework.</p>
+                        <p className="mt-4">As unmarried cohabitation becomes an increasingly recognized aspect of modern Indian society, the legal system must uphold adult privacy, liberty, and personal dignity without abandoning economically dependent partners and innocent children to legal ambiguity.</p>
+                    </div>
+
+                    <div className="bg-black/50 p-6 rounded-2xl border border-[#D4AF37]/20">
+                        <h4 className="font-bold text-white text-xl mb-4 text-[#D4AF37]">KEY LEGAL AUTHORITIES &amp; STATUTES</h4>
+                        <ol className="list-decimal pl-5 space-y-2 text-zinc-400">
+                            <li><em>Payal Sharma v. Superintendent, Nari Niketan</em>, AIR 2001 All 254.</li>
+                            <li><em>Lata Singh v. State of Uttar Pradesh</em>, (2006) 5 SCC 475.</li>
+                            <li><em>S. Khushboo v. Kanniammal</em>, (2010) 5 SCC 600.</li>
+                            <li><em>D. Velusamy v. D. Patchaiammal</em>, (2010) 10 SCC 469.</li>
+                            <li><em>Indra Sarma v. V.K.V. Sarma</em>, (2013) 15 SCC 755.</li>
+                            <li><em>Badshah v. Urmila Badshah Godse</em>, (2014) 1 SCC 188.</li>
+                            <li><em>Justice K.S. Puttaswamy (Retd.) v. Union of India</em>, (2017) 10 SCC 1.</li>
+                            <li><em>Revanasiddappa v. Mallikarjun</em>, (2023) 10 SCC 1.</li>
+                            <li>Protection of Women from Domestic Violence Act, 2005 (PWDVA), Section 2(f).</li>
+                            <li>Uniform Civil Code (UCC) of Uttarakhand Act, 2024, Part III.</li>
+                            <li>Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS), Section 144 &amp; Bharatiya Nyaya Sanhita, 2023, Section 69.</li>
+                        </ol>
+                    </div>
+
+                    <div className="pt-8 border-t border-white/10 mt-12 text-center">
+                        <p className="text-[#D4AF37] italic text-lg opacity-80">This article is written by Nokuthaba Mitchelle Mp, BA LLB.</p>
+                    </div>
+                </div>
+            )
+        },
+        {
+            title: "Generative AI and Copyright Law: Ownership, Authorship, and Infringement in the Digital Age",
+            author: "By Darice Sunil Bhatia",
+            college: "Symbiosis Law School, Nagpur",
+            abstract: "Recent breakthroughs in generative artificial intelligence (GenAI) have pushed the boundaries of machine capability across text, imagery, and multimodal media. These advancements raise profound questions regarding intellectual property rights—specifically whether AI-generated art can be recognized for copyright protection and whether such outputs constitute copyright infringement of pre-existing human works. This paper explores the core tenets of copyright law, contrasting doctrines of human authorship across the United States, the United Kingdom, China, and India. It analyzes landmark controversies including the RAGHAV app registration, examines statutory frameworks under Section 2(d)(v) and Section 13/14 of the Indian Copyright Act, 1957, and evaluates policy mechanisms such as the DPIIT licensing model to balance technological innovation with creators' economic rights.",
+            fullText: (
+                <div className="space-y-8 text-zinc-300">
+                    <div>
+                        <h4 className="font-bold text-white text-xl mb-4 border-b border-white/10 pb-2">INDEX</h4>
+                        <ol className="list-decimal pl-5 space-y-2">
+                            <li>Introduction</li>
+                            <li>Meaning of Copyright &amp; Legal Principles</li>
+                            <li>Hypothetical Illustration: AI &amp; Copyright Bypass</li>
+                            <li>Comparative Jurisprudence
+                                <ul className="list-disc pl-5 mt-1 space-y-1 text-zinc-400">
+                                    <li>United States</li>
+                                    <li>United Kingdom</li>
+                                    <li>China</li>
+                                    <li>India</li>
+                                </ul>
+                            </li>
+                            <li>Critical Analysis &amp; The Indian Statutory Framework</li>
+                            <li>Conclusion &amp; Policy Recommendations</li>
+                            <li>References</li>
+                        </ol>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">1. INTRODUCTION</h4>
+                        <p>Recent breakthroughs in generative artificial intelligence (GenAI) have pushed the boundaries of what machines can generate across various domains. Text-based models have become pervasive online, enabling users to generate long-form texts from short prompts and revolutionising how one searches for information online. Similarly, AI image models have empowered their users to generate highly realistic and detailed images from short textual descriptions. Multimodal GenAI models show even more promise, generating text, images, audio, and other types of data. These systems learn from large datasets of human creations how to generate text, images, and other content that may be indistinguishable from their human-created counterparts.</p>
+                        <p className="mt-4">GenAI models have now become part of several real-world products, such as search engines, online shopping websites, and messaging apps. Although GenAI models have the potential to revolutionise how humans interact with technology and express their creativity, they also pose novel challenges to society. For instance, there exist debates concerning whether GenAI outputs could devalue human creativity, fuel artistic appropriation, and concentrate power in the hands of a few corporate actors.</p>
+                        <p className="mt-4">Two important questions that will shape the entire policy and law-making sector of AI are whether AI art can be recognised and whether AI art will be considered a copyright infringement of other artworks. These questions revolve around the ownership of the output generated by AI, which is continually improving in quality and scale. These topics fall in the realm of intellectual property, a legal framework designed to incentivise and reward only human creativity and innovation.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">2. MEANING OF COPYRIGHT &amp; LEGAL PRINCIPLES</h4>
+                        <p>Now &apos;copyright&apos; in simple terms refers to all the creative works, like literature, movies, songs, art, etc., which are all creations of our minds expressed in a tangible form. Under the Copyright Act of 1957, copyright consists of all literary, dramatic and original artistic works, and Sections 13 and 14 of the Act give the owner the exclusive right to present his work in public, reproduce it, sell it, or adapt it. Under Section 17, the author is generally the first owner of the copyright.</p>
+                        <p className="mt-4">There are two fundamental principles which govern copyright jurisprudence:</p>
+                        <ul className="space-y-4 mt-3">
+                            <li className="bg-black/30 p-4 rounded-xl border border-white/5">
+                                <strong className="text-white block mb-1">1. The Idea-Expression Dichotomy</strong>
+                                <span>Copyright protects the expression of an idea and not the idea itself. This foundational principle was established by the Supreme Court of India in <em>R.G. Anand v. Delux Films (1978)</em>, holding that there can be no copyright in an idea, subject matter, themes, or plots.</span>
+                            </li>
+                            <li className="bg-black/30 p-4 rounded-xl border border-white/5">
+                                <strong className="text-white block mb-1">2. Requirement of Originality &amp; Human Modicum of Creativity</strong>
+                                <span>The work must be original, as affirmed in <em>Eastern Book Company v. D.B. Modak (2008)</em>, where the Supreme Court ruled that to claim copyright, a minimal degree of creativity, skill, and judgment must be present rather than mere sweat of the brow.</span>
+                            </li>
+                        </ul>
+                        <p className="mt-4">Both principles fundamentally assume a human author, which is why it is difficult for AI-generated works to secure copyright protection under prevailing laws. Some argue that extending copyright law to machine-created works would reduce the value of human creativity, flood the market with creations of questionable quality, and concentrate power in the hands of a few corporate actors. In contrast, proponents defend that protecting these outputs could promote innovation by incentivising research and development of AI, as well as enable users to create works that would not be possible without GenAI.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">3. HYPOTHETICAL ILLUSTRATION: AI &amp; COPYRIGHT BYPASS</h4>
+                        <div className="bg-black/40 p-6 rounded-2xl border border-white/5 space-y-4">
+                            <strong className="text-[#D4AF37] block text-lg">Case Illustration: Riya vs. Miya</strong>
+                            <p>Let us examine the practical challenge that generative AI poses to modern copyright law:</p>
+                            <div className="space-y-3 pl-2 border-l-2 border-[#D4AF37]/40 text-white/90">
+                                <p><strong>Scenario:</strong> An individual named Riya uses her own creativity, skill, and hours of effort to create a beautiful artwork of flowers. She visits the site herself, takes photographs, explores various artistic concepts, paints an original floral masterpiece, and posts it on social media as her original creation.</p>
+                                <p>Another individual, Miya, downloads Riya&apos;s artwork and submits it to a generative AI system (such as ChatGPT/DALL-E) alongside a prompt directing the AI to generate a painting in the style of Riya&apos;s picture but uniquely modified with different parameters.</p>
+                                <p>The AI system processes and analyses Riya&apos;s image, synthesizes features from its trained model parameters, and outputs a new and visually distinct image. Miya then uploads and monetizes this generated artwork online.</p>
+                            </div>
+                            <p className="mt-2 text-zinc-400 italic">This scenario illustrates how generative AI can functionally bypass traditional copyright infringement standards by transforming artistic expression into statistical representations, exposing serious enforcement gaps in the absence of specialized regulation.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">4. COMPARATIVE JURISPRUDENCE</h4>
+                        <p className="mb-4">Courts and copyright offices across major jurisdictions have adopted divergent approaches regarding the authorship and protection of AI outputs:</p>
+
+                        <div className="space-y-6">
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-2">United States</strong>
+                                <p>In <em>Thaler v. Perlmutter</em>, the U.S. District Court and D.C. Circuit affirmed that copyright law requires human authorship, ruling that works autonomously generated by artificial intelligence cannot receive copyright protection.</p>
+                                <p className="mt-2">The U.S. Copyright Office addressed this issue in the <em>Zarya of the Dawn</em> registration, granting protection to the human-authored text and the creative selection/arrangement of the comic book, but explicitly revoking and excluding protection for the visual images generated by Midjourney. In its 2025 AI report, the Office reaffirmed that natural language prompts alone do not exert sufficient creative control over the output to constitute human authorship.</p>
+                            </div>
+
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-2">United Kingdom</strong>
+                                <p>Section 9(3) of the Copyright, Designs and Patents Act 1988 (CDPA) expressly governs computer-generated works, providing that the author is &ldquo;the person by whom the arrangements necessary for the creation of the work are undertaken.&rdquo;</p>
+                                <p className="mt-2">This provision does not automatically vest ownership in the developer who trained the AI model. Depending on the factual circumstances, the author could be the developer, the end user, or an enterprise entity. How this statutory framework applies to autonomous GenAI remains an ongoing debate.</p>
+                            </div>
+
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-2">China</strong>
+                                <p>In the landmark 2023 decision <em>Li v. Liu</em>, the Beijing Internet Court recognized copyright protection in an image generated using Stable Diffusion. The court reasoned that the plaintiff had demonstrated genuine intellectual creation through the selection of detailed prompt words, setting of parameters, choice of artistic style, and multiple iterations.</p>
+                                <p className="mt-2">While this represents one of the first judicial rulings recognizing copyright in AI outputs, the court cautioned that this does not imply universal protection for all AI-generated images, emphasizing a case-by-case assessment of human contribution.</p>
+                            </div>
+
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-2">India</strong>
+                                <p>India has yet to formulate binding judicial precedent deciding the copyrightability of purely AI-generated works. The leading administrative controversy arose in 2020 regarding the &ldquo;RAGHAV Artificial Intelligence Painting App&rdquo; developed by Ankit Sahni. The Indian Copyright Office initially registered the artwork titled <em>Suryast</em>, recognizing RAGHAV as co-author alongside Mr. Sahni.</p>
+                                <p className="mt-2">Subsequently, after substantial legal and procedural scrutiny, the Copyright Office issued a withdrawal notice, concluding that the registration lacked sufficient human authorship and characterizing the work as robotic and devoid of human creative intellect. An identical application was rejected by the U.S. Copyright Office on similar grounds.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">5. CRITICAL ANALYSIS &amp; THE INDIAN STATUTORY FRAMEWORK</h4>
+                        <p>The statutory provisions under the Indian Copyright Act, 1957 require critical examination. Section 2(d)(vi) defines the &ldquo;author&rdquo; in relation to any literary, dramatic, musical, or artistic work which is computer-generated as &ldquo;the person who causes the work to be created.&rdquo;</p>
+                        <p className="mt-4">This indicates that the Indian statute is not completely silent on computer-generated outputs. However, because the provision was enacted decades before the emergence of deep neural networks and multimodal generative models, it fails to clarify whether an end-user entering descriptive natural language prompts qualifies as the person who &ldquo;causes the work to be created.&rdquo;</p>
+                        <p className="mt-4">Indian jurisprudence must reconcile this question: does creative control lie with the prompt designer, the software engineers who structured the algorithms, or the training dataset curation? Until parliament or the higher judiciary establishes clear thresholds, the answer hinges on demonstrating demonstrable creative control, skill, and original human intervention.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">6. CONCLUSION &amp; POLICY RECOMMENDATIONS</h4>
+                        <p>The legal landscape surrounding generative AI art is evolving along distinct paths: the United States strictly enforces human authorship; the United Kingdom provides a statutory mechanism for computer-generated works whose modern applicability is disputed; China protects works demonstrating appreciable human intellectual input; and India currently lacks settled statutory or judicial clarity.</p>
+                        <p className="mt-4">In my view, copyright should protect AI-assisted works only where human creators make a substantial, meaningful, and transformative contribution to the final output. Prompt engineering alone does not equate to artistic authorship.</p>
+                        <p className="mt-4">Furthermore, the law must mandate statutory licensing, transparency, and fair remuneration for copyrighted works utilized in AI training datasets. Utilizing proprietary, copyrighted materials without consent is not legitimate innovation—it is the unauthorized exploitation of human labor. Initiatives like the proposed DPIIT licensing framework represent a progressive step by balancing developers&apos; access to data against fair compensation for human artists. To be effective, this regime must be supported by stringent disclosure obligations and robust statutory penalties to ensure corporate compliance.</p>
+                    </div>
+
+                    <div className="bg-black/50 p-6 rounded-2xl border border-[#D4AF37]/20">
+                        <h4 className="font-bold text-white text-xl mb-4 text-[#D4AF37]">REFERENCES</h4>
+                        <ol className="list-decimal pl-5 space-y-2 text-zinc-400">
+                            <li>Gabriel Lima, Nina Grgić-Hlača, &amp; Elissa M. Redmiles, <em>Public Opinions About Copyright for AI-Generated Art: The Role of Egocentricity, Competition, and Experience</em>, Max Planck Institute &amp; Georgetown University (2024), available at arXiv:2407.10546.</li>
+                            <li>Simon Chesterman, <em>Good Models Borrow; Great Models Steal: Intellectual Property Rights and Generative AI</em>, NUS Law Working Paper No. 2023/025; Policy &amp; Society (2024), p. puae006.</li>
+                            <li>Sancho McCann, <em>Copyright Throughout a Creative AI Pipeline</em>, Peter A. Allard School of Law, University of British Columbia, CJLT.</li>
+                            <li>Ananya Thakur, <em>Legal Implications of AI-Generated Works in Copyright Law: An Analysis of RAGHAV Artificial Intelligence v. Union of India</em>, Symbiosis Law School, Pune.</li>
+                            <li>The Copyright Act, 1957 (India), Sections 2(d)(vi), 13, 14, and 17.</li>
+                            <li><em>R.G. Anand v. Delux Films</em>, AIR 1978 SC 1613.</li>
+                            <li><em>Eastern Book Company v. D.B. Modak</em>, (2008) 1 SCC 1.</li>
+                            <li><em>Thaler v. Perlmutter</em>, Civil Action No. 22-1564 (D.D.C. 2023).</li>
+                            <li><em>Li v. Liu</em>, Beijing Internet Court (2023) Jing 0491 Min Chu No. 11279.</li>
+                        </ol>
+                    </div>
+
+                    <div className="pt-8 border-t border-white/10 mt-12 text-center">
+                        <p className="text-[#D4AF37] italic text-lg opacity-80">This article is written by Darice Sunil Bhatia, Symbiosis Law School, Nagpur.</p>
+                    </div>
+                </div>
+            )
+        },
+        {
+            title: "Reservation Policy in India: A Critical Study of Economic and Caste-Based Reservation, Judicial Limits and the Need for Reform",
+            author: "By Radhika Khatri",
+            college: "JECRC University / BBA LLB, Jaipur, Rajasthan",
+            abstract: "Reservation is one of the most important constitutional measures adopted in India to promote equality and social justice. It was introduced to uplift communities that had faced historical discrimination, social exclusion and unequal opportunities in education and employment. However, with changing social and economic conditions, the reservation system has become a subject of continuous debate. This research examines two important aspects of reservation: economic reservation versus caste-based reservation and judicial limits on reservation, particularly the 50% rule. It also examines recent judicial developments, including the Supreme Court's decision on sub-classification within Scheduled Castes in 2024 and its 2026 decision concerning OBC creamy-layer criteria. The proposed caste enumeration in Census 2027 is also discussed as a possible basis for future policy evaluation. The research argues that reservation should remain a means of achieving equality rather than becoming a permanent arrangement without review. It recommends periodic evaluation, fair distribution of benefits and gradual reduction wherever genuine equality has been achieved.",
+            fullText: (
+                <div className="space-y-8 text-zinc-300">
+                    <div>
+                        <h4 className="font-bold text-white text-xl mb-4 border-b border-white/10 pb-2">INDEX</h4>
+                        <ol className="list-decimal pl-5 space-y-2">
+                            <li>Introduction</li>
+                            <li>Statement of Problem</li>
+                            <li>Research Questions</li>
+                            <li>Research Objectives</li>
+                            <li>Research Methodology</li>
+                            <li>Research Hypothesis</li>
+                            <li>Literature Review</li>
+                            <li>Analysis
+                                <ul className="list-disc pl-5 mt-1 space-y-1 text-zinc-400">
+                                    <li>Economic Reservation vs. Caste-Based Reservation</li>
+                                    <li>Judicial Limits on Reservation: The 50% Rule</li>
+                                    <li>Recent Judicial Developments and Legal Debates (2024&ndash;2026)</li>
+                                </ul>
+                            </li>
+                            <li>Critical Analysis and Original Contribution</li>
+                            <li>Findings and Suggestions</li>
+                            <li>Conclusion</li>
+                            <li>List of References</li>
+                        </ol>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">1. INTRODUCTION</h4>
+                        <p>India is a country with different social, economic and cultural backgrounds. However, for generations, certain communities faced caste discrimination, untouchability and exclusion from education and employment. These inequalities prevented many individuals from receiving equal opportunities.</p>
+                        <p className="mt-4">The makers of the Indian Constitution understood that equality could not be achieved merely by giving everyone the same rights on paper. Therefore, special constitutional provisions were introduced to uplift disadvantaged communities. Reservation became an important instrument for achieving social justice and equal representation.</p>
+                        <p className="mt-4">However, after more than seven decades of independence, an important question arises: should reservation continue indefinitely in the same form, or should the government reconsider it according to changing social conditions?</p>
+                        <p className="mt-4">The introduction of the 103rd Constitutional Amendment Act, 2019, which provided reservation for Economically Weaker Sections (EWS), and recent Supreme Court decisions have further developed this debate.</p>
+                        <p className="mt-4">This research examines the constitutional basis of caste-based and economic reservation, the judicially developed 50% ceiling and the need to reconsider the existing reservation policy.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">2. STATEMENT OF PROBLEM</h4>
+                        <p>Reservation was introduced as a corrective measure to address historical discrimination and unequal opportunities. However, its continued implementation raises questions regarding its duration, effectiveness and distribution of benefits.</p>
+                        <p className="mt-4">Caste-based reservation focuses on historical social disadvantage, whereas economic reservation focuses on financial weakness. At the same time, the 50% rule places a judicial limit on traditional reservation under Article 16(4).</p>
+                        <p className="mt-4">Another important concern is whether reservation benefits are reaching the most disadvantaged people or remaining concentrated among relatively advanced sections within reserved categories.</p>
+                        <p className="mt-4">The central problem of this research is to examine whether reservation should continue permanently in its existing form or whether regular evaluation and gradual reduction would better serve the constitutional objective of equality.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">3. RESEARCH QUESTIONS</h4>
+                        <div className="bg-black/40 p-6 rounded-2xl border border-white/5 space-y-3">
+                            <p><strong className="text-[#D4AF37]">RQ1:</strong> What is the constitutional difference between caste-based reservation and economic reservation?</p>
+                            <p><strong className="text-[#D4AF37]">RQ2:</strong> What is the significance of the 50% reservation rule under Indian constitutional law?</p>
+                            <p><strong className="text-[#D4AF37]">RQ3:</strong> Should reservation continue indefinitely or be gradually reduced after achieving its intended objectives?</p>
+                            <p><strong className="text-[#D4AF37]">RQ4:</strong> How can the government ensure fair distribution of reservation benefits?</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">4. RESEARCH OBJECTIVES</h4>
+                        <ol className="list-decimal pl-5 space-y-2">
+                            <li>To examine the constitutional provisions relating to reservation in India, particularly Articles 15 and 16, and their role in promoting equality and social justice.</li>
+                            <li>To analyse the difference between caste-based and economic reservation, with special reference to EWS reservation under the 103rd Constitutional Amendment.</li>
+                            <li>To study important Supreme Court judgments relating to reservation and understand the judicial limits, particularly the 50% ceiling.</li>
+                            <li>To examine recent developments in reservation policy, including sub-classification, the creamy-layer principle and EWS reservation.</li>
+                            <li>To evaluate the need for periodic review and gradual reduction of reservation where its intended objectives have been achieved.</li>
+                            <li>To suggest reforms for ensuring fair distribution of reservation benefits and promoting equal opportunities in education and employment.</li>
+                        </ol>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">5. RESEARCH METHODOLOGY</h4>
+                        <p>The research follows a doctrinal and analytical methodology. It is based on secondary sources, including constitutional provisions, legislation, Supreme Court judgments, government reports and legal research databases such as Manupatra and Indian Kanoon. The study does not involve primary field research or collection of original survey data.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">6. RESEARCH HYPOTHESIS</h4>
+                        <div className="bg-[#D4AF37]/10 p-6 rounded-2xl border border-[#D4AF37]/20 text-white/90">
+                            <p className="italic">The research is based on the hypothesis that reservation is an important measure for achieving social justice, but it should not become a permanent arrangement without regular evaluation. Where particular sections have achieved sufficient social, educational and economic advancement, reservation benefits should be reconsidered and gradually reduced, while protection should continue for communities that remain genuinely disadvantaged.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">7. LITERATURE REVIEW</h4>
+                        <p>The constitutional framework of reservation has developed through judicial decisions and constitutional amendments. In <em>Indra Sawhney v. Union of India</em> (1992), the Supreme Court examined OBC reservation and established important principles relating to the creamy layer and the 50% ceiling.</p>
+                        <p className="mt-4">The 103rd Constitutional Amendment introduced a separate constitutional basis for EWS reservation. Its validity was examined in <em>Janhit Abhiyan v. Union of India</em> (2022), where the Supreme Court upheld the amendment by a 3:2 majority.</p>
+                        <p className="mt-4">More recently, <em>State of Punjab v. Davinder Singh</em> (2024) permitted sub-classification within Scheduled Castes on the basis of relevant evidence. In 2026, <em>Union of India v. Rohith Nathan</em> further clarified the application of creamy-layer criteria for OBC candidates.</p>
+                        <p className="mt-4">These developments show that reservation law is continuously evolving and requires examination in light of constitutional equality and changing social conditions.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">8. ANALYSIS</h4>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-6">8.1 Economic Reservation vs. Caste-Based Reservation</h5>
+                        <p>Caste-based reservation and economic reservation have different constitutional objectives. Caste-based reservation aims to address historical discrimination, social exclusion and inadequate representation. Articles 15(4), 15(5) and 16(4) provide the constitutional framework for special provisions and reservation for eligible disadvantaged groups.</p>
+                        <p className="mt-3">For example, a student belonging to a socially disadvantaged community may face discrimination and limited educational opportunities even if the family is financially stable. Therefore, social disadvantage cannot always be measured through income.</p>
+                        <p className="mt-3">On the other hand, economic reservation recognises that poverty can affect people belonging to different communities. The 103rd Constitutional Amendment Act, 2019 introduced Articles 15(6) and 16(6), enabling up to 10% reservation for EWS candidates, subject to prescribed eligibility conditions.</p>
+                        <p className="mt-3">For example, a financially weak student belonging to the General Category may struggle to afford quality education and coaching. EWS reservation provides additional opportunities to eligible candidates.</p>
+                        <p className="mt-3">Thus, caste-based reservation addresses historical and social disadvantages, while economic reservation addresses financial weakness. Both have different purposes and should be understood accordingly.</p>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-8">8.2 Judicial Limits on Reservation: The 50% Rule</h5>
+                        <p className="mb-4">The 50% rule is an important principle developed by the Supreme Court to maintain a balance between reservation and equality of opportunity. Although the Constitution does not expressly prescribe a general 50% ceiling, the judiciary developed this principle through its interpretation of Article 16(4).</p>
+
+                        <div className="space-y-6">
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-2">A. Indra Sawhney v. Union of India (1992)<sup>1</sup></strong>
+                                <p>This case is popularly known as the Mandal Commission case. The Central Government decided to implement 27% reservation for Other Backward Classes in public employment. The decision was challenged before the Supreme Court.</p>
+                                <p className="mt-2">A nine-judge Constitution Bench upheld the 27% OBC reservation, subject to exclusion of the creamy layer. The Court held that reservation under Article 16(4) should ordinarily not exceed 50%, although extraordinary circumstances could justify an exception.</p>
+                                <p className="mt-2 text-zinc-400"><strong className="text-[#D4AF37]">Importance:</strong> This judgment established the 50% ceiling as an important judicial principle and recognised the need to exclude the socially advanced sections among OBCs.</p>
+                            </div>
+
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-2">B. Jaishri Laxmanrao Patil v. State of Maharashtra (2021)<sup>2</sup></strong>
+                                <p>This case is popularly known as the Maratha Reservation Case. The Maharashtra Government introduced reservation for the Maratha community, resulting in total reservation exceeding 50%.</p>
+                                <p className="mt-2">In May 2021, a five-judge Constitution Bench struck down the Maratha reservation law. The Court held that extraordinary circumstances justifying the breach of the 50% ceiling had not been established.</p>
+                                <p className="mt-2 text-zinc-400"><strong className="text-[#D4AF37]">Importance:</strong> The judgment reaffirmed the importance of the 50% rule and showed that reservation cannot ordinarily exceed this limit without proper constitutional justification.</p>
+                            </div>
+                        </div>
+
+                        <p className="mt-4">It is important to note that the 50% principle must be understood in its constitutional context. In <em>Janhit Abhiyan v. Union of India</em> (2022), the Supreme Court upheld the separate 10% EWS reservation introduced through the 103rd Amendment. Therefore, it would be incorrect to suggest that every form of reservation is automatically subject to one absolute 50% limit.</p>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-8">8.3 Recent Judicial Developments and Legal Debates (2024&ndash;2026)</h5>
+
+                        <div className="space-y-6 mt-4">
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-2">A. State of Punjab v. Davinder Singh (2024)<sup>3</sup></strong>
+                                <p>In this landmark judgment, a seven-judge Constitution Bench, by a 6:1 majority, held that States can sub-classify Scheduled Castes for the purpose of distributing reservation benefits more fairly. The Court recognised that all communities within the Scheduled Caste category may not have experienced the same level of disadvantage.</p>
+                                <p className="mt-2">The judgment overruled the earlier decision in <em>E.V. Chinnaiah v. State of Andhra Pradesh</em> (2005). The majority also supported the need to ensure that relatively advanced sections do not monopolise reservation benefits. Several judges discussed applying a creamy-layer principle to SCs and STs, although its implementation requires careful consideration.</p>
+                                <p className="mt-2 text-zinc-400"><strong className="text-[#D4AF37]">Importance:</strong> This judgment supports the argument that reservation benefits should reach the most disadvantaged sections within a reserved category.</p>
+                            </div>
+
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-2">B. Union of India v. Rohith Nathan (2026)<sup>4</sup></strong>
+                                <p>In March 2026, the Supreme Court examined how creamy-layer status should be determined for OBC candidates whose parents work in Public Sector Undertakings and private organisations.</p>
+                                <p className="mt-2">The Court held that creamy-layer status cannot be decided solely on the basis of parental salary income without considering the status and category of the parent&apos;s post under the applicable 1993 Office Memorandum. It also considered the unequal treatment of similarly placed government and non-government employees.</p>
+                                <p className="mt-2">In November 2026, the Court clarified the application of its earlier judgment and stated that it would not automatically reopen selections and appointments already concluded before the March judgment.</p>
+                                <p className="mt-2 text-zinc-400"><strong className="text-[#D4AF37]">Importance:</strong> This decision highlights the need for fair, consistent and legally appropriate creamy-layer criteria.</p>
+                            </div>
+
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-2">C. Census 2027 and Caste Enumeration</strong>
+                                <p>The Central Government has decided to include caste enumeration in Census 2027. The second phase, Population Enumeration, is scheduled for February 2027 in most parts of the country.</p>
+                                <p className="mt-2">The proposed caste enumeration has created an important debate. Supporters believe that updated data will help identify disadvantaged communities and improve policy decisions. Others are concerned about the possible political use of caste identities and disputes over classification.</p>
+                                <p className="mt-2 text-white/90"><em>In my opinion, caste data should be used for objective evaluation of social and educational conditions rather than merely increasing reservation percentages.</em></p>
+                            </div>
+
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <strong className="text-white text-lg block mb-2">D. Debate on the Creamy Layer for SCs and STs</strong>
+                                <p>After the <em>Davinder Singh</em> judgment, an important debate has emerged regarding whether a creamy-layer principle should also apply to Scheduled Castes and Scheduled Tribes.</p>
+                                <p className="mt-2">Supporters argue that relatively advanced sections should not repeatedly receive the benefits while the most disadvantaged remain behind. On the other hand, the opposing view is that economic advancement does not automatically remove caste-based discrimination and historical disadvantage.</p>
+                                <p className="mt-2">The Central Government opposed extending the OBC creamy-layer approach to SC/ST reservations in its submissions in 2026. This demonstrates that the issue remains legally and politically contested.</p>
+                                <p className="mt-2 text-white/90"><em>In my view, any reform should be based on reliable data and should consider social discrimination, educational advancement and representation, rather than income alone.</em></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">9. CRITICAL ANALYSIS AND ORIGINAL CONTRIBUTION</h4>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-6">9.1 Should Reservation Continue Indefinitely?</h5>
+                        <p>Reservation was introduced to uplift communities that had faced historical discrimination and unequal opportunities. Its purpose was to help disadvantaged sections become socially, educationally and economically stronger.</p>
+                        <p className="mt-3">However, a policy introduced to achieve equality should not automatically continue in the same form forever. In my opinion, the government should regularly examine whether reservation has achieved its intended objectives for particular sections of society.</p>
+                        <p className="mt-3">Where certain communities or sections have achieved sufficient social, educational and economic advancement, the government should consider gradually reducing reservation benefits for them, based on reliable evidence and constitutional requirements.</p>
+                        <p className="mt-3">For example, if certain sections have achieved adequate representation and advancement, the government should examine whether they continue to require the same level of benefits. This would help ensure that opportunities reach those who remain genuinely disadvantaged.</p>
+                        <p className="mt-3">The <em>Indra Sawhney</em> judgment, particularly its discussion of the creamy layer among OBCs, and the <em>Davinder Singh</em> judgment demonstrate the importance of fair distribution of benefits.</p>
+                        <p className="mt-3">However, it would be incorrect to assume that historical discrimination has completely disappeared. Economic development does not necessarily remove social discrimination. Therefore, immediate abolition of all reservation may create further inequality.</p>
+                        <p className="mt-3">A gradual, evidence-based review would be a more balanced approach than either indefinite continuation without evaluation or immediate abolition.</p>
+
+                        <h5 className="font-bold text-[#D4AF37] text-xl mb-2 mt-8">9.2 My View on the Future of Reservation</h5>
+                        <p>I believe reservation should not become a permanent arrangement without evaluation. The government should introduce a proper review mechanism to examine the progress of different communities.</p>
+                        <p className="mt-3">The upcoming Census 2027 may provide useful information for this purpose. Based on reliable social, educational and economic data, the government should identify which groups continue to face disadvantage and which sections have achieved sufficient advancement.</p>
+                        <p className="mt-3">The government should also focus on improving education, providing scholarships, creating employment opportunities and developing skills. Reservation alone cannot solve every problem relating to inequality.</p>
+                        <p className="mt-3">The ultimate objective should be to gradually reduce dependence on reservation wherever genuine equality has been achieved. Reservation should remain a tool for social justice, not a permanent substitute for equal opportunities.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">10. FINDINGS AND SUGGESTIONS</h4>
+
+                        <div className="bg-black/40 p-6 rounded-2xl border border-white/5 space-y-4">
+                            <h5 className="font-bold text-[#D4AF37] text-xl">10.1 Findings</h5>
+                            <ol className="list-decimal pl-5 space-y-2 text-zinc-300">
+                                <li>Caste-based and economic reservation address different forms of disadvantage.</li>
+                                <li>The 103rd Constitutional Amendment introduced a separate basis for EWS reservation.</li>
+                                <li>The 50% ceiling remains an important judicial principle in the context of traditional reservation under Article 16(4).</li>
+                                <li>Recent judgments emphasise fair distribution of reservation benefits and proper application of creamy-layer criteria.</li>
+                                <li>Reservation requires regular evaluation to ensure that its benefits reach genuinely disadvantaged sections.</li>
+                            </ol>
+
+                            <hr className="border-white/10 my-4" />
+
+                            <h5 className="font-bold text-[#D4AF37] text-xl">10.2 Suggestions</h5>
+                            <ol className="list-decimal pl-5 space-y-2 text-zinc-300">
+                                <li>Reservation policies should be reviewed periodically using reliable social, educational and economic data.</li>
+                                <li>The government should ensure fair distribution of benefits within reserved categories.</li>
+                                <li>Creamy-layer criteria should be applied consistently wherever legally applicable.</li>
+                                <li>Census 2027 data should be used objectively for policy evaluation.</li>
+                                <li>Quality education, scholarships and skill-development programmes should be strengthened.</li>
+                                <li>Reservation should be gradually reduced wherever its objectives have genuinely been achieved, while continuing protection for communities that remain disadvantaged.</li>
+                                <li>Any change in reservation policy should follow constitutional requirements and be supported by proper research.</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">11. CONCLUSION</h4>
+                        <p>Reservation has played an important role in promoting equality and social justice in India. It was introduced to uplift disadvantaged communities and provide opportunities that were historically denied to them.</p>
+                        <p className="mt-4">However, recent judicial decisions and policy developments show that the reservation system requires continuous evaluation. The judgments in <em>Davinder Singh</em> and <em>Rohith Nathan</em> highlight the importance of fair distribution of benefits and proper identification of disadvantaged sections. Census 2027 may also provide useful information for future policy decisions.</p>
+                        <p className="mt-4">In my opinion, reservation should not continue indefinitely in the same form without examining its results. Where particular sections have achieved genuine social, educational and economic advancement, the government should consider gradually reducing reservation benefits for them. At the same time, communities that continue to face discrimination and disadvantage must receive appropriate protection.</p>
+                        <p className="mt-4">The objective should not be to abolish reservation without considering existing inequalities, but to create a society where reservation gradually becomes unnecessary because every individual has access to fair opportunities. The true success of reservation will be achieved when people no longer require special protection to enjoy equality.</p>
+                    </div>
+
+                    <div className="bg-black/50 p-6 rounded-2xl border border-[#D4AF37]/20">
+                        <h4 className="font-bold text-white text-xl mb-4 text-[#D4AF37]">LIST OF REFERENCES</h4>
+
+                        <div className="space-y-4">
+                            <div>
+                                <h5 className="font-semibold text-white mb-2">I. Constitutional Provisions and Legislation</h5>
+                                <ol className="list-decimal pl-5 space-y-1 text-zinc-400">
+                                    <li>Constitution of India, Articles 14, 15(4), 15(5), 15(6), 16(4), 16(6) and 46.</li>
+                                    <li>Constitution (One Hundred and Third Amendment) Act, 2019.</li>
+                                </ol>
+                            </div>
+
+                            <div>
+                                <h5 className="font-semibold text-white mb-2">II. Judicial Decisions</h5>
+                                <ol className="list-decimal pl-5 space-y-1 text-zinc-400">
+                                    <li><em>Indra Sawhney v. Union of India</em>, MANU/SC/0104/1993, AIR 1993 SC 477.</li>
+                                    <li><em>E.V. Chinnaiah v. State of Andhra Pradesh</em>, (MANU/SC/0960/2004).</li>
+                                    <li><em>Jaishri Laxmanrao Patil v. State of Maharashtra</em>, (2021) 8 SCC 1, MANU/SC/0340/2021.</li>
+                                    <li><em>Janhit Abhiyan v. Union of India</em>, MANU/SC/1449/2022.</li>
+                                    <li><em>State of Punjab v. Davinder Singh</em>, 2024 INSC 562, MANU/SC/0816/2024.</li>
+                                    <li><em>Union of India v. Rohith Nathan</em>, 2026 INSC 230, MANU/SC/1282/2026.</li>
+                                </ol>
+                            </div>
+
+                            <div>
+                                <h5 className="font-semibold text-white mb-2">III. Government Reports and Online Sources</h5>
+                                <ol className="list-decimal pl-5 space-y-1 text-zinc-400">
+                                    <li>Ministry of Home Affairs, Government of India, Caste-Based Census, Rajya Sabha reply, 4 February 2026.</li>
+                                    <li>Press Information Bureau, Government of India, Census 2027: India&apos;s First Digital Enumeration Exercise, 25 April 2026.</li>
+                                    <li>Supreme Court of India, Landmark Judgment Summaries, 2024.</li>
+                                    <li>Manupatra, Legal Research Database, https://www.manupatra.com/</li>
+                                    <li>Indian Kanoon, Legal Research Database, https://indiankanoon.org/</li>
+                                </ol>
+                            </div>
+
+                            <div>
+                                <h5 className="font-semibold text-white mb-2">Important Authorities and Recent Sources</h5>
+                                <ul className="list-disc pl-5 space-y-1 text-zinc-400">
+                                    <li>Indra Sawhney v. Union of India &ndash; Indian Kanoon</li>
+                                    <li>Janhit Abhiyan v. Union of India &ndash; Indian Kanoon</li>
+                                    <li>Davinder Singh &ndash; Supreme Court landmark judgment summary India</li>
+                                    <li>Rohith Nathan &ndash; Supreme Court judgment, 11 March 2026 Legal News - The Indian Express</li>
+                                    <li>Caste enumeration in Census 2027 &ndash; Government of India Press Information Bureau</li>
+                                    <li>Supreme Court declines plea for pre-loaded OBC caste menu in Census 2027, October 2026</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div className="pt-8 border-t border-white/10 mt-12 text-center">
+                        <p className="text-[#D4AF37] italic text-lg opacity-80">This article is written by Radhika Khatri, JECRC University / BBA LLB, Jaipur, Rajasthan.</p>
+                    </div>
+                </div>
+            )
+        },
+        {
             title: "Case Summary: R v Grey [2024] EWCA Crim 487 — Unlawful Act Manslaughter and the Requirement of a Base Offence",
             author: "By Chimdimma Ekwe",
             abstract: "This case summary examines R v Grey [2024] EWCA Crim 487 (heard 08/05/2024), decided by the England and Wales Court of Appeal (Criminal Division). It provides a detailed analysis of the doctrine of unlawful act manslaughter, focusing on the essential requirement of establishing a foundational criminal base offence before liability can arise. The analysis explores the facts surrounding the tragic death of cyclist Mrs. Ward, the trial judge's failure to identify and direct the jury on a specific underlying unlawful act, the Court of Appeal's reasoning in quashing the conviction as unsafe, and the broader tension between strict legal certainty and individual justice.",
@@ -26476,7 +28780,7 @@ export function Header04() {
                 <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight">{article.title}</h1>
                 <p className="text-[#D4AF37] font-medium text-xl mb-12">{article.author}</p>
                 <div className="prose prose-invert max-w-none w-full">
-                    {article.fullText || <p className="text-zinc-300 text-lg leading-relaxed whitespace-pre-line">{article.abstract}</p>}
+                    {article.fullText || article.content || <p className="text-zinc-300 text-lg leading-relaxed whitespace-pre-line">{article.abstract || article.excerpt}</p>}
                 </div>
             </motion.div>
         );
