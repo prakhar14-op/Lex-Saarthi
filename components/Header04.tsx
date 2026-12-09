@@ -682,7 +682,7 @@ export function Header04() {
 
                     <div className="bg-black/50 p-6 rounded-2xl border border-[#D4AF37]/20">
                         <h4 className="font-bold text-white text-xl mb-4 border-b border-[#D4AF37]/30 pb-2">CITATIONS &amp; REFERENCES</h4>
-                        
+
                         <div className="space-y-4">
                             <div>
                                 <h5 className="font-bold text-[#D4AF37] mb-2">Table of Cases</h5>
