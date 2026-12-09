@@ -157,6 +157,323 @@ export function Header04() {
             )
         },
         {
+            title: "Behind Closed Doors, Beyond the Law? India's Marital Rape Exception Before the Supreme Court",
+            author: "By Amritha Suresh",
+            college: "Mar Gregorios College Of Law / BBA LLB",
+            abstract: "Can a husband be prosecuted for raping his wife? In India, the answer is still, in most cases, no. Exception 2 to Section 63 of the Bharatiya Nyaya Sanhita, 2023 (BNS) says that sexual intercourse or sexual acts by a man with his own wife, who is not under eighteen years of age, is not rape. This article explains the issue in simple language, traces how courts have dealt with it, and offers a view on where the law should go.",
+            fullText: (
+                <div className="space-y-8 text-zinc-300">
+                    <div>
+                        <h4 className="font-bold text-white text-xl mb-4 border-b border-white/10 pb-2">INDEX</h4>
+                        <ol className="list-decimal pl-5 space-y-2">
+                            <li>Introduction</li>
+                            <li>What the Law Says Today</li>
+                            <li>Where the Exception Comes From</li>
+                            <li>Consent in Marriage: The Legal View and the Social View</li>
+                            <li>The Constitutional Challenge</li>
+                            <li>Recent Developments in the Courts</li>
+                            <li>The Government&apos;s Defence, and Why It Is Weak</li>
+                            <li>What Other Countries Have Done</li>
+                            <li>Impact on Gender Justice</li>
+                            <li>Conclusion and the Way Ahead</li>
+                            <li>Footnotes</li>
+                        </ol>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">1. INTRODUCTION</h4>
+                        <p>Can a husband be prosecuted for raping his wife? In India, the answer is still, in most cases, no. Exception 2 to Section 63 of the Bharatiya Nyaya Sanhita, 2023 (BNS) says that sexual intercourse or sexual acts by a man with his own wife, who is not under eighteen years of age, is not rape. The provision was carried over almost word for word from Section 375 of the Indian Penal Code, 1860 (IPC). On 19 November 2026, a Supreme Court bench led by Chief Justice Surya Kant indicated that it would take up the petitions challenging this exception for final hearing on 9 or 10 December, before the winter break begins on 21 December. This article explains the issue in simple language, traces how courts have dealt with it, and offers a view on where the law should go.<sup className="text-[#D4AF37] ml-0.5">1</sup></p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">2. WHAT THE LAW SAYS TODAY</h4>
+                        <p>Section 63 BNS defines rape as sexual acts done against a woman&apos;s will or without her consent, among other situations. Explanation 2 says consent must be an unequivocal, voluntary agreement shown by words, gestures or conduct, and that the mere absence of physical resistance is not consent. Section 64 prescribes rigorous imprisonment of at least ten years, which may extend to life. Exception 2 switches all of this off when the accused is the husband and the wife is eighteen or older.<sup className="text-[#D4AF37] ml-0.5">1, 2</sup></p>
+                        <p className="mt-4">The law does contain one narrow carve-out. Section 67 BNS (earlier Section 376B IPC) punishes a husband who has sex with his wife without her consent while they are living separately, but only with two to seven years of imprisonment. A wife may also complain of cruelty under Section 85 BNS (earlier Section 498A IPC) or seek relief under the Protection of Women from Domestic Violence Act, 2005, which treats sexual abuse as a form of domestic violence. None of these treats forced sex inside a marriage as rape, and that gap lies at the heart of the debate.<sup className="text-[#D4AF37] ml-0.5">2</sup></p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">3. WHERE THE EXCEPTION COMES FROM</h4>
+                        <p>The exception rests on a seventeenth-century English idea. Sir Matthew Hale wrote that by marriage a wife gives herself to her husband and cannot take that consent back. This is the doctrine of implied consent, and it grew out of coverture, the old view that a wife&apos;s legal identity merged into her husband&apos;s. England abandoned the idea in <em>R v R</em> (1991), when the House of Lords held that it had no place in a modern society. India kept it. In 2013, after the Delhi gang rape case, the Justice J.S. Verma Committee recommended removing the exception, but Parliament did not accept the recommendation. The exception also survived the overhaul of criminal law in 2023.<sup className="text-[#D4AF37] ml-0.5">3, 4</sup></p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">4. CONSENT IN MARRIAGE: THE LEGAL VIEW AND THE SOCIAL VIEW</h4>
+                        <div className="grid md:grid-cols-2 gap-6">
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">The Legal View</h5>
+                                <p className="text-sm leading-relaxed">In law, consent is personal, specific and capable of being withdrawn. The Supreme Court recognised long ago, in <em>State of Maharashtra v. Madhukar Narayan Mardikar</em> (1991), that every woman is entitled to privacy and bodily integrity and that no one may invade it at will. <em>Justice K.S. Puttaswamy v. Union of India</em> (2017) placed bodily autonomy and dignity within Article 21, and <em>Joseph Shine v. Union of India</em> (2018) rejected the idea that a husband owns or controls his wife&apos;s sexuality when it struck down the offence of adultery.<sup className="text-[#D4AF37] ml-0.5">5</sup></p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">The Social View</h5>
+                                <p className="text-sm leading-relaxed">The social view is different. Many people still see marriage as a lifelong bond in which sex is a duty and in which the law should not enter the bedroom. Surveys such as the National Family Health Survey (NFHS-5, 2019&ndash;21) show that about six per cent of ever-married women report sexual violence by their husbands, and such figures are widely believed to understate the problem because many women never speak about it or seek help. In my opinion, the law should not simply freeze social attitudes. The Constitution exists to change them where they deny equality, and that is exactly what the Court did in <em>Joseph Shine</em> and <em>Navtej Singh Johar v. Union of India</em> (2018).<sup className="text-[#D4AF37] ml-0.5">6</sup></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">5. THE CONSTITUTIONAL CHALLENGE</h4>
+                        <p className="mb-4">The petitioners raise three main arguments challenging the constitutionality of the marital rape exception:<sup className="text-[#D4AF37] ml-0.5">7</sup></p>
+                        <div className="space-y-4">
+                            <div className="bg-black/30 p-5 rounded-xl border border-[#D4AF37]/20">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">First: Article 14 (Right to Equality)</h5>
+                                <p>The exception divides women into two classes, married and unmarried, and gives married women less protection against the same harm. A valid classification must have a reasonable link to the purpose of the law. The purpose of rape law is to protect bodily integrity, and a woman&apos;s marital status has no connection with that purpose.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-[#D4AF37]/20">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Second: Article 19(1)(a) and Article 21 (Autonomy, Dignity &amp; Expression)</h5>
+                                <p>A woman&apos;s right to say no, and her right to dignity, privacy and bodily autonomy, do not vanish at the altar. In <em>Suchita Srivastava v. Chandigarh Administration</em> (2009), the Court had already accepted that reproductive choice includes the right to refuse sex or procreation.</p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-[#D4AF37]/20">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Third: Manifest Arbitrariness</h5>
+                                <p>The exception is manifestly arbitrary, a ground recognised in <em>Shayara Bano v. Union of India</em> (2017) for striking down a law even when classification is not the issue.</p>
+                            </div>
+                        </div>
+                        <p className="mt-4">The strongest precedent for the petitioners is <em>Independent Thought v. Union of India</em> (2017). There the Supreme Court read down Exception 2 so that sex with a wife under eighteen is rape, and it reasoned that marriage cannot take away a girl&apos;s fundamental rights. The Court expressly left the position of adult wives open, but its reasoning is hard to confine to children.<sup className="text-[#D4AF37] ml-0.5">8</sup></p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">6. RECENT DEVELOPMENTS IN THE COURTS</h4>
+                        <div className="space-y-4">
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Hrishikesh Sahoo v. State of Karnataka (March 2022)</h5>
+                                <p>The Karnataka High Court held that the exception does not stop a trial court from framing a rape charge against a husband, reasoning that an act of rape does not become lawful because the accused is married to the victim. The Supreme Court later stayed the trial and took up the larger question.<sup className="text-[#D4AF37] ml-0.5">9</sup></p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">RIT Foundation v. Union of India (11 May 2022)</h5>
+                                <p>A Division Bench of the Delhi High Court gave a split verdict. Justice Rajiv Shakdher held that the exception violates Articles 14, 19(1)(a) and 21. Justice C. Hari Shankar upheld it, reasoning that the husband&ndash;wife relationship is different from other relationships, that there is an intelligible differentia, and that any change should come from the legislature. Both judges granted leave to appeal, and the matter reached the Supreme Court along with other petitions.<sup className="text-[#D4AF37] ml-0.5">10</sup></p>
+                            </div>
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Before the Supreme Court &amp; High Courts (2024&ndash;2026)</h5>
+                                <p>In October 2024, the Union Government filed an affidavit opposing the removal of the exception, arguing that the issue has wide social consequences and belongs to Parliament. On 9 September 2026, the Centre repeated that criminalising marital rape is a matter for the legislature and executive. The bench, which also includes Justices Joymalya Bagchi and V. Mohana, said it would examine two questions: whether a prosecution can continue while the exception remains on the statute book, and whether the exception is constitutionally valid. High courts have continued to apply the exception in practice. In 2025, for example, the Chhattisgarh High Court relied on it to hold that a husband could not be convicted for non-consensual sex with his adult wife.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">7. THE GOVERNMENT&apos;S DEFENCE, AND WHY IT IS WEAK</h4>
+                        <p>The Centre and the intervenors supporting the exception make four points. The first is that criminalisation could destabilise marriage. But a marriage in which one partner is forced into sex is already broken, and the law protects the institution best by protecting the dignity of those inside it. The second is that the provision could be misused for false cases. Every criminal law can be misused, and misuse is answered by fair investigation and careful appreciation of evidence, not by granting blanket immunity. The third is that proof is hard inside a marriage. That is a question of evidence, and courts already convict in rape cases on the credible testimony of the survivor. The fourth is that other remedies exist. This is the most important point, and also the weakest. Cruelty under Section 85 BNS carries up to three years of imprisonment and does not recognise the violation of sexual autonomy as such. Section 67 covers only separated wives. A woman who is raped by her husband is therefore treated as less wronged than a woman raped by a stranger.</p>
+                        <p className="mt-4">The argument that this is a matter for Parliament also deserves a response. Parliament has had several opportunities to act, in 2013 and again in 2023, and it did not. Courts are not powerless when a law violates fundamental rights. In <em>Navtej Singh Johar</em> and <em>Joseph Shine</em>, the Supreme Court struck down colonial-era provisions without waiting for the legislature. In my view, the Court can and should do the same here, and a narrower middle path is also available: reading down Exception 2 so that it does not protect non-consensual acts, which would let existing rape provisions apply to husbands.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">8. WHAT OTHER COUNTRIES HAVE DONE<sup className="text-[#D4AF37] ml-1 text-base">11</sup></h4>
+                        <p>India stands among a shrinking number of countries that retain the exception. England removed it through <em>R v R</em> in 1991. Canada removed it in 1983, and Australian states and territories had done so by the early 1990s. South Africa removed the exception in 1993, and all fifty US states had criminalised marital rape by the mid-1990s, although some retain softer procedures for it. Closer to India, the Supreme Court of Nepal recognised marital rape as a crime in 2002, and Nepali law was changed soon afterwards. These examples show that criminalisation has not destroyed marriage anywhere, and that courts have often led the way where legislatures hesitated.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">9. IMPACT ON GENDER JUSTICE</h4>
+                        <p>The exception does more than leave a gap in the penal code. It sends a message that a wife&apos;s consent is optional, that the home is a place where the law will not follow, and that the state values the institution of marriage over the person within it. Removing it would affirm that a woman is an equal citizen in every relationship.</p>
+                        <p className="mt-4">However, a change in the text of the law is only the first step. Women who report such violence will meet police stations, medical examinations and courtrooms that are not always sensitive. Real change needs training for police, prosecutors and judges, trauma-informed medical and counselling services, accessible shelters, and economic support so that women are not forced to stay because they have nowhere else to go. Awareness is also needed so that men understand that marriage does not mean permanent consent.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">10. CONCLUSION AND THE WAY AHEAD</h4>
+                        <p>The marital rape exception rests on a doctrine that England has rejected, on a classification between married and unmarried women that has no clear purpose, and on an assumption that a wife&apos;s body is not her own. The Supreme Court&apos;s final hearing in December gives it the chance to complete the work begun in <em>Independent Thought</em> and to hold that consent is the test of rape for every woman. Whatever the outcome, Parliament should not wait for the Court. It should amend Section 63 to remove the exception, strengthen procedural safeguards against false cases, and fund the support systems that make the law meaningful. Students and practitioners should follow the December hearing closely and read the opinions in <em>RIT Foundation</em> and <em>Independent Thought</em>, because the final judgment will reshape how consent is understood in Indian criminal law.</p>
+                        <div className="bg-black/40 p-4 rounded-xl border border-[#D4AF37]/20 mt-4">
+                            <p className="text-sm italic text-zinc-400"><strong className="text-[#D4AF37] not-italic">Note:</strong> This article reflects the position of the case as of 22 November 2026. The hearing dates are tentative and may change.</p>
+                        </div>
+                    </div>
+
+                    <div className="bg-black/50 p-6 rounded-2xl border border-[#D4AF37]/20">
+                        <h4 className="font-bold text-white text-xl mb-3 border-b border-[#D4AF37]/30 pb-2">FOOTNOTES</h4>
+                        <ol className="list-decimal pl-5 space-y-2 text-sm text-zinc-400">
+                            <li>Bharatiya Nyaya Sanhita, 2023, s. 63, Explanation 2 and Exception 2.</li>
+                            <li>Bharatiya Nyaya Sanhita, 2023, ss. 64, 67 and 85; Protection of Women from Domestic Violence Act, 2005, ss. 3 and 18&ndash;22.</li>
+                            <li><em>R v R</em> [1991] UKHL 12, [1992] 1 AC 599.</li>
+                            <li>Justice J.S. Verma Committee, <em>Report of the Committee on Amendments to Criminal Law</em> (23 January 2013), recommendations concerning sexual offences and the marital rape exception.</li>
+                            <li><em>State of Maharashtra v. Madhukar Narayan Mardikar</em>, (1991) 1 SCC 57; <em>Justice K.S. Puttaswamy (Retd.) v. Union of India</em>, (2017) 10 SCC 1; <em>Joseph Shine v. Union of India</em>, (2019) 3 SCC 39.</li>
+                            <li>International Institute for Population Sciences (IIPS) and ICF, <em>National Family Health Survey (NFHS-5), 2019&ndash;21, India Report</em>, ch. 15 (reporting that 6% of ever-married women aged 18&ndash;49 had experienced spousal sexual violence); <em>Navtej Singh Johar v. Union of India</em>, (2018) 10 SCC 1.</li>
+                            <li><em>Suchita Srivastava v. Chandigarh Administration</em>, (2009) 9 SCC 1; <em>Shayara Bano v. Union of India</em>, (2017) 9 SCC 1.</li>
+                            <li><em>Independent Thought v. Union of India</em>, (2017) 10 SCC 800.</li>
+                            <li><em>Hrishikesh Sahoo v. State of Karnataka</em>, 2022 SCC OnLine Kar 371; see also the interim proceedings in SLP (Crl.) No. 4063 of 2022 before the Supreme Court of India.</li>
+                            <li><em>RIT Foundation v. Union of India</em>, 2022 SCC OnLine Del 1404 (split decision dated 11 May 2022).</li>
+                            <li><em>R v R</em> [1991] UKHL 12; Criminal Law (Sexual Offences) Amendment Act 1983 (Canada); Prevention of Family Violence Act 1993 (South Africa). The comparative examples are included as a brief overview; the precise scope and dates of reform differ across jurisdictions.</li>
+                        </ol>
+                    </div>
+
+                    <div className="pt-8 border-t border-white/10 mt-12 text-center">
+                        <p className="text-[#D4AF37] italic text-lg opacity-80">This article is written by Amritha Suresh.</p>
+                    </div>
+                </div>
+            )
+        },
+        {
+            title: "Live-in Relationships and Changing Family Laws: Protection Without Full Legal Equality",
+            author: "By Wasim Mehandi Shaikh",
+            college: "BBALLB",
+            abstract: "Live-in relationships have become increasingly common in India, especially among young, urban couples. Indian courts now recognise that consenting adults have a constitutional right to live together without marriage, but the law still gives live-in partners far fewer rights than married spouses—particularly in maintenance, inheritance, and social protection.",
+            fullText: (
+                <div className="space-y-8 text-zinc-300">
+                    <div>
+                        <h4 className="font-bold text-white text-xl mb-4 border-b border-white/10 pb-2">INDEX</h4>
+                        <ol className="list-decimal pl-5 space-y-2">
+                            <li>Introduction</li>
+                            <li>Legal Recognition</li>
+                            <li>Constitutional Protection</li>
+                            <li>Rights of Women</li>
+                            <li>Maintenance Issues</li>
+                            <li>Inheritance and Property</li>
+                            <li>Social Acceptance versus Legal Protection</li>
+                            <li>Recent Judicial Trends</li>
+                            <li>Need for Reform</li>
+                            <li>Conclusion</li>
+                            <li>References</li>
+                        </ol>
+                    </div>
+
+                    <div className="bg-black/40 p-6 rounded-2xl border border-[#D4AF37]/20">
+                        <h4 className="font-bold text-[#D4AF37] text-lg mb-2 uppercase tracking-wider">Overview</h4>
+                        <p className="text-zinc-300 leading-relaxed">Live-in relationships have become increasingly common in India, especially among young, urban couples. Indian courts now recognise that consenting adults have a constitutional right to live together without marriage, but the law still gives live-in partners far fewer rights than married spouses&mdash;particularly in maintenance, inheritance, and social protection.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">1. INTRODUCTION</h4>
+                        <p>A live-in relationship, also called cohabitation, is an arrangement in which two adults live together as a couple without formally marrying. In India, it is not a crime. The Supreme Court has repeatedly held that adults have the right to choose their partners and live together under Article 21 of the Constitution, which protects life and personal liberty.</p>
+                        <p className="mt-4">However, Indian family law remains largely built around marriage. Marriage gives spouses clear statutory rights relating to maintenance, succession, legitimacy of children, divorce, and protection from domestic violence. A live-in partner may receive protection only when the relationship satisfies judicially created tests and falls within specific statutes. This creates a legal gap: society is changing faster than the law.</p>
+                        <p className="mt-4">This article examines the legal recognition of live-in relationships, the rights of women, maintenance and inheritance, the conflict between social acceptance and legal protection, and recent judicial trends.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">2. LEGAL RECOGNITION</h4>
+                        <p>Indian law does not define &ldquo;live-in relationship&rdquo; in a single comprehensive statute. Instead, courts have developed the concept of a &ldquo;relationship in the nature of marriage.&rdquo; This term is important because it determines whether a woman can seek protection and maintenance under the Protection of Women from Domestic Violence Act, 2005 (PWDVA).</p>
+
+                        <div className="space-y-4 mt-6">
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">D. Velusamy v. D. Patchaiammal (2010)</h5>
+                                <p>The Supreme Court held that not every live-in relationship qualifies for protection under the PWDVA. The Court stated that the relationship must resemble a marriage: the couple must live in a shared household, be of legal marriageable age, be otherwise qualified to marry, and voluntarily cohabit while presenting themselves to society as akin to spouses for a significant period.</p>
+                                <p className="mt-3">The Court also clarified that occasional weekend meetings or a short-term relationship would not amount to a relationship in the nature of marriage. Thus, Indian law protects stable, marriage-like cohabitation rather than all consensual romantic relationships. (<a href="https://main.sci.gov.in/supremecourt/2018/37875/37875_2018_39_1501_24602_Judgement_04-Nov-2020.pdf" target="_blank" rel="noopener noreferrer" className="text-[#D4AF37] hover:underline">main.sci.gov.in</a>)</p>
+                            </div>
+
+                            <div className="bg-black/30 p-5 rounded-xl border border-white/5">
+                                <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Indra Sarma v. V.K.V. Sarma (2013)</h5>
+                                <p>The Supreme Court expanded the analysis. It held that courts should consider the duration of the relationship, shared household, financial arrangements, domestic responsibilities, sexual relationship, children, public socialisation, and the intention and conduct of the parties. This case remains central because it recognises that a long-term relationship may deserve legal protection even without a marriage certificate.</p>
+                            </div>
+                        </div>
+
+                        <p className="mt-4">The important point is that legal recognition is conditional. A live-in relationship is not automatically treated as marriage. It becomes legally relevant when it has the characteristics of a stable domestic partnership.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">3. CONSTITUTIONAL PROTECTION</h4>
+                        <p>The constitutional foundation for live-in relationships lies in personal liberty and privacy. The Supreme Court has consistently protected the right of consenting adults to choose their partners and live together. In recent years, High Courts have also granted protection to live-in couples facing threats from families or local groups.</p>
+                        <div className="bg-black/40 p-5 rounded-xl border border-[#D4AF37]/20 mt-4">
+                            <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Akanksha v. State of Uttar Pradesh (2025)</h5>
+                            <p>The Allahabad High Court granted protection to thirteen live-in couples and held that live-in relationships are not illegal and cannot deprive couples of their fundamental right to life and liberty. The Court recognised that the legislature itself has acknowledged live-in relationships through the PWDVA.</p>
+                        </div>
+                        <p className="mt-4">This is a significant development. It shows that courts increasingly treat live-in relationships as a matter of individual choice rather than immorality. The legal approach is shifting from moral disapproval to constitutional rights.</p>
+                        <p className="mt-4">Still, protection orders usually protect couples from harassment or violence; they do not convert the relationship into a marriage. A couple may be allowed to live safely, but one partner may still have no automatic right to maintenance, pension, insurance, or inheritance.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">4. RIGHTS OF WOMEN</h4>
+                        <p>Women in live-in relationships face the greatest legal uncertainty. The PWDVA was enacted to protect women from domestic violence, and Section 2(f) includes a woman in a &ldquo;relationship in the nature of marriage.&rdquo; Therefore, a woman in a qualifying live-in relationship can approach a Protection Officer or Magistrate for protection orders, residence orders, monetary relief, custody orders, and compensation.</p>
+                        <p className="mt-4">The Supreme Court in <em>Lalita Toppo v. State of Jharkhand</em> recognised that women in relationships in the nature of marriage are entitled to protection and maintenance under the PWDVA. This is important because many women in long-term live-in relationships are financially dependent on their partners, especially when they have left employment or devoted years to household work.</p>
+                        <p className="mt-4">However, the protection is not equal to that available to a wife. A woman must prove that the relationship meets the judicial tests. If the man is already married, the woman may face difficulty because she is not &ldquo;otherwise qualified&rdquo; to enter into a legal marriage with him. In <em>Indra Sarma</em>, the Supreme Court considered whether a woman knowingly living with a married man could claim the status of a relationship in the nature of marriage.</p>
+                        <p className="mt-4">This creates a serious problem. A woman may genuinely believe that her partner is unmarried, may have children with him, and may have contributed to the household for years. Yet if the man was already married, her legal protection may be limited. The law therefore protects the institution of marriage, but it may leave vulnerable women in complicated relationships without adequate remedies.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">5. MAINTENANCE ISSUES</h4>
+                        <p>Maintenance is one of the most important issues in live-in relationships. A married wife has statutory rights to maintenance under personal laws and other legal provisions. A live-in partner does not have the same automatic right.</p>
+                        <p className="mt-4">Under the PWDVA, a woman in a relationship in the nature of marriage may seek monetary relief and maintenance if she is unable to maintain herself. The relief depends on proving the nature of the relationship, financial dependence, and domestic violence or economic abuse. (<a href="https://www.livelaw.in/law-firms/law-firm-articles-/behind-closed-doors-domesticviolence-and-the-laws-ongoing-battle-in-india-524114" target="_blank" rel="noopener noreferrer" className="text-[#D4AF37] hover:underline">LiveLaw</a>)</p>
+                        <p className="mt-4">The Supreme Court&apos;s approach in <em>D. Velusamy</em> and <em>Indra Sarma</em> means that maintenance is not available merely because two people lived together. The woman must show a stable, long-term, marriage-like relationship. Factors such as shared household expenses, joint property, children, public recognition of the relationship, and the intention to live as partners become important.</p>
+                        <p className="mt-4">This approach has both advantages and disadvantages. It prevents false or opportunistic claims by casual partners. At the same time, it may unfairly burden women who cannot produce documentary evidence. In many Indian households, women contribute through unpaid domestic work, childcare, and emotional support rather than bank transfers or property purchases. The law must recognise that such contribution has economic value.</p>
+                        <div className="bg-black/40 p-5 rounded-xl border border-[#D4AF37]/20 mt-4">
+                            <p className="italic text-zinc-200">In my opinion, India should create a clearer statutory framework for long-term cohabiting partners. Courts should not treat every short relationship as marriage, but a partner who has lived in a stable household for several years, especially with children, should have a defined right to maintenance after separation. This would prevent destitution and recognise the reality of unpaid domestic labour.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">6. INHERITANCE AND PROPERTY</h4>
+                        <p>Inheritance is where the legal gap is widest. A live-in partner does not automatically inherit the property of the other partner under Indian succession laws. Legal heirs are generally determined by personal law, marriage, blood relationship, or a valid will. Therefore, if one live-in partner dies without a will, the surviving partner may receive nothing unless she can prove a separate legal claim.</p>
+                        <p className="mt-4">However, courts may protect a partner&apos;s contribution to property. If a woman has financially contributed to the purchase of a house, paid EMIs, or made improvements to property, she may claim an equitable share based on her contribution. But this is not automatic inheritance; it requires evidence and litigation. (<a href="https://www.livelaw.in/articles/live-inrelationships-and-woman-right-to-maintenance-analysis-308574" target="_blank" rel="noopener noreferrer" className="text-[#D4AF37] hover:underline">LiveLaw</a>)</p>
+                        <p className="mt-4">Joint ownership is the safest legal arrangement. If both partners are recorded as owners in sale deeds, registration documents, and bank records, the surviving partner has a stronger claim. Similarly, a will, nomination in insurance policies, and clear financial records can reduce uncertainty.</p>
+                        <p className="mt-4">Children born in live-in relationships have stronger protection than the partners themselves. Indian courts have generally protected the legitimacy and welfare of children regardless of whether their parents were married. The child&apos;s right to maintenance and inheritance is assessed with greater sensitivity because the child is innocent and cannot be penalised for the parents&apos; relationship.</p>
+                        <p className="mt-4">Still, the absence of a clear cohabitation law creates practical hardship. A surviving partner may have cared for the deceased for decades, managed the home, raised children, and contributed financially, yet be treated as a stranger under succession law. This is legally unjust and socially harsh.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">7. SOCIAL ACCEPTANCE VERSUS LEGAL PROTECTION</h4>
+                        <p>Indian society remains divided on live-in relationships. In metropolitan areas, cohabitation is increasingly accepted as a personal choice. In smaller towns and conservative families, however, live-in relationships may invite social stigma, family opposition, threats, and even violence.</p>
+                        <p className="mt-4">This social reality makes legal protection essential. Couples may need police protection when families oppose their relationship. Courts have repeatedly intervened in such cases to prevent unlawful detention, harassment, or violence against consenting adult couples. (<a href="https://www.scconline.com/blog/post/2025/12/26/live-in-relationships-notillegal-allahabad-hc-grants-protection-to-13-couples/" target="_blank" rel="noopener noreferrer" className="text-[#D4AF37] hover:underline">SCC Online</a>)</p>
+                        <p className="mt-4">Yet legal protection cannot solve every social problem. A court order may prevent immediate violence, but it cannot force families to accept the relationship or remove social stigma. Women may continue to face economic insecurity because they lack inheritance rights, and children may face questions about legitimacy or social identity.</p>
+                        <p className="mt-4">The law must therefore balance two goals. First, it must protect individual autonomy and allow consenting adults to live freely. Second, it must provide realistic remedies for partners who have built a shared life, contributed labour and money, and become economically dependent.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">8. RECENT JUDICIAL TRENDS</h4>
+                        <p>Recent judicial trends show a growing rights-based approach. Courts increasingly hold that live-in relationships are not illegal and that consenting adults cannot be deprived of liberty merely because they are unmarried.</p>
+                        <div className="bg-black/30 p-5 rounded-xl border border-white/5 mt-4">
+                            <h5 className="font-bold text-[#D4AF37] text-lg mb-2">Lokesh B.H. v. State of Karnataka (2026)</h5>
+                            <p>At the same time, courts are cautious about expanding criminal liability. In <em>Lokesh B.H. v. State of Karnataka</em> (2026), the Supreme Court held that Section 498A of the Indian Penal Code&mdash;now reflected in the Bharatiya Nyaya Sanhita&mdash;can apply to a live-in relationship that qualifies as a relationship in the nature of marriage, provided the parties intended to marry. This means that cruelty law may extend beyond formal marriage when the relationship has marriage-like characteristics.</p>
+                        </div>
+                        <p className="mt-4">This judgment strengthens protection for women in serious long-term relationships. But it also shows that Indian law continues to use marriage as the reference point. A live-in partner receives protection because the relationship resembles marriage, not because cohabitation itself is treated as an independent legal status.</p>
+                        <p className="mt-4">There is also a growing judicial concern about misuse of criminal law in relationship disputes. Courts have warned against vague allegations and the use of multiple criminal provisions as pressure tactics in matrimonial conflicts. This is important because genuine victims must be protected, but criminal law should not become a tool for harassment.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">9. NEED FOR REFORM</h4>
+                        <p className="mb-4">India needs a balanced and practical legal framework for live-in relationships. The present system depends heavily on judicial interpretation, which creates uncertainty. Two couples may live similarly, but one may receive protection while the other does not because of differences in evidence, duration, or the partner&apos;s prior marriage. A possible reform could include:</p>
+                        <div className="grid md:grid-cols-2 gap-4">
+                            <div className="bg-black/30 p-4 rounded-xl border border-[#D4AF37]/20">
+                                <span className="font-bold text-[#D4AF37] block mb-1">1. Statutory Definition</span>
+                                <p className="text-sm">A statutory definition of a long-term live-in relationship based on duration, shared household, financial interdependence, and public conduct.</p>
+                            </div>
+                            <div className="bg-black/30 p-4 rounded-xl border border-[#D4AF37]/20">
+                                <span className="font-bold text-[#D4AF37] block mb-1">2. Maintenance Rights</span>
+                                <p className="text-sm">Limited maintenance rights for a partner who is economically dependent after a long-term relationship ends.</p>
+                            </div>
+                            <div className="bg-black/30 p-4 rounded-xl border border-[#D4AF37]/20">
+                                <span className="font-bold text-[#D4AF37] block mb-1">3. Equitable Property Rights</span>
+                                <p className="text-sm">Clear property rights based on direct and indirect contributions, including unpaid domestic work.</p>
+                            </div>
+                            <div className="bg-black/30 p-4 rounded-xl border border-[#D4AF37]/20">
+                                <span className="font-bold text-[#D4AF37] block mb-1">4. Protection for Children</span>
+                                <p className="text-sm">Protection for children&apos;s legitimacy, maintenance, custody, and inheritance.</p>
+                            </div>
+                            <div className="bg-black/30 p-4 rounded-xl border border-[#D4AF37]/20">
+                                <span className="font-bold text-[#D4AF37] block mb-1">5. Optional Registration</span>
+                                <p className="text-sm">Optional registration of live-in relationships to create evidence without making registration compulsory.</p>
+                            </div>
+                            <div className="bg-black/30 p-4 rounded-xl border border-[#D4AF37]/20">
+                                <span className="font-bold text-[#D4AF37] block mb-1">6. Anti-Harassment Safeguards</span>
+                                <p className="text-sm">Strong protection from violence, harassment, and coercion for consenting adult couples.</p>
+                            </div>
+                        </div>
+                        <p className="mt-4">Registration should not be mandatory because it could enable surveillance or family pressure. But an optional system may help partners prove their relationship, especially women who need maintenance or property protection later.</p>
+                    </div>
+
+                    <div>
+                        <h4 className="font-bold text-white text-2xl mb-4 border-b border-[#D4AF37]/30 pb-2">10. CONCLUSION</h4>
+                        <p>Live-in relationships are no longer outside the legal imagination of Indian courts. The judiciary has recognised the constitutional right of consenting adults to live together and has extended limited protection to women in stable, marriage-like relationships. Cases such as <em>D. Velusamy</em>, <em>Indra Sarma</em>, and recent High Court decisions show a gradual movement from moral judgment to rights-based protection.</p>
+                        <p className="mt-4">However, legal recognition remains incomplete. A live-in partner is not automatically a spouse for maintenance, inheritance, or succession purposes. Women remain particularly vulnerable because they must prove the nature of the relationship and often lack documentary evidence of their contribution to the household.</p>
+                        <p className="mt-4">India should move towards a clear, humane, and gender-sensitive legal framework. The law should protect individual freedom, prevent misuse of legal remedies, and ensure that a partner who has shared a long-term domestic life is not left economically helpless. Legal protection should not force marriage on couples, but it should ensure that choosing not to marry does not mean choosing to lose basic security.</p>
+                    </div>
+
+                    <div className="bg-black/50 p-6 rounded-2xl border border-[#D4AF37]/20">
+                        <h4 className="font-bold text-white text-xl mb-3 border-b border-[#D4AF37]/30 pb-2">REFERENCES</h4>
+                        <ol className="list-decimal pl-5 space-y-2 text-sm text-zinc-400">
+                            <li><em>D. Velusamy v. D. Patchaiammal</em>, (2010) 10 SCC 469.</li>
+                            <li><em>Indra Sarma v. V.K.V. Sarma</em>, (2013) 15 SCC 755.</li>
+                            <li><em>Lalita Toppo v. State of Jharkhand</em>, (2018) SCC OnLine SC 1899.</li>
+                            <li>Protection of Women from Domestic Violence Act, 2005, Section 2(f).</li>
+                            <li><em>Akanksha v. State of Uttar Pradesh</em>, 2025 SCC OnLine All 8090.</li>
+                            <li><em>Lokesh B.H. v. State of Karnataka</em>, Supreme Court of India, judgment dated 3 August 2026.</li>
+                            <li>Supreme Court of India, <em>D. Velusamy</em> judgment and related judgments on &ldquo;relationship in the nature of marriage.&rdquo;</li>
+                            <li>Supreme Court Observer, &ldquo;Cruelty in Live-in Relationships,&rdquo; 10 August 2026.</li>
+                            <li>LiveLaw, &ldquo;Beyond Marriage: Navigating Protection, Maintenance, and Equity in India&apos;s Evolving Social Landscape,&rdquo; 2 November 2025.</li>
+                            <li>The Leaflet, &ldquo;498-A and Live-In Relationships: Why Is Marriage Still the Reference Standard for Protection from Intimate Partner Violence?&rdquo; 14 August 2026.</li>
+                            <li>The Week, &ldquo;The Uneasy Terrain of Live-in Relationships,&rdquo; 3 April 2026.</li>
+                            <li>Times of India, &ldquo;Live-in Relationships and the Law in India: Rights, Protections, and What Courts Have Ruled,&rdquo; 20 May 2026.</li>
+                        </ol>
+                    </div>
+
+                    <div className="pt-8 border-t border-white/10 mt-12 text-center">
+                        <p className="text-[#D4AF37] italic text-lg opacity-80">This article is written by Wasim Mehandi Shaikh.</p>
+                    </div>
+                </div>
+            )
+        },
+        {
             title: "Dying With Dignity in India: Living-Wills, Constitutional Morality and the Future of Passive Euthanasia in India",
             author: "By Shreya Pal",
             college: "Department of Law, University of Calcutta / B.A.LL.B",
