@@ -29035,7 +29035,19 @@ export function Header04() {
         },
 
     ];
-    const demoPublications = rawPublications.map(p => ({ ...p, id: p.title.toLowerCase().replace(/[^a-z0-9]+/g, '-') }));
+    const seenIds = new Set<string>();
+    const demoPublications = rawPublications.map((p, idx) => {
+        let id = p.title.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+        if (seenIds.has(id)) {
+            const authorSlug = (p.author || '').toLowerCase().replace(/[^a-z0-9]+/g, '-');
+            id = authorSlug ? `${id}-${authorSlug}` : `${id}-${idx}`;
+            if (seenIds.has(id)) {
+                id = `${id}-${idx}`;
+            }
+        }
+        seenIds.add(id);
+        return { ...p, id };
+    });
 
     const SingleArticle = () => {
         const { articleId } = useParams();
@@ -29157,32 +29169,6 @@ export function Header04() {
                         </div>
                     </section>
 
-                    {/* Guidelines Accordion */}
-                    <section className="max-w-4xl mx-auto mb-32">
-                        <div className="text-center mb-16">
-                            <h2 className="text-3xl md:text-5xl font-bold text-white">Submission Guidelines</h2>
-                            <p className="text-zinc-400 mt-4">Everything you need to know before submitting your manuscript.</p>
-                        </div>
-                        <div className="space-y-4">
-                            {[
-                                { q: "Word Count Requirements", a: "We accept three types of submissions: Research Articles (4,000–6,000 words), Case Comments (2,000–3,000 words), and Book Reviews (1,500–2,000 words). Word counts exclude footnotes." },
-                                { q: "Formatting Standards", a: "Manuscripts should be in Times New Roman, 12pt, with 1.5 line spacing. All citations must strictly follow the Bluebook (21st ed.) style. Submissions should be in .doc or .docx format." },
-                                { q: "Eligibility & Scope", a: "Lex Saarthi invites contributions from law students, legal scholars, and practitioners. We cover diverse legal fields including Constitutional Law, Corporate Jurisprudence, and International Human Rights." },
-                                { q: "Publication Process", a: "Submissions are checked for plagiarism first. Then, they undergo a two-stage review process. Authors are informed within 3-4 weeks about the acceptance or required revisions." }
-                            ].map((item, i) => (
-                                <details key={i} className="group border border-white/10 rounded-3xl bg-black/30 overflow-hidden transition-all duration-300 hover:border-[#D4AF37]/40">
-                                    <summary className="flex justify-between items-center p-8 cursor-pointer list-none">
-                                        <span className="text-xl font-bold text-white group-hover:text-[#D4AF37] transition-colors">{item.q}</span>
-                                        <span className="text-[#D4AF37] text-2xl group-open:rotate-180 transition-transform duration-300">↓</span>
-                                    </summary>
-                                    <div className="px-8 pb-8 text-zinc-400 leading-relaxed text-lg border-t border-white/5 pt-6">
-                                        {item.a}
-                                    </div>
-                                </details>
-                            ))}
-                        </div>
-                    </section>
-
                     {/* Latest Insights Section */}
                     <section className="mb-40">
                         <div className="text-center mb-16">
@@ -29209,6 +29195,32 @@ export function Header04() {
                                 displayScrollbar={true}
                                 className="bg-transparent"
                             />
+                        </div>
+                    </section>
+
+                    {/* Guidelines Accordion */}
+                    <section className="max-w-4xl mx-auto mb-32">
+                        <div className="text-center mb-16">
+                            <h2 className="text-3xl md:text-5xl font-bold text-white">Submission Guidelines</h2>
+                            <p className="text-zinc-400 mt-4">Everything you need to know before submitting your manuscript.</p>
+                        </div>
+                        <div className="space-y-4">
+                            {[
+                                { q: "Word Count Requirements", a: "We accept three types of submissions: Research Articles (4,000–6,000 words), Case Comments (2,000–3,000 words), and Book Reviews (1,500–2,000 words). Word counts exclude footnotes." },
+                                { q: "Formatting Standards", a: "Manuscripts should be in Times New Roman, 12pt, with 1.5 line spacing. All citations must strictly follow the Bluebook (21st ed.) style. Submissions should be in .doc or .docx format." },
+                                { q: "Eligibility & Scope", a: "Lex Saarthi invites contributions from law students, legal scholars, and practitioners. We cover diverse legal fields including Constitutional Law, Corporate Jurisprudence, and International Human Rights." },
+                                { q: "Publication Process", a: "Submissions are checked for plagiarism first. Then, they undergo a two-stage review process. Authors are informed within 3-4 weeks about the acceptance or required revisions." }
+                            ].map((item, i) => (
+                                <details key={i} className="group border border-white/10 rounded-3xl bg-black/30 overflow-hidden transition-all duration-300 hover:border-[#D4AF37]/40">
+                                    <summary className="flex justify-between items-center p-8 cursor-pointer list-none">
+                                        <span className="text-xl font-bold text-white group-hover:text-[#D4AF37] transition-colors">{item.q}</span>
+                                        <span className="text-[#D4AF37] text-2xl group-open:rotate-180 transition-transform duration-300">↓</span>
+                                    </summary>
+                                    <div className="px-8 pb-8 text-zinc-400 leading-relaxed text-lg border-t border-white/5 pt-6">
+                                        {item.a}
+                                    </div>
+                                </details>
+                            ))}
                         </div>
                     </section>
 
