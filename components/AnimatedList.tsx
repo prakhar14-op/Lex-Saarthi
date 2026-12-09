@@ -122,7 +122,6 @@ const AnimatedList = ({
                 >
                     {items.map((item, index) => (
                         <AnimatedItem
-                            key={item.id || index}
                             key={item.id ? `${item.id}-${index}` : index}
                             delay={0.08}
                             index={index}
@@ -130,18 +129,14 @@ const AnimatedList = ({
                             onClick={() => handleItemClick(item, index)}
                         >
                             <motion.div
-                                layoutId={`card-${item.title}`}
                                 layoutId={`card-${item.id || index}`}
                                 className={`h-full flex flex-col justify-between p-8 bg-black/40 backdrop-blur-md rounded-3xl border transition-all duration-300 hover:-translate-y-1 ${selectedIndex === index ? 'border-[#D4AF37] bg-black/60 shadow-[0_0_30px_rgba(212,175,55,0.12)]' : 'border-white/5 hover:border-[#D4AF37]/40'}`}
                             >
                                 <div>
-                                    <motion.h4 layoutId={`title-${item.title}`} className="text-xl md:text-2xl font-bold text-white mb-3 leading-snug group-hover:text-[#D4AF37] transition-colors line-clamp-3">{item.title}</motion.h4>
-                                    <motion.p layoutId={`author-${item.title}`} className="text-[#D4AF37] font-medium text-sm mb-4 tracking-wide">{item.author}</motion.p>
                                     <motion.h4 layoutId={`title-${item.id || index}`} className="text-xl md:text-2xl font-bold text-white mb-3 leading-snug group-hover:text-[#D4AF37] transition-colors line-clamp-3">{item.title}</motion.h4>
                                     <motion.p layoutId={`author-${item.id || index}`} className="text-[#D4AF37] font-medium text-sm mb-4 tracking-wide">{item.author}</motion.p>
                                     <p className="text-zinc-400 text-sm md:text-base leading-relaxed mb-6 line-clamp-4">{item.abstract || item.excerpt}</p>
                                 </div>
-                                <motion.span layoutId={`button-${item.title}`} className="text-[#D4AF37] font-bold flex items-center gap-2 group-hover:gap-3 transition-all relative z-10 mt-auto pt-2">
                                 <motion.span layoutId={`button-${item.id || index}`} className="text-[#D4AF37] font-bold flex items-center gap-2 group-hover:gap-3 transition-all relative z-10 mt-auto pt-2">
                                     <Link to={`/publications/${item.id}`} onClick={(e) => e.stopPropagation()} className="flex items-center gap-2 group-hover:gap-3">
                                         Read Full Paper <span className="text-xl">→</span>
